@@ -12,11 +12,17 @@ Registren aquí el reparto antes de empezar.
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
-| | Paso 5 — gestión de riesgos |
-| | Paso 6 — estimación, cronograma y presupuesto |
-| | Paso 7 — proceso 1: |
-| | Paso 7 — proceso 2: |
-| | Paso 7 — proceso 3: |
+| @DavidCastro88 (David) | Paso 5 — gestión de riesgos |
+| @ByronArenilla (Byron) | Paso 6 — estimación, cronograma y presupuesto |
+| Juan José (usuario de GitHub pendiente) | Paso 7 — proceso 1: *(se define en 07a)* |
+| @DavidCastro88 (David) | Paso 7 — proceso 2: *(se define en 07a)* |
+| @ByronArenilla (Byron) | Paso 7 — proceso 3: *(se define en 07a)* |
+
+> **Nota sobre el reparto.** El equipo tiene tres integrantes para cinco
+> ejercicios de *tailoring*. Por eso David y Byron lideran dos ejercicios cada
+> uno, y Juan José lidera uno y además coordina la integración del PMP
+> (Paso 8). El nombre de cada proceso del Paso 7 se completa cuando se cierre
+> la selección en [[07a-Aplicacion-Normativa]].
 
 ## Estado de la entrega
 
