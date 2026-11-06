@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="660" viewBox="0 0 1640 660" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d4842"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d4842"/></marker></defs>
+<rect width="1640" height="660" fill="#ffffff"/>
+<text x="820" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1b2420">Mapa de procesos — VetReminder (ISO/IEC/IEEE 12207:2017)</text>
+<rect x="20" y="50" width="1600" height="120" rx="10" fill="#eaf1f9" stroke="#1f5f99" stroke-width="2"/>
+<text x="40" y="76" font-size="15" font-weight="bold" fill="#1f5f99" letter-spacing="1">PROCESOS ESTRATÉGICOS</text>
+<rect x="290" y="90" width="300" height="60" rx="6" fill="#dce8f5" stroke="#1f5f99" stroke-width="1.6"/>
+<text x="440.0" y="125.0" text-anchor="middle" font-size="14" fill="#1b2420">6.1.2 Suministro</text>
+<rect x="670" y="90" width="300" height="60" rx="6" fill="#dce8f5" stroke="#1f5f99" stroke-width="1.6"/>
+<text x="820.0" y="116.0" text-anchor="middle" font-size="14" fill="#1b2420">6.3.1 Planificación</text>
+<text x="820.0" y="134.0" text-anchor="middle" font-size="14" fill="#1b2420">del proyecto</text>
+<line x1="590" y1="120" x2="668" y2="120" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="1050" y="90" width="300" height="60" rx="6" fill="#dce8f5" stroke="#1f5f99" stroke-width="1.6"/>
+<text x="1200.0" y="116.0" text-anchor="middle" font-size="14" fill="#1b2420">6.3.2 Evaluación y</text>
+<text x="1200.0" y="134.0" text-anchor="middle" font-size="14" fill="#1b2420">control del proyecto</text>
+<line x1="970" y1="120" x2="1048" y2="120" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="20" y="210" width="1600" height="250" rx="10" fill="#eef6f0" stroke="#2a7446" stroke-width="2"/>
+<text x="40" y="236" font-size="15" font-weight="bold" fill="#2a7446" letter-spacing="1">PROCESOS CLAVE · ciclo de vida incremental</text>
+<rect x="40" y="300" width="160" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="120.0" y="327.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.2 Necesidades</text>
+<text x="120.0" y="345.0" text-anchor="middle" font-size="14" fill="#1b2420">y requisitos de</text>
+<text x="120.0" y="363.0" text-anchor="middle" font-size="14" fill="#1b2420">los interesados</text>
+<rect x="225" y="255" width="1380" height="192" rx="8" fill="none" stroke="#2a7446" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="243" y="278" font-size="13" font-style="italic" fill="#2a7446">Se repite en cada incremento (1, 2 y 3)</text>
+<rect x="243" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="317.0" y="327.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.3 Requisitos</text>
+<text x="317.0" y="345.0" text-anchor="middle" font-size="14" fill="#1b2420">del sistema/</text>
+<text x="317.0" y="363.0" text-anchor="middle" font-size="14" fill="#1b2420">software</text>
+<rect x="413" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="487.0" y="336.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.4</text>
+<text x="487.0" y="354.0" text-anchor="middle" font-size="14" fill="#1b2420">Arquitectura</text>
+<line x1="391" y1="340" x2="411" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="583" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="657.0" y="345.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.5 Diseño</text>
+<line x1="561" y1="340" x2="581" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="753" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="827.0" y="336.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.7</text>
+<text x="827.0" y="354.0" text-anchor="middle" font-size="14" fill="#1b2420">Implementación</text>
+<line x1="731" y1="340" x2="751" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="923" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="997.0" y="336.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.8</text>
+<text x="997.0" y="354.0" text-anchor="middle" font-size="14" fill="#1b2420">Integración</text>
+<line x1="901" y1="340" x2="921" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="1093" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="1167.0" y="336.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.9</text>
+<text x="1167.0" y="354.0" text-anchor="middle" font-size="14" fill="#1b2420">Verificación</text>
+<line x1="1071" y1="340" x2="1091" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="1263" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="1337.0" y="336.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.10</text>
+<text x="1337.0" y="354.0" text-anchor="middle" font-size="14" fill="#1b2420">Transición</text>
+<line x1="1241" y1="340" x2="1261" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<rect x="1433" y="300" width="148" height="80" rx="6" fill="#dcede2" stroke="#2a7446" stroke-width="1.6"/>
+<text x="1507.0" y="336.0" text-anchor="middle" font-size="14" fill="#1b2420">6.4.11</text>
+<text x="1507.0" y="354.0" text-anchor="middle" font-size="14" fill="#1b2420">Validación</text>
+<line x1="1411" y1="340" x2="1431" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<line x1="200" y1="340" x2="241" y2="340" stroke="#3d4842" stroke-width="1.6" marker-end="url(#b)"/>
+<path d="M1507,380 L1507,412 L317,412 L317,384" fill="none" stroke="#3d4842" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<rect x="762.0" y="402" width="300" height="20" fill="#eef6f0"/>
+<text x="912.0" y="417" text-anchor="middle" font-size="13" fill="#3d4842">retroalimentación al siguiente incremento</text>
+<rect x="20" y="500" width="1600" height="130" rx="10" fill="#fbf3e8" stroke="#9a5600" stroke-width="2"/>
+<text x="40" y="526" font-size="15" font-weight="bold" fill="#9a5600" letter-spacing="1">PROCESOS DE APOYO</text>
+<rect x="130" y="545" width="300" height="60" rx="6" fill="#f5e7d2" stroke="#9a5600" stroke-width="1.6"/>
+<text x="280.0" y="571.0" text-anchor="middle" font-size="14" fill="#1b2420">6.3.4 Gestión</text>
+<text x="280.0" y="589.0" text-anchor="middle" font-size="14" fill="#1b2420">de riesgos</text>
+<rect x="490" y="545" width="300" height="60" rx="6" fill="#f5e7d2" stroke="#9a5600" stroke-width="1.6"/>
+<text x="640.0" y="571.0" text-anchor="middle" font-size="14" fill="#1b2420">6.3.5 Gestión de</text>
+<text x="640.0" y="589.0" text-anchor="middle" font-size="14" fill="#1b2420">la configuración</text>
+<rect x="850" y="545" width="300" height="60" rx="6" fill="#f5e7d2" stroke="#9a5600" stroke-width="1.6"/>
+<text x="1000.0" y="580.0" text-anchor="middle" font-size="14" fill="#1b2420">6.3.7 Medición</text>
+<rect x="1210" y="545" width="300" height="60" rx="6" fill="#f5e7d2" stroke="#9a5600" stroke-width="1.6"/>
+<text x="1360.0" y="571.0" text-anchor="middle" font-size="14" fill="#1b2420">6.3.8 Aseguramiento</text>
+<text x="1360.0" y="589.0" text-anchor="middle" font-size="14" fill="#1b2420">de la calidad</text>
+<line x1="820" y1="172" x2="820" y2="207" stroke="#3d4842" stroke-width="3" marker-end="url(#a)"/>
+<text x="836" y="195" font-size="13" fill="#3d4842">planifican, dirigen y controlan</text>
+<line x1="820" y1="498" x2="820" y2="463" stroke="#3d4842" stroke-width="3" marker-end="url(#a)"/>
+<text x="836" y="486" font-size="13" fill="#3d4842">dan soporte a todo el ciclo de vida</text>
+</svg>
