@@ -14,7 +14,7 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | @DavidCastro88 (David) | Paso 5 — gestión de riesgos |
 | @ByronArenilla (Byron) | Paso 6 — estimación, cronograma y presupuesto |
-| Juan José (usuario de GitHub pendiente) | Paso 7 — proceso 1: *(se define en 07a)* |
+| @JemPak (Juan José) | Paso 7 — proceso 1: *(se define en 07a)* |
 | @DavidCastro88 (David) | Paso 7 — proceso 2: *(se define en 07a)* |
 | @ByronArenilla (Byron) | Paso 7 — proceso 3: *(se define en 07a)* |
 
