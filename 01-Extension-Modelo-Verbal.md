@@ -4,6 +4,10 @@
 > asociado, señalados explícitamente como decisión del equipo (no parte
 > del enunciado original).
 
+**Decisión del equipo.** La funcionalidad y el requisito de calidad de esta
+página son una decisión del equipo y no hacen parte del enunciado original
+de VetReminder.
+
 ## Funcionalidad adicional propuesta por el equipo: Gestión de múltiples cuidadores por mascota (perfil compartido con roles).
 
 El equipo propone que el dueño principal de una mascota pueda invitar a otras personas de su entorno (familiares, pareja, paseador o cuidador temporal) para que compartan el perfil de esa mascota. Cada persona invitada recibirá los recordatorios de vacunación, chequeos y tratamientos del animal en su propio dispositivo. El dueño principal definirá el rol de cada invitado: puede ser solo de consulta (ver el historial y los recordatorios) o de gestión (confirmar que una vacuna o un tratamiento ya fue aplicado, y editar recordatorios).
@@ -25,3 +29,13 @@ Los permisos por rol deberán cumplirse en el 100% de los intentos de acceso: un
 Como equipo, notamos que el enunciado parte de un supuesto que no siempre se cumple: que cada mascota tiene un único usuario responsable de su cuidado. En la vida real, los animales suelen vivir en hogares donde varias personas participan en su día a día, ya sean familiares, la pareja o un paseador o cuidador temporal. Si los recordatorios llegan solo a una persona que quizá no es quien lleva a la mascota al veterinario, el sistema pierde eficacia y se compromete el objetivo central del proyecto: aumentar el cumplimiento de vacunaciones y visitas. Además, sin coordinación entre cuidadores aparece un riesgo que el enunciado no contempla: la doble aplicación de una dosis o el olvido de un tratamiento por suponer que “otro ya lo hizo”, situaciones que afectan directamente la salud del animal.
 
 Decidimos incluir esta extensión porque creemos que fortalece el valor real de la aplicación sin desviarla de su propósito. Al permitir el cuidado compartido, la meta de que el 70% de los usuarios reporte una mejora en el seguimiento de la salud de sus mascotas se vuelve más alcanzable, ya que los recordatorios llegan a quienes realmente pueden actuar sobre ellos. También consideramos que esta funcionalidad aumenta la confianza de los usuarios, pues el historial deja constancia de quién realizó cada acción y cuándo, lo que da transparencia y ayuda a los veterinarios a contar con información más completa y confiable durante las consultas.
+
+## Revisión
+
+Revisado por @JemPak el 5 de noviembre de 2026.
+
+- Se agregó al inicio la declaración explícita de que la extensión es una
+  decisión del equipo, como pide la rúbrica.
+- Pendiente para el autor: la sincronización sin conexión no tiene un umbral
+  medible. Se sugiere, por ejemplo, «el cambio se sincroniza en máximo
+  5 segundos después de recuperar la conexión».
