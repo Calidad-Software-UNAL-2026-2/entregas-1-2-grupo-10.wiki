@@ -105,7 +105,7 @@ no hay canal entre dueños y veterinarios. El conector con las clínicas
 (ACT-18) depende de APIs de terceros que el equipo no controla, y la
 publicación en las tiendas (ACT-24) depende de la revisión de Google Play y
 App Store. Estas dependencias externas están registradas como riesgos:
-[RSG-11](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/49) clínicas sin API, [RSG-12](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/50) retraso en la ruta crítica y [RSG-15]
+[RSG-11](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/49) clínicas sin API, [RSG-12](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/50) retraso en la ruta crítica y [RSG-15](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/53)
 rechazo en las tiendas.
 
 **Sensibilidad.** Si la ruta crítica se alarga 5 días hábiles, la probabilidad
