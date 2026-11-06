@@ -17,6 +17,7 @@
 - Paso 6:
   - [[06a-Intro-Estimacion]]
   - [[06b-Presupuesto-Curva-S]]
+  - [[06c-Cronograma-PERT-Ruta-Critica]]
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
