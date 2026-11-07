@@ -269,10 +269,30 @@ resultados finales de ambas técnicas._
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-| FPA | | |
-| Planning Poker | | |
+| FPA | **252 PF ajustados** (223 sin ajustar × VAF 1,13) → **2.016 horas** con 8 h/PF | 42 RF medidos en 45 funciones transaccionales (32 EI, 6 EO, 7 EQ) y 7 archivos lógicos (6 ILF y 1 EIF). RF-05 no suma porque es control de acceso dentro de otras funciones. Por incremento: 1 → 814 h, 2 → 859 h, 3 → 344 h. |
+| Planning Poker | _Pendiente: sesión de los tres integrantes (T22)._ | |
 
-<!-- Arrastra aquí el archivo de Excel con el detalle completo -->
+**Detalle del FPA:** [fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx)
+
+La hoja tiene cinco pestañas: *Resumen*, *Transacciones* (cada RF con su
+función elemental, tipo, FTR, DET, complejidad y justificación), *Archivos*
+(ILF y EIF con sus RET y DET), *CGS* (las 14 características generales con
+su grado y justificación) y *Parámetros* (pesos de IFPUG y supuestos). La
+complejidad y los puntos se calculan con fórmulas a partir de los FTR, DET y
+RET, así que cambiar un conteo actualiza todo el resultado.
+
+**Lectura del resultado.**
+
+- **Productividad.** Las 8 h/PF son un supuesto, porque el equipo no tiene
+  datos históricos (sección 4). Es el dato que más mueve el resultado: con
+  12 h/PF el esfuerzo sube a unas 3.000 horas.
+- **Tamaño por incremento.** El incremento 2 es el más grande (portal
+  veterinario, historial y consultas), lo que coincide con la ruta crítica de
+  [[06c-Cronograma-PERT-Ruta-Critica]].
+- **Capacidad.** Las 2.016 horas equivalen al 41 % de la capacidad del equipo
+  de ejecución (5 FTE × 122 días hábiles × 8 h = 4.880 h). La diferencia
+  cubre lo que el FPA no mide: gestión, diseño UX, pruebas de sistema,
+  publicación, capacitación y la reserva frente a la incertidumbre (CMMI SP 3.2).
 
 ---
 
