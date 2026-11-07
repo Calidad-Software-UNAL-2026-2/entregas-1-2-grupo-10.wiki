@@ -49,3 +49,27 @@ El modelo incremental se adapta a VetReminder por las siguientes razones:
 4. **Permite medir y validar en cada entrega.** El enunciado fija metas medibles: respuesta ≤ 2 s, fallos < 1 %, SUS > 80 y cambios desplegados en ≤ 48 h. Con tres validaciones con usuarios reales se mide el SUS tres veces y se corrige a tiempo, en lugar de descubrir problemas de usabilidad al final.
 5. **Se ajusta al tamaño y a la organización del equipo.** Con tres personas y un plazo fijo, no hay capacidad para frentes simultáneos. Un ciclo secuencial con una versión funcional al final de cada incremento hace más fácil repartir el trabajo, controlar la ruta crítica y gestionar la configuración.
 6. **Tolera el cambio del alcance.** Los requisitos de los módulos posteriores se detallan al iniciar su incremento, con la retroalimentación del anterior. Esto facilita incorporar ajustes, algo importante porque la funcionalidad de la extensión es una decisión del equipo que se concreta más tarde.
+
+
+```mermaid
+flowchart TD
+    A["6.4.2 Definición de necesidades y requisitos de los interesados<br/>(se ejecuta una sola vez)"]
+
+    subgraph CICLO["Se repite en cada incremento (1, 2 y 3)"]
+        direction TB
+        B["6.4.3 Definición de requisitos del sistema/software"]
+        C["6.4.4 Definición de la arquitectura"]
+        D["6.4.5 Definición del diseño"]
+        E["6.4.7 Implementación"]
+        F["6.4.8 Integración"]
+        G["6.4.9 Verificación"]
+        H["6.4.10 Transición"]
+        I["6.4.11 Validación"]
+        B --> C --> D --> E --> F --> G --> H --> I
+    end
+
+    A --> B
+    I --> J{"¿Quedan incrementos?"}
+    J -- "Sí: retroalimentación y puntaje SUS" --> B
+    J -- "No" --> K(["VetReminder completo entregado"])
+```
