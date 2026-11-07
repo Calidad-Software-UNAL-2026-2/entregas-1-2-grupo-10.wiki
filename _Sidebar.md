@@ -21,7 +21,9 @@
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
-  - _(agregar aquí cada proceso caracterizado: 07c-Proceso-Nombre, 07d-Proceso-Nombre, ... mínimo tres)_
+  - [[07c-Proceso-Verificacion]]
+  - [[07d-Proceso-Aseguramiento-Calidad]]
+  - [[07e-Proceso-Evaluacion-Control]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]

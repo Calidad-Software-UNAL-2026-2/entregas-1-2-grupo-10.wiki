@@ -14,9 +14,9 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | @DavidCastro88 (David) | Paso 5 — gestión de riesgos |
 | @ByronArenilla (Byron) | Paso 6 — estimación, cronograma y presupuesto |
-| @JemPak (Juan José) | Paso 7 — proceso 1: *(se define en 07a)* |
-| @DavidCastro88 (David) | Paso 7 — proceso 2: *(se define en 07a)* |
-| @ByronArenilla (Byron) | Paso 7 — proceso 3: *(se define en 07a)* |
+| @JemPak (Juan José) | Paso 7 — proceso 1: [6.4.9 Verificación](07c-Proceso-Verificacion) |
+| @DavidCastro88 (David) | Paso 7 — proceso 2: [6.3.8 Aseguramiento de la calidad](07d-Proceso-Aseguramiento-Calidad) |
+| @ByronArenilla (Byron) | Paso 7 — proceso 3: [6.3.2 Evaluación y control del proyecto](07e-Proceso-Evaluacion-Control) |
 
 > **Nota sobre el reparto.** El equipo tiene tres integrantes para cinco
 > ejercicios de *tailoring*. Por eso David y Byron lideran dos ejercicios cada
