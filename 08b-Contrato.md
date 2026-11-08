@@ -149,3 +149,152 @@ tramita como cambio.
 
 **Quinto. Solicitudes rechazadas.** Las solicitudes rechazadas quedan
 registradas en una lista de mejoras para versiones posteriores a la 1.0.
+
+### Cláusulas de plazo, pagos y penalizaciones
+
+> Redacta @ByronArenilla (T34). Usa las mismas partes de las cláusulas
+> anteriores: **EL CONTRATANTE** (cliente) y **EL CONTRATISTA** (consultora).
+> Las fechas salen de los Milestones H1 a H5 y de
+> [[06c-Cronograma-PERT-Ruta-Critica]]. La numeración definitiva se ajusta a
+> la estructura general del contrato.
+
+#### CLÁUSULA — PLAZO DE EJECUCIÓN
+
+**Primero. Plazo total.** El plazo es de **seis (6) meses**, contados desde la
+firma del acta de inicio, prevista para el lunes 1 de febrero de 2027, hasta el
+**viernes 30 de julio de 2027**. Si el acta de inicio se firma en otra fecha,
+todas las fechas de esta cláusula se mueven el mismo número de días hábiles.
+
+**Segundo. Entregas por hito.** EL CONTRATISTA entregará cada hito para
+aceptación, con su informe de verificación y la demostración de la cláusula de
+aceptación, a más tardar en estas fechas:
+
+| Hito | Qué se entrega | Fecha contractual de entrega |
+|---|---|---|
+| H1 — Línea base técnica | Requisitos refinados y aprobados con las clínicas piloto, arquitectura, entorno con integración continua y sistema de diseño accesible | 2 de marzo de 2027 |
+| H2 — Incremento 1 | Cuentas, perfiles de mascotas y recordatorios por *push* y correo, verificados y validados en el piloto (SUS) | 22 de abril de 2027 |
+| H3 — Incremento 2 | Historial médico, portal veterinario y consultas rápidas, verificados y validados | 27 de mayo de 2027 |
+| H4 — Incremento 3 | Conector con las clínicas que tengan API (o importación CSV), cuidadores compartidos y pruebas de sistema | 7 de julio de 2027 |
+| H5 — Entrega final | VetReminder 1.0 publicada en Google Play y App Store, código fuente, documentación, manuales y capacitación | 30 de julio de 2027 |
+
+La fecha de H5 incluye un margen de 8 días hábiles sobre la fecha planificada
+(19 de julio). Ese margen es del proyecto y lo administra EL CONTRATISTA
+según el plan de control del cronograma del PMP ([[08a-PMP]], sección 6.3).
+
+**Tercero. Suspensión.** El plazo se suspende, mediante acta firmada por las
+partes, por fuerza mayor o caso fortuito, o por causas atribuibles a EL
+CONTRATANTE (cláusula de exoneraciones). Al reanudar, el plazo se amplía en
+los mismos días hábiles de la suspensión.
+
+**Cuarto. Prórrogas.** El plazo solo se prorroga por otrosí, después del
+procedimiento de control de cambios.
+
+#### CLÁUSULA — VALOR Y FORMA DE PAGO
+
+**Primero. Valor.** El contrato es de **precio global fijo**. Su valor total es
+de **[VALOR TOTAL] pesos colombianos**, IVA incluido, y corresponde al
+presupuesto total de [[06b-Presupuesto-Curva-S]] (línea base de costo más
+reservas). Incluye el personal, los servicios en la nube durante la ejecución
+y las herramientas del proyecto. No incluye las cuentas de Apple Developer
+Program y Google Play Console, que EL CONTRATANTE abre y paga a su nombre, ni
+los costos de operación después de la aceptación final.
+
+**Segundo. Pagos por hito.** EL CONTRATANTE pagará así:
+
+| Pago | Condición | Porcentaje del valor |
+|---|---|---|
+| Pago anticipado | Firma del acta de inicio y entrega de la póliza de buen manejo del anticipo | 10 % |
+| Hito H1 | Acta de aceptación de H1 | 10 % |
+| Hito H2 | Acta de aceptación de H2 | 25 % |
+| Hito H3 | Acta de aceptación de H3 | 25 % |
+| Hito H4 | Acta de aceptación de H4 | 20 % |
+| Hito H5 | Acta de aceptación final y entrega del código fuente, las cuentas, los proyectos de Firebase de producción y la documentación | 10 % |
+
+Los porcentajes siguen el esfuerzo de cada hito: los incrementos 1 y 2
+concentran la mayor parte de la construcción (814 y 859 horas del análisis de
+puntos de función). El último pago funciona como retención: solo se paga
+cuando EL CONTRATANTE tiene en su poder todo lo necesario para operar
+VetReminder sin EL CONTRATISTA.
+
+**Tercero. Plazo de pago.** Cada pago se hace dentro de los **treinta (30) días
+calendario** siguientes a la firma del acta y la radicación de la factura. Un
+hito que queda aceptado sin respuesta de EL CONTRATANTE en el plazo de la
+cláusula de aceptación se paga igual que uno aceptado con acta.
+
+**Cuarto. Mora de EL CONTRATANTE.** Si un pago se retrasa más de treinta (30)
+días calendario, EL CONTRATISTA puede, con aviso escrito de cinco (5) días
+hábiles, suspender el trabajo hasta recibir el pago. El plazo se amplía en los
+días de suspensión y el valor en mora causa intereses a la tasa legal.
+
+**Quinto. Pago de los cambios.** El valor de un cambio aprobado por otrosí se
+paga junto con el hito en el que se entrega.
+
+#### CLÁUSULA — PENALIZACIONES POR RETRASO
+
+**Primero. Retraso en un hito intermedio (H1 a H4).** Si EL CONTRATISTA entrega
+un hito intermedio más de **cinco (5) días hábiles** después de su fecha
+contractual, pagará una multa del **0,5 % del valor del pago de ese hito por
+cada día hábil** de retraso después de esos cinco días, con un máximo del 10 %
+de ese pago. La multa se descuenta del pago del hito.
+
+**Segundo. Reintegro si se recupera el plazo.** Los cuatro hitos intermedios
+están en la ruta crítica, así que un retraso temprano se puede recuperar
+después. Si la entrega final se acepta a más tardar el 30 de julio de 2027,
+EL CONTRATANTE reintegra las multas de los hitos intermedios junto con el
+último pago. Así la multa premia recuperar el plazo y no solo castiga el
+retraso.
+
+**Tercero. Retraso en la entrega final (H5).** Si la entrega final se hace
+después del 30 de julio de 2027, EL CONTRATISTA pagará una multa del **0,2 % del
+valor total del contrato por cada día hábil** de retraso, con un máximo del
+10 % del valor total.
+
+**Cuarto. Entregar a tiempo pero incompleto.** Entregar un hito en la fecha sin
+que cumpla los criterios de aceptación no evita la multa. EL CONTRATISTA tiene
+**diez (10) días hábiles** para corregir lo que EL CONTRATANTE señale. Si la
+corrección supera ese plazo, la multa se cuenta desde la fecha contractual del
+hito, no desde la fecha de la corrección.
+
+**Quinto. Tope y consecuencia.** La suma de todas las multas no puede superar
+el **10 % del valor total del contrato**. Si se alcanza el tope, EL CONTRATANTE
+puede declarar el incumplimiento, terminar el contrato y hacer efectiva la
+póliza de cumplimiento según la cláusula de terminación.
+
+**Sexto. Procedimiento.** EL CONTRATANTE informa por escrito el retraso y el
+valor de la multa. EL CONTRATISTA tiene tres (3) días hábiles para responder
+con su evidencia, por ejemplo una exoneración de la cláusula siguiente. Si no
+responde o la respuesta no se acepta, la multa se descuenta del pago
+siguiente.
+
+#### CLÁUSULA — EXONERACIONES Y ESCENARIOS PREVISTOS
+
+**Primero. Cuándo no hay multa.** No hay multa, y el plazo del hito afectado se
+amplía en los días de afectación, cuando el retraso se debe a una de estas
+causas, que salen del registro de riesgos del proyecto:
+
+| Escenario | Riesgo | Condición para la exoneración |
+|---|---|---|
+| Una clínica no tiene API documentada o no entrega sus credenciales de prueba antes de que termine ACT-17 | [RSG-11](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/49) | Se aplica el cuarto punto de la cláusula de control de cambios: la integración con esa clínica pasa a importación CSV. |
+| Google Play o App Store rechaza la app o demora su revisión más de cinco (5) días hábiles | [RSG-15](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/53) | EL CONTRATISTA envió la app cumpliendo las políticas de la tienda vigentes en la fecha de envío y corrigió cada observación en un máximo de tres (3) días hábiles. |
+| Falla de Firebase, Google o Apple que supera el acuerdo de servicio del proveedor | [RSG-08](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/105) | La falla está registrada en la página de estado del proveedor. Esos periodos tampoco cuentan para medir la disponibilidad de RNF-10. |
+| EL CONTRATANTE no abre las cuentas de las tiendas antes de ACT-04, las clínicas piloto no asisten a una validación o un pago está en mora | — | EL CONTRATISTA lo informó por escrito cuando ocurrió. |
+| Fuerza mayor o caso fortuito, según el artículo 64 del Código Civil colombiano | — | Se firma el acta de suspensión. |
+| Cambio de alcance aprobado | [RSG-03](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/75) | El nuevo plazo queda fijado en el otrosí del cambio. |
+
+**Segundo. Lo que no exonera.** Son responsabilidad de EL CONTRATISTA y no
+eximen de las multas:
+
+1. La ausencia o rotación de su personal
+   ([RSG-13](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/51)).
+   Debe reemplazar a la persona con un perfil equivalente en un máximo de
+   cinco (5) días hábiles.
+2. Los errores de estimación o los retrasos propios en las actividades de la
+   ruta crítica
+   ([RSG-12](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/50)).
+3. Un rechazo de las tiendas por incumplir una política que ya estaba vigente
+   al enviar la app.
+
+**Tercero. Aviso oportuno.** Para reclamar una exoneración, EL CONTRATISTA debe
+avisar por escrito dentro de los **dos (2) días hábiles** siguientes a conocer
+la causa, con su evidencia y el efecto estimado en el plazo. Si avisa tarde,
+pierde el derecho a la exoneración por los días anteriores al aviso.
