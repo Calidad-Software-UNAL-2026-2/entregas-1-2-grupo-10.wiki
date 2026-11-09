@@ -4,7 +4,7 @@
 
 - **Nombre del proceso:** 6.4.9 Verificación (ISO/IEC/IEEE 12207:2017) · CMMI VER
 - **Relacionado con (de la tabla de selección de 07a):** Calidad (también riesgos y ruta crítica)
-- **Justificación de la selección:** Es el único punto donde se comprueba que los 17 RNF alcanzan su umbral antes de liberar cada incremento. Si falla, los defectos de rendimiento, seguridad o usabilidad llegan a los usuarios y a la aceptación del cliente. Está en 22 elementos de las tres tablas de [[07a-Aplicacion-Normativa]].
+- **Justificación de la selección:** Es el único punto donde se comprueba que los 17 RNF alcanzan su umbral antes de liberar cada incremento. Si falla, los defectos de rendimiento, seguridad o usabilidad llegan a los usuarios y a la aceptación del cliente. Está en 24 elementos de las tres tablas de [[07a-Aplicacion-Normativa]].
 - **Lidera el tailoring:** @JemPak (Juan José)
 
 ## 2. Caracterización según ISO/IEC/IEEE 12207:2017

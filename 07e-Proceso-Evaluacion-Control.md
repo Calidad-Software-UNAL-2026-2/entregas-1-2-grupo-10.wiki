@@ -4,7 +4,7 @@
 
 - **Nombre del proceso:** 6.3.2 Evaluación y control del proyecto (ISO/IEC/IEEE 12207:2017) · CMMI PMC
 - **Relacionado con (de la tabla de selección de 07a):** Ruta crítica (también riesgos)
-- **Justificación de la selección:** Controla las 16 actividades críticas y el colchón de 8 días. Si falla, un retraso en cualquiera de ellas se convierte en incumplimiento del plazo contractual sin que nadie lo detecte. Está en 20 elementos de las tres tablas de [[07a-Aplicacion-Normativa]].
+- **Justificación de la selección:** Controla las 16 actividades críticas y el colchón de 8 días. Si falla, un retraso en cualquiera de ellas se convierte en incumplimiento del plazo contractual sin que nadie lo detecte. Está en 21 elementos de las tres tablas de [[07a-Aplicacion-Normativa]].
 - **Lidera el tailoring:** @ByronArenilla (Byron)
 
 ## 2. Caracterización según ISO/IEC/IEEE 12207:2017

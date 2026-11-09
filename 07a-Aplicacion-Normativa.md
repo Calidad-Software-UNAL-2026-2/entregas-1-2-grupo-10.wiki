@@ -5,10 +5,8 @@
 Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03a-Mapa-Procesos-Caracterizacion]]) están involucrados en la gestión de calidad, riesgos y ruta crítica. Complete las tres tablas siguientes.
 
 > **Estado:** tablas construidas con los requisitos no funcionales RNF-01 a
-> RNF-17, los riesgos registrados a la fecha (RSG-01 a RSG-05 y RSG-11 a
-> RSG-15) y las 16 actividades críticas de [[06c-Cronograma-PERT-Ruta-Critica]].
-> Cuando se registren RSG-06 a RSG-10, se actualiza la tabla 1.2 y se
-> confirma la selección.
+> RNF-17, los 15 riesgos del registro (RSG-01 a RSG-15) y las 16 actividades
+> críticas de [[06c-Cronograma-PERT-Ruta-Critica]].
 
 La columna **N.º** cuenta cuántos requisitos, riesgos o actividades involucran
 a cada proceso. Es el dato que se usa para aplicar el principio de Pareto en
@@ -39,20 +37,20 @@ la sección 2.
 
 | Proceso del ciclo de vida | ¿Está involucrado en la gestión de riesgos? (Cuál/Cuáles Riesgos) | Cómo se involucra | N.º |
 |---|---|---|---|
-| 6.1.2 Suministro | Sí: RSG-03, RSG-05, RSG-11, RSG-14 | El contrato fija el control de cambios, la medición de la meta, el alcance de la integración y las responsabilidades legales. | 4 |
-| 6.3.1 Planificación del proyecto | Sí: RSG-12, RSG-13 | El plan define el colchón de cronograma y la redistribución del trabajo. | 2 |
-| 6.3.2 Evaluación y control del proyecto | Sí: RSG-03, RSG-12, RSG-13, RSG-15 | El seguimiento semanal detecta desviaciones y activa las contingencias. | 4 |
-| 6.3.4 Gestión de riesgos | Sí: todos los registrados | Identifica, analiza y trata cada riesgo. | 10 |
+| 6.1.2 Suministro | Sí: RSG-03, RSG-05, RSG-07, RSG-08, RSG-11, RSG-14 | El contrato fija el control de cambios, la medición de la meta, el tratamiento de datos personales, la exclusión de las caídas de proveedores, el alcance de la integración y las responsabilidades legales. | 6 |
+| 6.3.1 Planificación del proyecto | Sí: RSG-09, RSG-12, RSG-13 | El plan define el colchón de cronograma, la redistribución del trabajo y la parte de la reserva de contingencia para infraestructura. | 3 |
+| 6.3.2 Evaluación y control del proyecto | Sí: RSG-03, RSG-09, RSG-12, RSG-13, RSG-15 | El seguimiento semanal detecta desviaciones de cronograma y de consumo de Firebase y activa las contingencias. | 5 |
+| 6.3.4 Gestión de riesgos | Sí: todos los registrados (RSG-01 a RSG-15) | Identifica, analiza y trata cada riesgo. | 15 |
 | 6.3.5 Gestión de la configuración | Sí: RSG-03, RSG-13 | Controla los cambios aprobados y conserva el conocimiento versionado. | 2 |
-| 6.3.7 Medición | Sí: RSG-02, RSG-04, RSG-05 | Mide el uso del portal, el SUS y el indicador de la meta del 70 %. | 3 |
-| 6.3.8 Aseguramiento de la calidad | Sí: RSG-01, RSG-02, RSG-04, RSG-05, RSG-14, RSG-15 | Revisa supuestos y requisitos, prototipos, el plan de medición, los avisos legales de las consultas y el cumplimiento de las políticas de las tiendas. | 6 |
+| 6.3.7 Medición | Sí: RSG-02, RSG-04, RSG-05, RSG-08, RSG-09, RSG-10 | Mide el uso del portal, el SUS, el indicador de la meta del 70 %, la disponibilidad real, el consumo de Firebase y los tiempos de respuesta. | 6 |
+| 6.3.8 Aseguramiento de la calidad | Sí: RSG-01, RSG-02, RSG-04, RSG-05, RSG-07, RSG-14, RSG-15 | Revisa supuestos y requisitos, prototipos, el plan de medición, el cumplimiento de la Ley 1581, los avisos legales de las consultas y las políticas de las tiendas. | 7 |
 | 6.4.2 Necesidades y requisitos de los interesados | Sí: RSG-01, RSG-02 | Las necesidades mal levantadas originan requisitos ambiguos y baja adopción. | 2 |
-| 6.4.3 Requisitos del sistema/software | Sí: RSG-01, RSG-05 | Requisitos sin criterio verificable o meta sin indicador. | 2 |
-| 6.4.4 Definición de la arquitectura | Sí: RSG-11 | Adaptadores por proveedor e importación CSV para no depender de una API. | 1 |
-| 6.4.5 Definición del diseño | Sí: RSG-02, RSG-04 | Diseño del portal y de las pantallas con usuarios reales. | 2 |
-| 6.4.7 Implementación | Sí: RSG-11 | Construcción del conector con las clínicas. | 1 |
+| 6.4.3 Requisitos del sistema/software | Sí: RSG-01, RSG-05, RSG-07 | Requisitos sin criterio verificable, meta sin indicador o sin el consentimiento y los derechos que exige la Ley 1581. | 3 |
+| 6.4.4 Definición de la arquitectura | Sí: RSG-06, RSG-08, RSG-11 | Correo como canal de respaldo de las notificaciones, diseño sobre el SLA de Firebase y adaptadores e importación CSV para las clínicas. | 3 |
+| 6.4.5 Definición del diseño | Sí: RSG-02, RSG-04, RSG-09, RSG-10 | Diseño del portal y de las pantallas con usuarios reales, y modelo de Firestore con índices, paginación y límites de adjuntos. | 4 |
+| 6.4.7 Implementación | Sí: RSG-07, RSG-10, RSG-11 | Cifrado de los datos, compresión de adjuntos y construcción del conector con las clínicas. | 3 |
 | 6.4.8 Integración | Sí: RSG-11 | Conexión con los sistemas de las clínicas. | 1 |
-| 6.4.9 Verificación | Sí: RSG-04, RSG-15 | Pruebas de usabilidad y revisión previa al envío a las tiendas. | 2 |
+| 6.4.9 Verificación | Sí: RSG-04, RSG-06, RSG-10, RSG-15 | Pruebas de usabilidad, entrega de notificaciones en varios dispositivos, pruebas de rendimiento y revisión previa al envío a las tiendas. | 4 |
 | 6.4.10 Transición | Sí: RSG-02, RSG-15 | Capacitación a veterinarios y publicación en las tiendas. | 2 |
 | 6.4.11 Validación | Sí: RSG-02, RSG-04, RSG-05 | Piloto con usuarios: uso del portal, SUS y línea base de la meta. | 3 |
 
@@ -87,19 +85,19 @@ más requisitos, riesgos o actividades y cuya falla afectaría a más elementos
 a la vez. Hay dos ajustes:
 
 - **Calidad:** 6.4.3 y 6.4.9 empatan con 17. Se elige **6.4.9 Verificación**
-  porque también aparece en los riesgos (2) y en la ruta crítica (3), y porque
+  porque también aparece en los riesgos (4) y en la ruta crítica (3), y porque
   la definición de requisitos ya tuvo su *tailoring* normativo en el Paso 2
   ([[02a-Tailoring-Normativo-Requisitos]], CMMI RD).
-- **Riesgos:** 6.3.4 Gestión de riesgos tiene el N.º más alto (10), pero es el
+- **Riesgos:** 6.3.4 Gestión de riesgos tiene el N.º más alto (15), pero es el
   ejercicio de *tailoring* del Paso 5 ([[05a-Intro-Gestion-Riesgos]]) y
   repetirlo no aporta. Se elige el siguiente, **6.3.8 Aseguramiento de la
-  calidad** (6), que además está en la tabla de calidad (6) y en la de ruta
+  calidad** (7), que además está en la tabla de calidad (6) y en la de ruta
   crítica (4).
 
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
-| [6.4.9 Verificación](07c-Proceso-Verificacion) | Calidad (también riesgos y ruta crítica) | Es el único punto donde se comprueba que los 17 RNF alcanzan su umbral antes de liberar cada incremento. Si falla, los defectos de rendimiento, seguridad o usabilidad llegan a los usuarios y a la aceptación del cliente. Está en 22 elementos de las tres tablas. |
-| [6.3.8 Aseguramiento de la calidad](07d-Proceso-Aseguramiento-Calidad) | Riesgos (también calidad y ruta crítica) | Es la revisión independiente que detecta a tiempo supuestos falsos, prototipos poco usables, incumplimientos legales y de las tiendas. Si falla, varios riesgos se materializan sin aviso. Está en 16 elementos de las tres tablas. |
-| [6.3.2 Evaluación y control del proyecto](07e-Proceso-Evaluacion-Control) | Ruta crítica (también riesgos) | Controla las 16 actividades críticas y el colchón de 8 días. Si falla, un retraso en cualquiera de ellas se convierte en incumplimiento del plazo contractual sin que nadie lo detecte. Está en 20 elementos de las tres tablas. |
+| [6.4.9 Verificación](07c-Proceso-Verificacion) | Calidad (también riesgos y ruta crítica) | Es el único punto donde se comprueba que los 17 RNF alcanzan su umbral antes de liberar cada incremento. Si falla, los defectos de rendimiento, seguridad o usabilidad llegan a los usuarios y a la aceptación del cliente. Está en 24 elementos de las tres tablas. |
+| [6.3.8 Aseguramiento de la calidad](07d-Proceso-Aseguramiento-Calidad) | Riesgos (también calidad y ruta crítica) | Es la revisión independiente que detecta a tiempo supuestos falsos, prototipos poco usables, incumplimientos legales y de las tiendas. Si falla, varios riesgos se materializan sin aviso. Está en 17 elementos de las tres tablas. |
+| [6.3.2 Evaluación y control del proyecto](07e-Proceso-Evaluacion-Control) | Ruta crítica (también riesgos) | Controla las 16 actividades críticas y el colchón de 8 días. Si falla, un retraso en cualquiera de ellas se convierte en incumplimiento del plazo contractual sin que nadie lo detecte. Está en 21 elementos de las tres tablas. |
 
 > Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
