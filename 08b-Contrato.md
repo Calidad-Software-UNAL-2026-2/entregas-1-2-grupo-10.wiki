@@ -1,22 +1,57 @@
 # Paso 8.3 — Contrato
 
-_Seguir la forma y estructura explicada en clase. Adaptar cláusulas de
-alcance, penalizaciones y entregables a los riesgos y dominio ya
-identificados (no dejarlo genérico — eso es lo que distingue el nivel
-Sobresaliente/Excelente en la matriz de niveles)._
+> Contrato de desarrollo de software entre el cliente que adquiere VetReminder
+> y la consultora que lo desarrolla. Sigue la estructura vista en clase:
+> identificación de las partes, consideraciones, cláusulas y firmas. Las
+> cláusulas de alcance, aceptación, cambios, plazo, pagos, penalizaciones y
+> exoneraciones están atadas a los requisitos, al cronograma, al presupuesto y
+> a los riesgos del proyecto. Los datos de identificación de las partes se
+> completan al firmar.
+
+**CONTRATO DE DESARROLLO DE SOFTWARE N.º VR-001-2027**
+
+Entre los suscritos:
+
+- **EL CONTRATANTE:** [razón social de la empresa dueña de VetReminder],
+  sociedad identificada con NIT [número], con domicilio en Bogotá D. C.,
+  representada legalmente por [nombre], identificado con cédula de ciudadanía
+  [número], quien en adelante se denomina **EL CONTRATANTE**.
+- **EL CONTRATISTA:** Consultora del Grupo 10 S. A. S., sociedad identificada
+  con NIT [número], con domicilio en Bogotá D. C., representada legalmente por
+  [nombre], identificado con cédula de ciudadanía [número], quien en adelante
+  se denomina **EL CONTRATISTA**.
+
+Hemos acordado celebrar el presente contrato, previas las siguientes
+
+## Consideraciones
+
+1. EL CONTRATANTE necesita una aplicación móvil que centralice y automatice
+   los recordatorios de vacunas, chequeos y tratamientos de las mascotas, y
+   que conecte a los dueños con su veterinario y su clínica (enunciado de
+   VetReminder y [[02c-Necesidades-Negocio]]).
+2. EL CONTRATISTA presentó la propuesta técnica y económica contenida en el
+   Plan de Gestión del Proyecto ([[08a-PMP]]), con la línea base de
+   requisitos, el cronograma ([[06c-Cronograma-PERT-Ruta-Critica]]) y el
+   presupuesto ([[06b-Presupuesto-Curva-S]]).
+3. Las partes identificaron los riesgos del proyecto en el registro de riesgos
+   (RSG-01 a RSG-15) y acuerdan en este contrato cómo se reparten sus
+   consecuencias.
+4. VetReminder tratará datos personales de los dueños de las mascotas, por lo
+   que el contrato debe cumplir la Ley 1581 de 2012 y sus decretos
+   reglamentarios.
 
 ## Cláusulas
 
-_(desarrollar según lo visto en clase)_
+#### CLÁUSULA PRIMERA — OBJETO
 
-### Cláusulas de alcance, aceptación y control de cambios
+EL CONTRATISTA se obliga a desarrollar, verificar, publicar y entregar a EL
+CONTRATANTE la aplicación VetReminder 1.0 para Android e iOS, el portal web
+para veterinarios y clínicas y el conector con los sistemas de las clínicas,
+con el alcance, el plazo, el valor y las condiciones de calidad de este
+contrato. EL CONTRATANTE se obliga a pagar el valor pactado y a cumplir las
+obligaciones que le corresponden.
 
-> Redacta @JemPak (T35). En este contrato, **EL CONTRATANTE** es el cliente
-> que adquiere VetReminder y **EL CONTRATISTA** es la consultora que lo
-> desarrolla. La numeración definitiva de estas cláusulas se ajusta a la
-> estructura general del contrato.
-
-#### CLÁUSULA — ALCANCE DEL CONTRATO
+#### CLÁUSULA SEGUNDA — ALCANCE DEL CONTRATO
 
 **Primero. Qué se contrata.** EL CONTRATISTA desarrollará, verificará y
 pondrá en producción la aplicación VetReminder según los requisitos de la
@@ -63,7 +98,7 @@ prueba de las APIs de las clínicas antes de que termine la actividad ACT-17.
 Si un supuesto no se cumple, se aplica el procedimiento de control de cambios
 de este contrato.
 
-#### CLÁUSULA — ACEPTACIÓN DE LOS ENTREGABLES
+#### CLÁUSULA TERCERA — ACEPTACIÓN DE LOS ENTREGABLES
 
 **Primero. Criterios de aceptación.** Cada incremento y la entrega final se
 aceptan cuando se cumplen, al mismo tiempo, estas condiciones objetivas:
@@ -113,7 +148,7 @@ ACT-25, a más tardar el 30 de julio de 2027, cuando los tres incrementos están
 aceptados, la versión 1.0 está publicada en las tiendas y se entregaron el
 código fuente, la documentación y la capacitación.
 
-#### CLÁUSULA — CONTROL DE CAMBIOS
+#### CLÁUSULA CUARTA — CONTROL DE CAMBIOS
 
 **Primero. Qué es un cambio.** Es cualquier solicitud que agregue, quite o
 modifique un requisito de la línea base, un entregable o un supuesto del
@@ -150,15 +185,7 @@ tramita como cambio.
 **Quinto. Solicitudes rechazadas.** Las solicitudes rechazadas quedan
 registradas en una lista de mejoras para versiones posteriores a la 1.0.
 
-### Cláusulas de plazo, pagos y penalizaciones
-
-> Redacta @ByronArenilla (T34). Usa las mismas partes de las cláusulas
-> anteriores: **EL CONTRATANTE** (cliente) y **EL CONTRATISTA** (consultora).
-> Las fechas salen de los Milestones H1 a H5 y de
-> [[06c-Cronograma-PERT-Ruta-Critica]]. La numeración definitiva se ajusta a
-> la estructura general del contrato.
-
-#### CLÁUSULA — PLAZO DE EJECUCIÓN
+#### CLÁUSULA QUINTA — PLAZO DE EJECUCIÓN
 
 **Primero. Plazo total.** El plazo es de **seis (6) meses**, contados desde la
 firma del acta de inicio, prevista para el lunes 1 de febrero de 2027, hasta el
@@ -189,30 +216,35 @@ los mismos días hábiles de la suspensión.
 **Cuarto. Prórrogas.** El plazo solo se prorroga por otrosí, después del
 procedimiento de control de cambios.
 
-#### CLÁUSULA — VALOR Y FORMA DE PAGO
+#### CLÁUSULA SEXTA — VALOR Y FORMA DE PAGO
 
 **Primero. Valor.** El contrato es de **precio global fijo**. Su valor total es
-de **[VALOR TOTAL] pesos colombianos**, IVA incluido, y corresponde al
-presupuesto total de [[06b-Presupuesto-Curva-S]] (línea base de costo más
-reservas). Incluye el personal, los servicios en la nube durante la ejecución
+de **cuatrocientos cincuenta y nueve millones ciento setenta y cuatro mil
+doscientos sesenta y nueve pesos colombianos (COP 459.174.269)**, IVA
+incluido. Corresponde al presupuesto total de [[06b-Presupuesto-Curva-S]]
+(COP 335.531.070: línea base de costo con la reserva de contingencia, más la
+reserva de gestión), más la utilidad de EL CONTRATISTA (15 %) y el IVA (19 %). Incluye el personal, los servicios en la nube durante la ejecución
 y las herramientas del proyecto. No incluye las cuentas de Apple Developer
 Program y Google Play Console, que EL CONTRATANTE abre y paga a su nombre, ni
 los costos de operación después de la aceptación final.
 
 **Segundo. Pagos por hito.** EL CONTRATANTE pagará así:
 
-| Pago | Condición | Porcentaje del valor |
-|---|---|---|
-| Pago anticipado | Firma del acta de inicio y entrega de la póliza de buen manejo del anticipo | 10 % |
-| Hito H1 | Acta de aceptación de H1 | 10 % |
-| Hito H2 | Acta de aceptación de H2 | 25 % |
-| Hito H3 | Acta de aceptación de H3 | 25 % |
-| Hito H4 | Acta de aceptación de H4 | 20 % |
-| Hito H5 | Acta de aceptación final y entrega del código fuente, las cuentas, los proyectos de Firebase de producción y la documentación | 10 % |
+| Pago | Condición | Porcentaje del valor | Valor (COP) |
+|---|---|---|---|
+| Pago anticipado | Firma del acta de inicio y entrega de la póliza de buen manejo del anticipo | 10 % | 45.917.427 |
+| Hito H1 | Acta de aceptación de H1 | 10 % | 45.917.427 |
+| Hito H2 | Acta de aceptación de H2 | 25 % | 114.793.567 |
+| Hito H3 | Acta de aceptación de H3 | 25 % | 114.793.567 |
+| Hito H4 | Acta de aceptación de H4 | 20 % | 91.834.854 |
+| Hito H5 | Acta de aceptación final y entrega del código fuente, las cuentas, los proyectos de Firebase de producción y la documentación | 10 % | 45.917.427 |
 
 Los porcentajes siguen el esfuerzo de cada hito: los incrementos 1 y 2
 concentran la mayor parte de la construcción (814 y 859 horas del análisis de
-puntos de función). El último pago funciona como retención: solo se paga
+puntos de función), y los pagos acumulados siguen de cerca la curva S del
+costo planificado (20 % pagado en H1 frente a 17 % del costo; 45 % frente a
+49 % en H2; 70 % frente a 71 % en H3; 90 % frente a 93 % en H4). El último
+pago funciona como retención: solo se paga
 cuando EL CONTRATANTE tiene en su poder todo lo necesario para operar
 VetReminder sin EL CONTRATISTA.
 
@@ -229,7 +261,7 @@ días de suspensión y el valor en mora causa intereses a la tasa legal.
 **Quinto. Pago de los cambios.** El valor de un cambio aprobado por otrosí se
 paga junto con el hito en el que se entrega.
 
-#### CLÁUSULA — PENALIZACIONES POR RETRASO
+#### CLÁUSULA SÉPTIMA — PENALIZACIONES POR RETRASO
 
 **Primero. Retraso en un hito intermedio (H1 a H4).** Si EL CONTRATISTA entrega
 un hito intermedio más de **cinco (5) días hábiles** después de su fecha
@@ -266,7 +298,7 @@ con su evidencia, por ejemplo una exoneración de la cláusula siguiente. Si no
 responde o la respuesta no se acepta, la multa se descuenta del pago
 siguiente.
 
-#### CLÁUSULA — EXONERACIONES Y ESCENARIOS PREVISTOS
+#### CLÁUSULA OCTAVA — EXONERACIONES Y ESCENARIOS PREVISTOS
 
 **Primero. Cuándo no hay multa.** No hay multa, y el plazo del hito afectado se
 amplía en los días de afectación, cuando el retraso se debe a una de estas
@@ -298,3 +330,199 @@ eximen de las multas:
 avisar por escrito dentro de los **dos (2) días hábiles** siguientes a conocer
 la causa, con su evidencia y el efecto estimado en el plazo. Si avisa tarde,
 pierde el derecho a la exoneración por los días anteriores al aviso.
+
+
+#### CLÁUSULA NOVENA — OBLIGACIONES DE EL CONTRATISTA
+
+1. Ejecutar el proyecto según el Plan de Gestión del Proyecto ([[08a-PMP]]),
+   con el personal y la dedicación de su sección 5.1.2, y reemplazar a quien
+   salga del proyecto con un perfil equivalente en un máximo de cinco (5) días
+   hábiles.
+2. Entregar cada hito con su informe de verificación y cumplir los criterios
+   de la cláusula de aceptación.
+3. Enviar a EL CONTRATANTE el informe semanal de avance y el informe mensual
+   de costos con el valor ganado, y avisar por escrito, dentro de los dos (2)
+   días hábiles siguientes a conocerlo, cualquier hecho que ponga en riesgo un
+   hito.
+4. Mantener actualizado el registro de riesgos y presentarlo en cada revisión
+   de hito.
+5. Tratar los datos personales como encargado del tratamiento, según la
+   cláusula de datos personales.
+6. Publicar la app con la cuenta de EL CONTRATANTE, cumpliendo las políticas
+   vigentes de Google Play y App Store.
+7. Entregar, en la aceptación final, el código fuente, el repositorio, los
+   proyectos de Firebase de producción, las credenciales y la documentación,
+   y retirar sus accesos ese mismo día.
+8. Capacitar a los veterinarios y al personal de las clínicas piloto.
+
+#### CLÁUSULA DÉCIMA — OBLIGACIONES DE EL CONTRATANTE
+
+1. Pagar el valor del contrato en la forma y los plazos pactados.
+2. Abrir y pagar a su nombre las cuentas de Apple Developer Program y Google
+   Play Console durante la primera semana del proyecto, para que estén listas
+   antes de ACT-04.
+3. Disponer de al menos dos clínicas piloto que participen en el refinamiento
+   de requisitos (ACT-02) y en las tres validaciones (ACT-10, ACT-16 y
+   ACT-21), y gestionar las credenciales de prueba de las APIs de las clínicas
+   antes de que termine ACT-17.
+4. Designar un representante con autoridad para aprobar cambios y firmar las
+   actas, y responder las solicitudes de aceptación y de cambio en los plazos
+   de este contrato.
+5. Como responsable del tratamiento de los datos personales, adoptar la
+   política de tratamiento de datos y registrar la base de datos ante la
+   autoridad si la ley lo exige.
+6. Contratar una póliza de responsabilidad civil que cubra el uso de las
+   consultas rápidas antes de la publicación de la versión 1.0 (ACT-24), y
+   exigir en el acuerdo de vinculación con cada clínica que el contenido
+   profesional de las respuestas es responsabilidad del veterinario
+   ([RSG-14](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/52)).
+
+#### CLÁUSULA DÉCIMA PRIMERA — GARANTÍAS Y PÓLIZAS
+
+**Primero. Garantía de funcionamiento.** Durante los **sesenta (60) días
+calendario** siguientes a la aceptación final, EL CONTRATISTA corregirá sin
+costo los defectos de VetReminder 1.0 que impidan cumplir un requisito
+aceptado. Los defectos de severidad alta se atienden en un máximo de dos (2)
+días hábiles y los demás, en diez (10) días hábiles. La garantía no cubre
+cambios de alcance, fallas de los proveedores de la nube ni modificaciones
+hechas por terceros.
+
+**Segundo. Pólizas.** EL CONTRATISTA constituirá a favor de EL CONTRATANTE, con
+una aseguradora legalmente establecida en Colombia, las siguientes pólizas:
+
+| Amparo | Valor asegurado | Vigencia |
+|---|---|---|
+| Buen manejo del anticipo | 100 % del anticipo | Plazo del contrato y cuatro (4) meses más |
+| Cumplimiento | 10 % del valor del contrato | Plazo del contrato y cuatro (4) meses más |
+| Calidad y correcto funcionamiento | 10 % del valor del contrato | Desde la aceptación final y durante la garantía, más dos (2) meses |
+| Pago de salarios y prestaciones sociales | 5 % del valor del contrato | Plazo del contrato y tres (3) años más |
+
+Su costo está incluido en el valor del contrato ([[06b-Presupuesto-Curva-S]]).
+
+#### CLÁUSULA DÉCIMA SEGUNDA — PROPIEDAD INTELECTUAL
+
+Los derechos patrimoniales de autor sobre el código fuente, los diseños, la
+documentación y demás productos desarrollados para este contrato pertenecen a
+EL CONTRATANTE desde su pago, conforme al artículo 20 de la Ley 23 de 1982
+sobre obras por encargo. EL CONTRATISTA conserva los derechos morales y la
+propiedad de las herramientas y componentes genéricos que ya tenía antes del
+contrato, sobre los cuales concede a EL CONTRATANTE una licencia gratuita,
+perpetua y no exclusiva para usar VetReminder. Las librerías de código abierto
+se usan según sus propias licencias, que EL CONTRATISTA lista en la
+documentación técnica.
+
+#### CLÁUSULA DÉCIMA TERCERA — CONFIDENCIALIDAD
+
+Las partes mantendrán en reserva la información técnica, comercial y
+financiera que conozcan por este contrato, incluida la información de las
+clínicas y sus sistemas. La obligación se extiende a los empleados de cada
+parte, que firman un compromiso de confidencialidad, y dura hasta dos (2)
+años después de terminado el contrato. No es confidencial la información que
+ya era pública o que una autoridad exija revelar.
+
+#### CLÁUSULA DÉCIMA CUARTA — TRATAMIENTO DE DATOS PERSONALES
+
+**Primero. Roles.** EL CONTRATANTE es el **responsable** del tratamiento de los
+datos personales de los dueños, cuidadores y veterinarios que usan
+VetReminder. EL CONTRATISTA es el **encargado** del tratamiento durante la
+ejecución del contrato, según la Ley 1581 de 2012 y el Decreto 1074 de 2015.
+
+**Segundo. Obligaciones de EL CONTRATISTA como encargado.** Tratar los datos
+solo para desarrollar y probar VetReminder; incluir en la app la aceptación
+expresa de la política de datos y la opción de consultar y eliminar los datos
+(RF-07); cifrar la información sensible (RNF-01 y RNF-06); restringir el
+acceso a quien lo necesite; avisar a EL CONTRATANTE de cualquier incidente de
+seguridad dentro de las veinticuatro (24) horas siguientes a conocerlo; y
+eliminar o anonimizar los datos de los pilotos en el cierre del proyecto.
+
+**Tercero. Responsabilidad.** Cada parte responde por los incumplimientos de
+la ley que le sean atribuibles según su rol
+([RSG-07](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/104)).
+
+#### CLÁUSULA DÉCIMA QUINTA — RESPONSABILIDAD E INDEMNIDAD
+
+**Primero. Consultas rápidas.** Las consultas rápidas de VetReminder son
+orientación y no reemplazan la consulta presencial ni constituyen diagnóstico
+(Ley 576 de 2000). EL CONTRATISTA cumple con implementar los avisos, la
+aceptación de los términos de uso antes de cada consulta (RF-33), la opción
+«requiere consulta presencial» (RF-34) y la alerta de síntomas de alarma
+(RF-37). El contenido profesional de las respuestas no es responsabilidad de
+EL CONTRATISTA.
+
+**Segundo. Límite.** Salvo dolo o culpa grave, la responsabilidad total de EL
+CONTRATISTA por este contrato no supera el valor del contrato.
+
+**Tercero. Indemnidad.** EL CONTRATISTA mantendrá indemne a EL CONTRATANTE
+frente a reclamos de terceros por violación de derechos de propiedad
+intelectual atribuibles a EL CONTRATISTA, y frente a reclamos laborales de su
+personal.
+
+#### CLÁUSULA DÉCIMA SEXTA — TERMINACIÓN
+
+El contrato termina por: (a) el cumplimiento de su objeto y la firma del acta
+de aceptación final; (b) mutuo acuerdo escrito; (c) incumplimiento grave de una
+de las partes que no se corrija dentro de los quince (15) días hábiles
+siguientes al aviso escrito de la otra; (d) alcanzar el tope de multas de la
+cláusula de penalizaciones, a decisión de EL CONTRATANTE; o (e) fuerza mayor que
+impida ejecutarlo por más de treinta (30) días calendario. Si termina antes de
+tiempo, se paga a EL CONTRATISTA el trabajo aceptado hasta la fecha, EL
+CONTRATISTA entrega todo lo desarrollado y, si la causa es su incumplimiento,
+EL CONTRATANTE puede hacer efectiva la póliza de cumplimiento. Las partes
+firman un acta de liquidación dentro de los treinta (30) días calendario
+siguientes a la terminación.
+
+#### CLÁUSULA DÉCIMA SÉPTIMA — SOLUCIÓN DE CONTROVERSIAS
+
+Las diferencias se resuelven primero por **arreglo directo** entre los
+representantes de las partes, dentro de los quince (15) días hábiles
+siguientes al aviso escrito. Si no hay acuerdo, se acude a **conciliación** en
+el Centro de Arbitraje y Conciliación de la Cámara de Comercio de Bogotá. Si la
+conciliación fracasa, la controversia la decide un **tribunal de arbitramento**
+de ese centro, con un árbitro, que decide en derecho, según la Ley 1563 de
+2012. Las diferencias puramente técnicas sobre si un requisito se cumple
+pueden someterse antes a un perito técnico elegido por las partes.
+
+#### CLÁUSULA DÉCIMA OCTAVA — CESIÓN Y SUBCONTRATACIÓN
+
+EL CONTRATISTA no puede ceder este contrato ni subcontratar su ejecución sin
+autorización escrita de EL CONTRATANTE. La contratación de servicios
+comerciales en la nube (Firebase, correo transaccional, herramientas de
+prueba) no se considera subcontratación.
+
+#### CLÁUSULA DÉCIMA NOVENA — AUTONOMÍA E INEXISTENCIA DE RELACIÓN LABORAL
+
+EL CONTRATISTA ejecuta el contrato con autonomía técnica y administrativa y con
+su propio personal. No existe relación laboral entre EL CONTRATANTE y el
+personal de EL CONTRATISTA, quien paga sus salarios, prestaciones y aportes a
+la seguridad social.
+
+#### CLÁUSULA VIGÉSIMA — DOCUMENTOS DEL CONTRATO Y NOTIFICACIONES
+
+**Primero. Documentos.** Hacen parte de este contrato: el Plan de Gestión del
+Proyecto ([[08a-PMP]]), la línea base de requisitos (issues MOD-00 a MOD-07),
+el cronograma ([[06c-Cronograma-PERT-Ruta-Critica]]), el presupuesto
+([[06b-Presupuesto-Curva-S]]), el registro de riesgos, las actas de aceptación
+y los otrosíes. Si hay contradicción, prevalece este contrato y después el
+documento más reciente.
+
+**Segundo. Notificaciones.** Las comunicaciones se hacen por escrito a los
+correos electrónicos que las partes registren en el acta de inicio. Las
+solicitudes de cambio y los avisos de riesgo se registran además como issue
+del proyecto.
+
+#### CLÁUSULA VIGÉSIMA PRIMERA — PERFECCIONAMIENTO, EJECUCIÓN Y DOMICILIO
+
+El contrato se perfecciona con la firma de las partes y se ejecuta desde la
+firma del acta de inicio y la aprobación de las pólizas. Para todos los
+efectos, el domicilio contractual es Bogotá D. C.
+
+## Firmas
+
+En constancia se firma en Bogotá D. C., el [día] de [mes] de 2027, en dos (2)
+ejemplares del mismo valor.
+
+| EL CONTRATANTE | EL CONTRATISTA |
+|---|---|
+| [Nombre del representante legal] | [Nombre del representante legal] |
+| [Razón social], NIT [número] | Consultora del Grupo 10 S. A. S., NIT [número] |
+| Firma: ______________________ | Firma: ______________________ |
