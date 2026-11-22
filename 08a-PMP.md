@@ -40,7 +40,7 @@
 |---|---|---|---|
 | 0.1 | 8 nov 2026 | Todas | Estructura completa según la ISO/IEC/IEEE 16326 y redacción de las cláusulas 1 a 4, 6.1, 6.2 y 6.7. |
 | 0.2 | 8 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Planificación del proyecto (estimación, personal, recursos, capacitación, actividades, cronograma, recursos, presupuesto y adquisiciones), control del cronograma y del presupuesto con valor ganado, y pagos por hito. |
-| 0.3 | 21 nov 2026 | 1.1.4, 5.2.4, 6.5, 7, 8, 10 | Cifras del presupuesto y reservas, plan de aseguramiento de la calidad, entrega del producto y planes de los procesos de soporte (8.1 a 8.9). |
+| 0.3 | 21 nov 2026 | 1.1.4, 5.2.4, 6.5, 7, 8, 9, 10 | Cifras del presupuesto y reservas, plan de aseguramiento de la calidad, entrega del producto y planes de los procesos de soporte (8.1 a 8.9) y plan de garantía (9.1). |
 
 Las versiones anteriores y el detalle de cada cambio quedan en el historial de
 la wiki (pestaña *History* de esta página).
@@ -1135,10 +1135,33 @@ limitación aceptada por el tamaño del equipo.
 
 ## 9. Planes adicionales
 
-**Brecha:** el contrato no exige planes adicionales (por ejemplo, de
-seguridad física, de pruebas independientes o de soporte posterior a la
-entrega). La garantía después de la aceptación, si el contrato la fija, se
-documentará como plan adicional en la siguiente versión del PMP.
+### 9.1 Plan de garantía
+
+La cláusula de garantías de [[08b-Contrato]] fija **60 días calendario** de
+garantía después de la aceptación final (hasta mediados de septiembre de
+2027).
+
+- **Qué cubre:** defectos de la versión 1.0 que impidan cumplir un requisito
+  aceptado. No cubre cambios de alcance, fallas de los proveedores de la nube
+  ni cambios hechos por terceros.
+- **Cómo se reporta:** EL CONTRATANTE registra el defecto como issue en el
+  repositorio, que ya es suyo, y EL CONTRATISTA conserva un acceso de lectura y
+  de *pull request* solo para la garantía.
+- **Tiempos de atención:** severidad alta en 2 días hábiles; los demás en 10.
+- **Quién lo atiende:** el desarrollador *backend* y un desarrollador móvil,
+  con revisión entre pares y el mismo flujo de despliegue de la sección 8.4.
+- **Costo:** sin línea propia en el presupuesto; se paga con la reserva de
+  gestión que no se haya usado y, si no alcanza, con la utilidad
+  ([[06b-Presupuesto-Curva-S]]).
+- **Cierre:** al terminar la garantía, EL CONTRATISTA retira su acceso y se
+  firma el acta de liquidación.
+
+La privacidad de los datos, que la norma menciona como posible plan
+adicional, ya está cubierta en la cláusula de datos personales del contrato y
+en la sección 8.5.
+
+**Brecha:** el contrato no exige otros planes adicionales (seguridad física,
+pruebas independientes o soporte después de la garantía).
 
 ## 10. Anexos e índice
 
@@ -1160,5 +1183,5 @@ documentará como plan adicional en la siguiente versión del PMP.
 | 4.2 Plan de mejora de procesos | Parcial: solo mejoras dentro del proyecto; no hay programa organizacional. |
 | 6.5 Plan de aseguramiento de la calidad | Sin evaluación formal del proceso con un modelo externo; la evaluación de proveedores se limita a vigilar el acuerdo de servicio. |
 | 6.6 Gestión de subcontratistas | No aplica: no hay subcontratistas. |
-| 9 Planes adicionales | No hay planes adicionales exigidos. |
+| 9 Planes adicionales | Solo el plan de garantía; el contrato no exige otros. |
 | 10 Índice | No se genera índice alfabético. |
