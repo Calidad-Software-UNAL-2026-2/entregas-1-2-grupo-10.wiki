@@ -18,7 +18,7 @@ Cuando cualquiera de los cuidadores marque un recordatorio como cumplido, el sis
 
 Consistencia y oportunidad en la sincronización entre cuidadores (atributo: confiabilidad y seguridad de acceso).
 
-Cuando un cuidador confirme un recordatorio como cumplido, el cambio deberá reflejarse en los dispositivos de todos los cuidadores del perfil en máximo 5 segundos bajo conexión estable. Si no hay conexión, el cambio se sincronizará automáticamente al reconectarse.
+Cuando un cuidador confirme un recordatorio como cumplido, el cambio deberá reflejarse en los dispositivos de todos los cuidadores del perfil en máximo 5 segundos bajo conexión estable. Si el cuidador que confirma no tiene conexión, el cambio queda guardado en su dispositivo y se sincroniza con los demás en máximo 5 segundos después de recuperar la conexión. Esta métrica quedó en RNF-15.
 
 El sistema deberá garantizar que ningún recordatorio ya confirmado vuelva a notificarse a otro cuidador del mismo perfil (0 notificaciones duplicadas tras la confirmación, medido en las pruebas de aceptación).
 
@@ -36,6 +36,6 @@ Revisado por @JemPak el 5 de noviembre de 2026.
 
 - Se agregó al inicio la declaración explícita de que la extensión es una
   decisión del equipo, como pide la rúbrica.
-- Pendiente para el autor: la sincronización sin conexión no tiene un umbral
-  medible. Se sugiere, por ejemplo, «el cambio se sincroniza en máximo
-  5 segundos después de recuperar la conexión».
+- La sincronización sin conexión no tenía un umbral medible. Se fijó en
+  máximo 5 segundos después de recuperar la conexión, igual que en RNF-15
+  (resuelto el 21 de noviembre de 2026).
