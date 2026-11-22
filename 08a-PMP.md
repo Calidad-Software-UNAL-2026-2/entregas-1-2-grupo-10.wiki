@@ -8,9 +8,8 @@
 > proyecto se declaran como **brecha**.
 >
 > **Estado de redacción:** cláusulas 1 a 4, 6.1, 6.2 y 6.7 por @JemPak;
-> cláusulas 5, 6.3 y 6.4 por @ByronArenilla; cláusulas 6.5, 7 y 8 a
-> cargo de @DavidCastro88. Las secciones marcadas *«Pendiente»* se completan
-> antes de la entrega.
+> cláusulas 5, 6.3 y 6.4 por @ByronArenilla; cláusulas 6.5, 7 y 8 asignadas a
+> @DavidCastro88 (T32). Todas las cláusulas están redactadas.
 
 ---
 
@@ -41,6 +40,7 @@
 |---|---|---|---|
 | 0.1 | 8 nov 2026 | Todas | Estructura completa según la ISO/IEC/IEEE 16326 y redacción de las cláusulas 1 a 4, 6.1, 6.2 y 6.7. |
 | 0.2 | 8 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Planificación del proyecto (estimación, personal, recursos, capacitación, actividades, cronograma, recursos, presupuesto y adquisiciones), control del cronograma y del presupuesto con valor ganado, y pagos por hito. |
+| 0.3 | 21 nov 2026 | 1.1.4, 5.2.4, 6.5, 7, 8, 10 | Cifras del presupuesto y reservas, plan de aseguramiento de la calidad, entrega del producto y planes de los procesos de soporte (8.1 a 8.9). |
 
 Las versiones anteriores y el detalle de cada cambio quedan en el historial de
 la wiki (pestaña *History* de esta página).
@@ -75,12 +75,16 @@ integra.
 | Mapa de procesos | [[03a-Mapa-Procesos-Caracterizacion]] (sección 4) |
 | EDT de VetReminder | [[04b-Declaracion-Alcance]] (sección 5) |
 | Gantt semanal | [[06c-Cronograma-PERT-Ruta-Critica]] (sección 5) |
+| Curva S del costo planificado | [[06b-Presupuesto-Curva-S]] (sección 6) |
 
 ## Lista de tablas
 
-Tablas principales de este documento: hitos (1.1.4), interfaces externas
-(4.6.1), matriz de responsabilidades (4.6.3) y procedimiento de cambio de
-alcance (6.2).
+Tablas principales de este documento: hitos y presupuesto (1.1.4),
+interfaces externas (4.6.1), matriz de responsabilidades (4.6.3),
+procedimiento de cambio de alcance (6.2), mecanismos de calidad (6.5),
+entregas (7), resumen de los procesos de soporte (8), categorías de decisión
+(8.2), plan de documentación (8.5.1), plan de comunicación (8.5.2), medidas
+(8.7) y revisiones (8.8).
 
 ---
 
@@ -195,9 +199,20 @@ terminar a tiempo cercana al 97 % ([[06c-Cronograma-PERT-Ruta-Critica]]).
 
 **Esfuerzo y presupuesto.** El análisis de puntos de función da 252 PF
 ajustados, unas 2.016 horas de construcción (814, 859 y 344 horas por
-incremento) ([[06a-Intro-Estimacion]]). *Pendiente:* el presupuesto total, las
-reservas de contingencia y de gestión y la curva S se resumen aquí cuando
-estén en [[06b-Presupuesto-Curva-S]].
+incremento) ([[06a-Intro-Estimacion]]). El presupuesto se armó actividad por
+actividad, con 4.015 horas de personal ([[06b-Presupuesto-Curva-S]]):
+
+| Concepto | Valor (COP) |
+|---|---|
+| Costo estimado (personal, servicios, licencias, equipos y pólizas) | 296.973.400 |
+| Reserva de contingencia (riesgos identificados) | 22.580.000 |
+| **Línea base de costo** | **319.553.400** |
+| Reserva de gestión (5 %) | 15.977.670 |
+| **Presupuesto total** | **335.531.070** |
+| Valor del contrato (con utilidad del 15 % e IVA del 19 %) | 459.174.269 |
+
+La curva S de 06b es el valor planificado contra el que se mide el avance
+(secciones 6.3 y 6.4).
 
 **Pagos.** El valor del contrato se paga por hitos, cada pago atado al acta
 de aceptación del hito: 10 % de anticipo al firmar el acta de inicio, 10 % en
@@ -596,9 +611,12 @@ recurso, en la hoja de [[06b-Presupuesto-Curva-S]]:
   imprevistos. Línea base = costo + contingencia; presupuesto total = línea
   base + reserva de gestión.
 
-**Brecha temporal:** las cifras por actividad, el total y las reservas se
-completan en [[06b-Presupuesto-Curva-S]] (T25). Este PMP no repite las
-cifras: cuando estén, se resume el total en la sección 1.1.4.
+Las cifras por actividad, las reservas y la curva S están en
+[[06b-Presupuesto-Curva-S]] y en su hoja de cálculo; el total se resume en la
+sección 1.1.4. El costo por hito de las actividades es de COP 38,7 millones en
+H1, 69,8 en H2, 53,2 en H3, 56,5 en H4 y 20,2 en H5, más la gestión continua
+del líder (COP 50,2 millones) y los otros costos (COP 8,4 millones), que se
+reparten en todo el proyecto.
 
 #### 5.2.5 Plan de adquisiciones
 
@@ -766,7 +784,37 @@ con el número de usuarios y de recordatorios (RSG-09).
 
 ### 6.5 Plan de aseguramiento de la calidad
 
-*Pendiente — a cargo de @DavidCastro88 (T32).*
+Este plan aplica el proceso 6.3.8 Aseguramiento de la calidad, caracterizado
+en [[07d-Proceso-Aseguramiento-Calidad]]. Según la ISO 16326 (5.6.5), dice con
+qué mecanismos se mide y controla la calidad de los procesos de trabajo y de
+sus productos.
+
+**Mecanismos.**
+
+| Mecanismo | Sobre qué | Cuándo | Responsable | Evidencia |
+|---|---|---|---|---|
+| Revisión entre pares | Cada *pull request* | Continua | Un desarrollador distinto del autor | Aprobación en GitHub |
+| Verificación | RF y RNF del incremento | ACT-09, ACT-15 y ACT-20 | Analista de pruebas | Informe de verificación ([[07c-Proceso-Verificacion]]) |
+| Validación con usuarios | Incremento completo, SUS | ACT-10, ACT-16 y ACT-21 | Líder y analista de pruebas | Resultados del piloto y encuesta SUS |
+| Auditoría de producto | Requisitos, prototipos, consentimiento y reglas de seguridad, avisos legales de las consultas, ficha de las tiendas | Tabla de momentos de 07d | Líder (el analista audita el trabajo del líder) | Issue con el label `calidad` y lista de chequeo |
+| Auditoría de proceso | Revisión entre pares, control de cambios, gestión de riesgos y verificación | Cierre de cada incremento | Líder | Issue `calidad` |
+| Revisión conjunta | Avance, riesgos y no conformidades | Cada hito | Líder y cliente | Acta de aceptación del hito |
+
+**Criterios.** Los mismos de la aceptación (sección 4.5): criterios
+Dado/Cuando/Entonces de los RF, umbrales de los RNF y ningún defecto abierto
+de severidad alta. Las no conformidades se clasifican en altas (bloquean el
+cierre del incremento), medias (se corrigen en el incremento siguiente) y
+observaciones.
+
+**Proveedores.** La norma pide evaluar y controlar a los proveedores. El
+proyecto no tiene subcontratistas (6.6). A los servicios comerciales
+(Firebase, Google, Apple y el correo) se les controla el acuerdo de servicio
+con el monitor externo de disponibilidad (RNF-10) y la página de estado del
+proveedor, como pide la exoneración de RSG-08 en [[08b-Contrato]].
+
+**Evaluación del proceso.** Las retrospectivas de cada incremento (4.2) revisan
+los hallazgos por tipo y proponen mejoras. No hay una evaluación formal del
+proceso con un modelo externo; esa es parte de la brecha de 4.2.
 
 ### 6.6 Plan de gestión de subcontratistas
 
@@ -803,40 +851,285 @@ El cierre ocurre en ACT-25 (aceptación final y cierre, 14 al 19 de julio de
 
 ## 7. Entrega del producto
 
-*Pendiente — a cargo de @DavidCastro88 (T32).*
+**Enfoque.** La entrega es **incremental**: cada incremento se publica como
+versión de prueba y la versión 1.0 se publica al final. Así el cliente y las
+clínicas piloto usan el producto desde abril y la publicación final no es la
+primera vez que la app pasa por las tiendas.
+
+| Entrega | Qué se entrega | Cómo | Cuándo |
+|---|---|---|---|
+| Incrementos 1, 2 y 3 | App de prueba y portal en el entorno de pruebas | Google Play (prueba interna), TestFlight y Firebase Hosting de pruebas | H2, H3 y H4 |
+| VetReminder 1.0 | App para Android e iOS | Google Play y App Store, con la cuenta del cliente (ACT-24) | 14 jul 2027 |
+| Portal veterinario | Portal web en producción | Firebase Hosting del proyecto de producción | 14 jul 2027 |
+| Código fuente y configuración | Repositorio con la etiqueta `v1.0`, reglas de seguridad, funciones en la nube y guía de despliegue | Transferencia del repositorio de GitHub y del proyecto de Firebase de producción al cliente | 19 jul 2027 (H5) |
+| Documentación | Manual de usuario del dueño, manual del portal para veterinarios y clínicas, manual técnico de operación (despliegue, respaldo, monitoreo y alertas de costo) | Wiki y PDF en el repositorio (ACT-22) | 6 jul 2027 |
+| Capacitación | Sesiones prácticas con las clínicas piloto y guía de una página | Presencial o virtual (ACT-23) | 12 jul 2027 |
+| Instrumento de la meta del 70 % | Encuesta dentro de la app y tablero del indicador configurados (O-9) | Dentro de la versión 1.0 | 14 jul 2027 |
+
+**Empaque y entrega física.** No hay entrega física. El «empaque» son los
+binarios firmados para cada tienda y la versión etiquetada en el repositorio.
+Las credenciales (Firebase, correo, dominio y tiendas) se entregan en un acta,
+por un canal cifrado, y la consultora retira sus accesos el día de la
+aceptación final.
+
+**Flujo de información.**
+- *Dentro del proyecto:* el desarrollador *backend* prepara la versión y la
+  publica en el entorno de pruebas; el analista de pruebas confirma que pasó
+  la verificación; el líder autoriza el envío a las tiendas.
+- *Hacia afuera:* el cliente abre las cuentas de las tiendas desde la semana 1
+  y aprueba la ficha de la app (textos, capturas y política de privacidad).
+  Las clínicas piloto reciben aviso de cada versión de prueba y la
+  convocatoria a la validación. Google y Apple revisan la app (RSG-15).
 
 ---
 
 ## 8. Planes de los procesos de soporte
 
-*Pendiente — a cargo de @DavidCastro88 (T32).*
+Los procesos de soporte duran todo el proyecto. La ISO 16326 (5.8) pide que
+cada plan diga roles, responsabilidades, autoridad, cronograma, presupuesto,
+recursos, factores de riesgo y productos de trabajo. Esta tabla lo resume y
+cada subsección lo detalla. El costo de todos está dentro de la gestión
+continua del líder y de las horas de cada rol en [[06b-Presupuesto-Curva-S]];
+ninguno tiene una línea de presupuesto propia.
+
+| Proceso | Responsable (autoridad) | Cronograma | Recursos | Riesgos | Productos |
+|---|---|---|---|---|---|
+| 8.1 Supervisión y entorno | Líder | Diario y semanal | Mensajería, Project | RSG-12, RSG-13 | Reunión semanal, tablero |
+| 8.2 Decisiones | Según la categoría (tabla 8.2) | Cuando surge la necesidad | Issues | RSG-03, RSG-12 | Issue de decisión |
+| 8.3 Riesgos | Líder (aprueba); cada responsable de riesgo | Semanal (ruta crítica) y cierre de incremento | Issues, vista «Registro de Riesgos» | Todos | Registro de riesgos |
+| 8.4 Configuración | *Backend* (ejecuta), líder (aprueba líneas base) | Continuo; líneas base en H1 a H5 | GitHub, Firebase | RSG-03 | Líneas base etiquetadas |
+| 8.5 Información | Líder | Semanal, mensual y por hito | Wiki, correo | RSG-07 | Informes, documentación |
+| 8.6 Aseguramiento de la calidad | Líder (el analista audita al líder) | Cierre de incremento y momentos de 07d | Listas de chequeo | RSG-04, 07, 14 y 15 | Issues `calidad` |
+| 8.7 Medición | Líder y analista de pruebas | Semanal y por incremento | Hoja del presupuesto, Crashlytics, monitor | RSG-05, RSG-10 | Indicadores |
+| 8.8 Revisiones y auditorías | Líder | Hitos, semanal y continuo | Project, actas | RSG-12 | Actas e informes |
+| 8.9 Verificación y validación | Analista de pruebas | ACT-09/10, 15/16 y 20/21 | Dispositivos, entorno de pruebas | RSG-04, RSG-06 | Informes de verificación y validación |
 
 ### 8.1 Supervisión del proyecto y entorno de trabajo
-*Pendiente.*
+
+**Instrucción diaria.** El líder publica cada lunes en el Project las tareas
+de la semana por persona, sacadas de las actividades `[ACT-XX]` en curso. Cada
+día hay un mensaje corto por persona en el canal del equipo (qué hizo, qué
+hará y qué lo bloquea), y los bloqueos se resuelven en el mismo día o se
+convierten en un issue.
+
+**Entorno de trabajo.** El equipo es remoto. La información fluye por tres
+canales con reglas claras: lo que se decide va a un issue, lo que se
+construye va al repositorio y lo urgente va a la mensajería. Cada rol decide
+dentro de su campo sin pedir permiso: el *backend*, el modelo de datos; el
+UX/UI, el diseño visual; el analista, cómo probar. Lo que afecta a otro rol o
+a la ruta crítica se consulta con el líder.
+
+**Metas.** Las del equipo son las de los hitos (fecha, RNF verificados y cero
+defectos altos). Las individuales salen de las actividades de cada persona:
+por ejemplo, para el analista de pruebas, un informe de verificación completo
+al cierre de cada incremento.
+
+**Desacuerdos.** Las diferencias técnicas se discuten con datos en el issue
+(una medición o un prototipo). Si no hay acuerdo en dos días, decide quien
+tiene la autoridad según la tabla de 8.2 y la decisión queda escrita.
 
 ### 8.2 Gestión de decisiones
-*Pendiente.*
+
+| Categoría | Cuándo surge | Estrategia | Quién decide y quién participa | Criterio de éxito |
+|---|---|---|---|---|
+| Técnica (alternativas de diseño) | Dos o más opciones de arquitectura o de librería | Comparar las opciones contra los RNF afectados, con un prototipo si hace falta | Decide el *backend* o el móvil responsable; aprueba el líder si afecta la arquitectura | El RNF afectado pasa la verificación sin rehacer el diseño |
+| Problema reportado | Defecto de la verificación, la validación o una auditoría | Clasificar por severidad: los altos se corrigen antes de cerrar el incremento | Analista de pruebas clasifica; desarrollador corrige | Cero defectos altos abiertos al cierre del incremento |
+| Riesgo sobre el umbral | Se cumple el disparador de un riesgo | Ejecutar el plan de contingencia del issue `[RSG-XX]` | Responsable del riesgo propone; líder aprueba el uso de la contingencia | El hito afectado se cumple dentro del colchón |
+| Cambio de alcance | Solicitud del cliente o de una clínica | Procedimiento de 6.2 | Cliente aprueba por escrito; líder analiza el impacto | Análisis en 3 días hábiles; ningún trabajo sin aprobación |
+| Paso al siguiente hito | Cierre de un incremento | Recomendación del líder con los criterios de 4.5 ([[07e-Proceso-Evaluacion-Control]]) | Líder recomienda; cliente firma el acta | Acta firmada a tiempo y pago del hito |
+| Oportunidad | Una mejora que no estaba prevista | Se trata como cambio de alcance o se deja para después de la 1.0 | Cliente | No mueve la ruta crítica |
+
+Cada decisión queda en un issue con las opciones consideradas, la elegida y
+el porqué. El resultado se revisa en la retrospectiva del incremento y las
+decisiones que cambian una línea base se informan según 8.5.
 
 ### 8.3 Gestión de riesgos
-*Pendiente.*
+
+El plan de riesgos es el de [[05a-Intro-Gestion-Riesgos]] (proceso 6.3.4 y
+CMMI RSKM), y el registro son los 15 issues `[RSG-XX]` de la vista «Registro de
+Riesgos».
+
+- **Análisis inicial:** hecho en la planificación. Los riesgos se clasifican
+  en técnicos, de negocio y de gestión, con probabilidad e impacto en tres
+  niveles. Cubren los factores que pide la norma: la relación con el cliente y
+  los contractuales (RSG-03, RSG-14), los tecnológicos (RSG-06, RSG-08, RSG-10),
+  los de tamaño y complejidad (RSG-11), los de personal (RSG-13), los de
+  cronograma y presupuesto (RSG-09, RSG-12) y los de aceptación (RSG-02,
+  RSG-04).
+- **Contingencia:** todo riesgo de impacto Alto tiene un plan con disparador.
+  Su costo esperado es la reserva de contingencia de COP 22,58 millones
+  ([[06b-Presupuesto-Curva-S]]).
+- **Seguimiento:** cada semana para los riesgos de la ruta crítica (RSG-11 y
+  RSG-12) y al cierre de cada incremento para todo el registro. Cada
+  responsable actualiza su issue cuando cambia el estado del riesgo.
+- **Comunicación:** el perfil de riesgos va en el informe de cada hito al
+  cliente. Un riesgo que se materializa se avisa el mismo día al líder y, si
+  afecta un hito, al cliente dentro de los dos días hábiles que pide la
+  cláusula de exoneraciones de [[08b-Contrato]].
 
 ### 8.4 Gestión de la configuración
-*Pendiente.*
+
+**Identificación.** Son elementos de configuración el código de la app, el
+portal y las funciones en la nube; las reglas de seguridad de Firebase; los
+scripts de prueba; la wiki (requisitos, planes y este PMP); y los issues de
+requisitos, riesgos y actividades. Cada uno se identifica por su ruta en el
+repositorio o por su ID (RF-XX, RNF-XX, RSG-XX, ACT-XX).
+
+**Control.** La rama principal está protegida: nada se integra sin *pull
+request*, revisión aprobada e integración continua en verde. Los cambios a
+los requisitos o al plan pasan por el control de cambios (6.2). No hay un
+comité de control de cambios separado: el líder hace de comité y el cliente
+aprueba lo que cambia el alcance, el plazo o el valor.
+
+**Líneas base.** Requisitos y arquitectura en H1; producto de cada incremento
+en H2, H3 y H4; versión 1.0 en H5. Cada línea base es una etiqueta en el
+repositorio (`h1-linea-base`, `v0.1`, `v0.2`, `v0.3`, `v1.0`) y una versión
+del PMP (1.2). Cuando se crea o cambia una línea base se avisa al equipo en el
+Project y al cliente en el informe de hito.
+
+**Estado y auditoría.** El tablero del Project muestra el estado de cada
+cambio en curso. Antes de cada hito, el aseguramiento de la calidad revisa que
+la etiqueta corresponda a lo verificado (8.6).
+
+**Versiones.** Las versiones de prueba y la 1.0 se generan desde la
+integración continua con el número de versión de la etiqueta, para que lo
+publicado en las tiendas sea exactamente lo verificado.
+
+**Herramientas.** Git y GitHub (repositorio, *pull requests*, Actions, Issues
+y Projects) y tres proyectos de Firebase separados por entorno.
 
 ### 8.5 Gestión de la información
-*Pendiente.* (Documentación; comunicación y publicidad.)
+
+**Qué se gestiona y dónde.** Los requisitos, riesgos y actividades viven en los
+Issues; los planes y la documentación, en la wiki; el código, en el
+repositorio; los datos de los pilotos, en el proyecto de Firebase de pruebas.
+El líder es responsable de la información de gestión; cada rol, de la de su
+campo.
+
+**Protección.** Los datos personales de los pilotos se tratan según la Ley
+1581 de 2012 (RSG-07): consentimiento expreso, acceso solo para quien lo
+necesita y eliminación o anonimización en el cierre (6.7). La información del
+cliente (credenciales, datos de las clínicas) se guarda en el gestor de
+secretos de Firebase o se entrega por un canal cifrado, nunca en el
+repositorio. Todo el equipo firma un compromiso de confidencialidad en la
+semana 1 (5.1.4).
+
+#### 8.5.1 Documentación
+
+| Documento | Entregable | Plantilla o norma | Quién lo prepara | Quién lo revisa | Fecha de la versión base |
+|---|---|---|---|---|---|
+| Línea base de requisitos | No | Formularios de Issues (RF, RNF) | Líder y equipo | Clínicas piloto y cliente | H1 (2 mar 2027) |
+| Documento de arquitectura | No | Diagramas en la wiki | *Backend* | Líder y analista | ACT-03 (25 feb 2027) |
+| Diseño detallado de cada incremento | No | Wiki y prototipos | UX/UI, móvil y *backend* | Líder | ACT-06, ACT-11, ACT-17 |
+| Estrategia e informes de verificación | Sí | [[07c-Proceso-Verificacion]] | Analista de pruebas | Líder | ACT-09, ACT-15, ACT-20 |
+| Registros de auditoría | No | Lista de chequeo de 07d | Líder | Analista de pruebas | Cada incremento |
+| Manual de usuario y manual del portal | Sí | Guía con capturas, lenguaje sencillo | UX/UI y móvil | Analista y una clínica piloto | ACT-22 (6 jul 2027) |
+| Manual técnico de operación | Sí | Wiki del repositorio | *Backend* | Líder | ACT-22 (6 jul 2027) |
+| Código fuente y pruebas automatizadas | Sí | Repositorio | Desarrolladores | Revisión entre pares | H5 (19 jul 2027) |
+| Este PMP | Sí (con el contrato) | ISO/IEC/IEEE 16326 | Líder | Equipo y cliente | Firma del contrato |
+
+Las versiones de revisión se distribuyen al equipo en la wiki; las versiones
+base de los entregables, al cliente con el acta del hito.
+
+#### 8.5.2 Comunicación y publicidad
+
+| Qué | Para quién | Formato | Frecuencia | Responsable |
+|---|---|---|---|---|
+| Estado diario | Equipo | Mensaje en el canal | Diaria | Cada integrante |
+| Reunión de seguimiento | Equipo | Reunión de 45 min con el tablero | Semanal (viernes) | Líder |
+| Informe semanal | Cliente | Correo: avance, SPI y CPI, riesgos, no conformidades y decisiones pendientes | Semanal | Líder |
+| Informe de costos | Cliente | PV, EV, AC, CPI y EAC con la curva S real | Mensual | Líder |
+| Revisión de hito | Cliente y responsable de la consultora | Reunión, demostración y acta | Cada hito | Líder |
+| Aviso de versión de prueba y convocatoria | Clínicas piloto | Correo | Cada incremento | Líder |
+
+**Escalamiento.** Un tema que el equipo no resuelve en dos días hábiles sube al
+líder; si el líder no lo resuelve en tres días hábiles o requiere al cliente,
+sube a la revisión con el cliente o al responsable de la consultora.
+
+**Publicidad.** El lanzamiento comercial y el mercadeo de VetReminder no hacen
+parte del alcance: no están en la EDT de [[04b-Declaracion-Alcance]] ni en el
+contrato, y los hace el cliente. El
+proyecto solo entrega la ficha de las tiendas con textos y capturas.
+
+**Glosario.** Los términos y siglas del proyecto están en la sección 3. Este
+plan se actualiza con cada versión del PMP (1.2).
 
 ### 8.6 Aseguramiento de la calidad
-*Pendiente.*
+
+El plan de mecanismos está en la sección 6.5 y la caracterización del proceso
+en [[07d-Proceso-Aseguramiento-Calidad]]. Esta sección explica cómo se
+relaciona con los demás procesos:
+
+- **Con la verificación y la validación (8.9):** el aseguramiento de la
+  calidad no repite las pruebas, revisa que se hayan hecho según la estrategia
+  y que cada RNF tenga su resultado.
+- **Con las revisiones y auditorías (8.8):** las auditorías de calidad son uno
+  de los tipos de revisión del proyecto.
+- **Con la configuración (8.4):** antes de cada hito revisa que la línea base
+  etiquetada sea la verificada.
+- **Con los riesgos (8.3):** audita los productos que mitigan RSG-01, 02, 04,
+  05, 07, 14 y 15.
 
 ### 8.7 Medición
-*Pendiente.*
+
+| Necesidad de información | Medida | Definición y fuente | Frecuencia | Umbral o uso |
+|---|---|---|---|---|
+| ¿Vamos a tiempo? | SPI | EV / PV con la curva S de [[06b-Presupuesto-Curva-S]] | Semanal | Zonas de 6.3 |
+| ¿Cuánto colchón queda? | Días de colchón consumidos | Fin real de las actividades críticas frente a su LF | Semanal | Zona roja con menos de 3 días |
+| ¿Vamos dentro del presupuesto? | CPI y EAC | EV / AC; presupuesto total ÷ CPI | Semanal y mensual | Zonas de 6.4 |
+| ¿La estimación era buena? | Productividad real | Horas reales ÷ PF entregados en el incremento | Cada hito | Reemplaza las 8 h/PF supuestas (5.1.1) |
+| ¿El producto cumple? | Medidas de los RNF | Tiempo de respuesta, disponibilidad, índice de fallos, SUS, tiempo de despliegue, etc., según cada issue RNF | Cada verificación | Umbral de cada RNF |
+| ¿La calidad mejora? | Defectos por severidad y no conformidades por tipo | Issues de verificación y `calidad` | Cada incremento | Cero altos al cierre |
+| ¿Se cumplirá la meta del negocio? | % de usuarios que reportan mejor seguimiento | Encuesta en la app (O-9, RSG-05) | Se instala en la 1.0; se mide al año | Meta del 70 % (después del contrato) |
+
+Las medidas se guardan en la hoja del presupuesto (valor ganado), en los
+informes de verificación y en Crashlytics y el monitor de disponibilidad. El
+analista de pruebas valida que los datos de los RNF salgan de una medición
+reproducible (script versionado). El líder analiza las medidas de gestión y
+las reporta en el informe semanal.
 
 ### 8.8 Revisiones y auditorías
-*Pendiente.*
+
+| Tipo | Cuándo | Participantes | Método | Resultado |
+|---|---|---|---|---|
+| Revisión conjunta cliente-consultora | Cada hito (H1 a H5) | Cliente, líder y responsable de la consultora | Demostración, informe de verificación y estado de riesgos y costos | Acta de aceptación del hito |
+| Revisión de avance de gestión | Semanal | Equipo | Tablero, SPI, CPI y colchón | Acciones de la zona amarilla o roja |
+| Revisión entre pares | Cada *pull request* | Dos desarrolladores | Lista de chequeo | Aprobación o cambios pedidos |
+| Auditoría de calidad | Momentos de 07d | Líder o analista | Lista de chequeo | Issues `calidad` |
+| Revisión del cliente | Cuando el cliente lo pida, con 5 días hábiles de aviso | Cliente | Acceso de lectura al repositorio, la wiki y el Project | Observaciones por escrito |
+
+**Entidades externas que aprueban o regulan.** Google Play y App Store
+aprueban la publicación (RSG-15). La Superintendencia de Industria y Comercio
+vigila el tratamiento de datos personales según la Ley 1581 (RSG-07). La
+Ley 576 de 2000 limita lo que una consulta remota puede afirmar (RSG-14).
 
 ### 8.9 Verificación y validación
-*Pendiente.*
+
+**Alcance.** La verificación comprueba que cada incremento cumple sus 42 RF y
+17 RNF especificados; la validación, que resuelve la necesidad real de los
+dueños, los veterinarios y las clínicas. La primera se hace en ACT-09, ACT-15 y
+ACT-20; la segunda, en ACT-10, ACT-16 y ACT-21 con las clínicas piloto y la
+encuesta SUS ([[07c-Proceso-Verificacion]]).
+
+**Técnicas.**
+- *Verificación:* trazabilidad entre requisitos, pruebas y resultados;
+  revisión entre pares; prototipos navegables (ACT-05); revisiones de avance y
+  de hito.
+- *Validación:* pruebas con usuarios reales, demostración del portal a los
+  veterinarios, análisis de la disponibilidad frente al acuerdo de servicio de
+  Firebase e inspección de la ficha de las tiendas.
+
+**Herramientas.** Pruebas unitarias y de integración en la integración
+continua de GitHub Actions, emuladores y entorno de pruebas de Firebase,
+dispositivos Android e iOS, herramienta de pruebas de carga, monitor externo
+de disponibilidad, Crashlytics y la encuesta SUS.
+
+**Independencia.** El analista de pruebas diseña y ejecuta la verificación y
+no programa módulos. Los desarrolladores corrigen los defectos, pero no
+deciden si un RNF pasa. La validación la hacen usuarios externos al equipo y
+el acuerdo final lo da el cliente en el acta. La independencia no es total,
+porque el analista y los desarrolladores dependen del mismo líder; es una
+limitación aceptada por el tamaño del equipo.
 
 ---
 
@@ -850,8 +1143,10 @@ documentará como plan adicional en la siguiente versión del PMP.
 ## 10. Anexos e índice
 
 - **Anexos:** hoja del análisis de puntos de función
-  ([fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx)) y hoja del cronograma
-  ([cronograma-pert-vetreminder.xlsx](archivos/cronograma-pert-vetreminder.xlsx)).
+  ([fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx)), hoja del cronograma
+  ([cronograma-pert-vetreminder.xlsx](archivos/cronograma-pert-vetreminder.xlsx))
+  y hoja del presupuesto
+  ([presupuesto-vetreminder.xlsx](archivos/presupuesto-vetreminder.xlsx)).
 - **Índice:** **brecha.** La wiki no genera un índice alfabético; la tabla de
   contenido y la búsqueda de la wiki cumplen esa función.
 
@@ -862,8 +1157,8 @@ documentará como plan adicional en la siguiente versión del PMP.
 | Sección | Situación |
 |---|---|
 | Página de firmas | Pendiente hasta la firma del contrato. |
-| 1.1.4 y 5.2.4 Presupuesto | Las cifras (costo por actividad, reservas y total) se completan en [[06b-Presupuesto-Curva-S]]. Los pagos por hito ya están fijados en [[08b-Contrato]]. |
 | 4.2 Plan de mejora de procesos | Parcial: solo mejoras dentro del proyecto; no hay programa organizacional. |
+| 6.5 Plan de aseguramiento de la calidad | Sin evaluación formal del proceso con un modelo externo; la evaluación de proveedores se limita a vigilar el acuerdo de servicio. |
 | 6.6 Gestión de subcontratistas | No aplica: no hay subcontratistas. |
 | 9 Planes adicionales | No hay planes adicionales exigidos. |
 | 10 Índice | No se genera índice alfabético. |
