@@ -28,14 +28,14 @@ El orden de los procesos es el mismo del mapa de procesos y del workflow de fluj
  
 - El proceso **6.4.2** se hace una vez, antes del primer incremento.
 - Los procesos **6.4.3 a 6.4.11** forman un **ciclo que se repite en cada uno de los tres incrementos**.
-- Cada incremento comienza solo cuando el anterior terminó su **6.4.11 Validación**. La retroalimentación y el puntaje SUS de esa validación alimentan el **6.4.3** del incremento siguiente.
+- El diseño del incremento siguiente (**6.4.3** a **6.4.5**) comienza cuando el anterior terminó su **6.4.9 Verificación**, en paralelo con su **6.4.10 Transición** y su **6.4.11 Validación**. La integración del incremento siguiente (**6.4.8**) espera a que termine esa validación, para incorporar los ajustes y el puntaje SUS del piloto. Por eso las actividades de transición y validación de los incrementos 1 y 2 (ACT-10 y ACT-16) tienen holgura en [[06c-Cronograma-PERT-Ruta-Critica]].
 - En el primer incremento el proceso **6.4.4** establece la arquitectura base. En los siguientes se **ajusta y amplía**, no se rehace.
 ### Distribución de los módulos por incremento
  
 | Incremento | Módulos | Entrega |
 |---|---|---|
-| 1 | MOD-01 Cuentas y acceso, MOD-02 Perfiles de mascotas, MOD-03 Historial médico, MOD-04 Recordatorios y notificaciones | Núcleo de la aplicación para dueños: registro de la mascota, historial y recordatorios por push y correo |
-| 2 | MOD-05 Portal veterinario y clínicas, MOD-06 Consultas rápidas | Comunicación entre dueños y veterinarios: interfaz separada del veterinario, avisos y consultas con síntomas |
+| 1 | MOD-01 Cuentas y acceso, MOD-02 Perfiles de mascotas, MOD-04 Recordatorios y notificaciones | Núcleo de la aplicación para dueños: registro de la mascota y recordatorios por push y correo |
+| 2 | MOD-03 Historial médico, MOD-05 Portal veterinario y clínicas, MOD-06 Consultas rápidas | Historial de salud de la mascota y comunicación entre dueños y veterinarios: interfaz separada del veterinario, avisos y consultas con síntomas |
 | 3 | Integración con las APIs de las clínicas y MOD-07 (funcionalidad de la extensión) | Conexión con los sistemas de las clínicas y la funcionalidad adicional decidida por el equipo |
  
 
@@ -43,7 +43,7 @@ El orden de los procesos es el mismo del mapa de procesos y del workflow de fluj
 
 El modelo incremental se adapta a VetReminder por las siguientes razones:
  
-1. **El alcance se divide de forma natural.** El enunciado describe funcionalidades con dependencias claras: sin cuentas y perfiles de mascotas no hay historial, y sin historial y fechas no hay recordatorios. El portal veterinario y las consultas dependen de que ese núcleo ya exista. Esa dependencia permite ordenar los módulos en tres entregas.
+1. **El alcance se divide de forma natural.** El enunciado describe funcionalidades con dependencias claras: sin cuentas y perfiles de mascotas no hay recordatorios, y los recordatorios automáticos se generan con la especie y la edad del perfil (RF-20). Cuando llegue el historial, cada vacuna o chequeo registrado con fecha de próxima dosis creará también su recordatorio. El historial médico, el portal veterinario y las consultas dependen de que ese núcleo ya exista: el veterinario consulta y alimenta el historial desde el portal, por eso los dos van juntos en el incremento 2. Esa dependencia permite ordenar los módulos en tres entregas.
 2. **Entrega valor temprano.** El primer incremento ya resuelve la necesidad central del proyecto: aumentar el cumplimiento de vacunas y visitas mediante recordatorios eficaces (N-1 y N-3). No hay que esperar los seis meses para que los dueños usen la aplicación.
 3. **Reduce los riesgos más importantes.** Los riesgos del proyecto (límites de las notificaciones push en Android e iOS, clínicas sin API, dependencia del SLA de Firebase) se enfrentan por partes. Las notificaciones se prueban en el incremento 1 y las integraciones con clínicas, las más inciertas, se dejan para el 3, cuando el producto base ya es estable.
 4. **Permite medir y validar en cada entrega.** El enunciado fija metas medibles: respuesta ≤ 2 s, fallos < 1 %, SUS > 80 y cambios desplegados en ≤ 48 h. Con tres validaciones con usuarios reales se mide el SUS tres veces y se corrige a tiempo, en lugar de descubrir problemas de usabilidad al final.
@@ -69,7 +69,8 @@ flowchart TD
     end
 
     A --> B
+    G -. "Si quedan incrementos: el diseño del siguiente arranca al terminar la verificación" .-> B
+    I -. "Ajustes y puntaje SUS del piloto: entran antes de la integración del siguiente" .-> F
     I --> J{"¿Quedan incrementos?"}
-    J -- "Sí: retroalimentación y puntaje SUS" --> B
     J -- "No" --> K(["VetReminder completo entregado"])
 ```
