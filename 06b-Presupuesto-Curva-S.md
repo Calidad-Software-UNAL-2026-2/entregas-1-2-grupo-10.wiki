@@ -26,6 +26,7 @@ todo, incluida la curva.
 | Escala de probabilidad de los riesgos | Baja 10 % · Media 30 % · Alta 50 % | Convierte la escala cualitativa del registro de riesgos ([[05a-Intro-Gestion-Riesgos]], SP 1.2) en un número para calcular el valor esperado. |
 | Reserva de gestión | 5 % de la línea base | Para lo que no está en el registro de riesgos. |
 | Utilidad e impuestos | Utilidad del 15 % sobre el presupuesto total; IVA del 19 % | El contrato es de precio global fijo con IVA incluido. |
+| Garantía de 60 días después de la aceptación | Sin línea propia | Los defectos que se corrijan en la garantía de [[08b-Contrato]] se pagan con la reserva de gestión que no se haya usado y, si no alcanza, con la utilidad de la consultora. |
 | Fuera del presupuesto | Cuentas de Apple Developer Program (USD 99 al año) y Google Play Console (USD 25), y la operación después de la aceptación | Las cuentas las abre y las paga el cliente a su nombre ([[08a-PMP]], 5.1.3). La operación no hace parte del contrato. |
 
 ## 2. Costo del personal por actividad
@@ -76,7 +77,7 @@ coincide con la sensibilidad que ya se había señalado en 06a.
 
 | Concepto | Valor (COP) | Justificación |
 |---|---|---|
-| Pólizas de buen manejo del anticipo y de cumplimiento | 2.500.000 | Exigidas por el contrato; prima estimada al firmar el acta de inicio. |
+| Pólizas del contrato (anticipo, cumplimiento, calidad y salarios) | 2.500.000 | Exigidas por la cláusula de garantías del contrato; prima estimada al firmar el acta de inicio. |
 | Inducción al dominio con un veterinario de una clínica piloto | 600.000 | 4 horas de honorarios dentro de ACT-02 (PMP 5.1.4). |
 | Herramienta de diseño (1 editor) | 252.000 | USD 15 al mes de febrero a mayo, hasta cerrar ACT-17. |
 | Dominio del proyecto | 63.000 | USD 15 por un año, se compra en ACT-04. |
