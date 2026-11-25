@@ -47,15 +47,15 @@ las no conformidades de [[07d-Proceso-Aseguramiento-Calidad]].
 | c) 1) *«Initiate necessary actions needed to address identified issues.»* | **Se aplica completa** | Cada desviación que supere un umbral se registra como issue con responsable y fecha, y se sigue hasta cerrarla. |
 | c) 2) *«Initiate necessary project replanning.»* | **Se aplica** | Si el retraso acumulado de la ruta crítica supera el colchón o la probabilidad de cumplir baja del 80 %, se recalcula la red PERT y se propone al cliente un nuevo plan (con los mismos pasos de CMMI SP 3.2 aplicados en 06a). |
 | c) 3) *«Initiate change actions when there is a contractual change to cost, time, or quality due to the impact of an acquirer or supplier request.»* | **Se aplica** | Si el cambio viene del cliente o de un proveedor (por ejemplo, una clínica sin API o un cambio de políticas de las tiendas), se tramita con el control de cambios de [[08b-Contrato]] y la sección 6.2 del PMP, y se aplican las exoneraciones de la cláusula de penalizaciones. |
-| c) 4) *«Recommend the project to proceed toward the next milestone or event, if justified.»* | **Se aplica completa** | Al cierre de cada incremento, el líder recomienda pasar al siguiente hito solo si el acta está firmada, no quedan defectos de severidad alta y el colchón restante es suficiente para lo que falta. |
+| c) 4) *«Recommend the project to proceed toward the next milestone or event, if justified.»* | **Se aplica completa** | Al cierre de cada incremento, el líder recomienda empezar la **integración** del siguiente (ACT-15 y ACT-20) solo si el acta del anterior está firmada, no quedan defectos de severidad alta y el colchón restante es suficiente para lo que falta. El diseño y la implementación del siguiente no esperan el acta ([[04c-Modelo-Ciclo-Vida]]). |
 
 ## 3. Caracterización según CMMI
 
 > **Es obligatorio citar textualmente cada cláusula seleccionada.**
 
-Las citas siguen la traducción al español de CMMI para Desarrollo v1.3
-(*Una Introducción a CMMI*), como en [[02a-Tailoring-Normativo-Requisitos]],
-[[06a-Intro-Estimacion]] y [[07c-Proceso-Verificacion]].
+Las citas son del texto en español entregado en el curso, *Una Introducción a
+CMMI* (*white paper*, 2006), que resume el CMMI v1.1. Es la misma fuente de
+[[06a-Intro-Estimacion]].
 
 ### 3.1 Objetivo y prácticas genéricas
 
@@ -67,7 +67,7 @@ personas.
 | Área de proceso / objetivo / práctica | Decisión | Justificación |
 |---|---|---|
 | «GP 2.2 Planificar el proceso» | **Aplica** | La estrategia de evaluación y control (tarea a) 1) de la ISO) es el plan del proceso: qué se mide, con qué frecuencia, con qué umbrales y quién decide. |
-| «GP 2.3 Proveer recursos» | **Aplica** | GitHub Projects con la vista «Roadmap», la hoja del cronograma con fórmulas, el registro de horas del equipo y una hora semanal del líder y del equipo para la reunión de seguimiento. |
+| «GP 2.3 Proveer recursos» | **Aplica** | GitHub Projects con la vista «Roadmap», la hoja del cronograma con fórmulas, el registro de horas del equipo y 45 minutos semanales del líder y del equipo para la reunión de seguimiento. |
 | «GP 2.4 Asignar responsabilidades» | **Aplica** | El líder del proyecto ejecuta y aprueba el seguimiento; cada responsable de actividad actualiza el estado de su `[ACT-XX]`; el cliente decide sobre replanificaciones y cambios. |
 | «GP 2.6 Administrar la configuración» | **Aplica** | La línea base del cronograma (06c y los Milestones) y la del presupuesto (06b) no se editan: cada replanificación aprobada se registra como una nueva versión del PMP con un commit que explica el motivo. |
 | «GP 2.7 Identificar e involucrar a los interesados» | **Aplica** | El cliente recibe el informe semanal y participa en la revisión de cada hito; las clínicas piloto informan cualquier retraso en las credenciales de sus APIs. |
@@ -93,7 +93,7 @@ detectarse desvíos»*. Es la contraparte de PP, aplicada en 06a.
 | «SP 1.3 Monitorear los riesgos del proyecto» | **Aplica** | En la reunión semanal se revisan los riesgos ligados a la ruta crítica (RSG-03, RSG-11, RSG-12, RSG-13 y RSG-15) y se actualiza su estado en el registro. La gestión completa de riesgos es de [[05a-Intro-Gestion-Riesgos]]. |
 | «SP 1.4 Monitorear la administración de datos del proyecto» | **No se aplica** | Igual que en 06a (SP 2.3 de PP no se aplicó): los datos del proyecto viven en GitHub, que ya los versiona. |
 | «SP 1.5 Monitorear la participación de los interesados» | **Parcial** | Solo se registra si el cliente y las clínicas piloto asistieron a las validaciones y revisiones de hito, porque su ausencia retrasa la aceptación. |
-| «SP 1.6 Conducir revisiones de avance» | **Aplica completa** | Reunión semanal de 30 minutos con el equipo: avance de la actividad crítica en curso, SPI y CPI, colchón restante y acciones abiertas (tareas b) 7) y b) 10)). |
+| «SP 1.6 Conducir revisiones de avance» | **Aplica completa** | Reunión semanal de 45 minutos con el equipo: avance de la actividad crítica en curso, SPI y CPI, colchón restante y acciones abiertas (tareas b) 7) y b) 10)). |
 | «SP 1.7 Conducir revisiones de cumplimiento de hitos» | **Aplica completa** | Al cierre de H1 a H5 se revisa con el cliente el cumplimiento del hito con criterios objetivos y se decide si se continúa (tarea c) 4)). |
 | **SG 2 Gestionar Acciones Correctivas:** «Cuando los resultados o la performance del proyecto se desvían significativamente del plan se gestionan acciones correctivas.» | **Aplica** | Corresponde a la actividad c) de la ISO. |
 | «SP 2.1 Analizar temas pendientes» | **Aplica** | Cada desviación sobre los umbrales se analiza para encontrar la causa y decidir si basta una acción local o hay que replanificar (tarea b) 9)). |
@@ -110,7 +110,7 @@ Una vez caracterizado el proceso, redacte aquí una única narrativa que **integ
 **Un seguimiento que no depende de la memoria del líder.** El 1 de febrero de
 2027, el día en que arranca ACT-01, el líder del proyecto dejó escrita la
 estrategia de evaluación y control en el PMP (**ISO a) 1)**, **GP 2.2 Planificar
-el proceso**). Tiene tres piezas: una reunión semanal de seguimiento de 30
+el proceso**). Tiene tres piezas: una reunión semanal de seguimiento de 45
 minutos, una revisión con el cliente al cierre de cada hito y unos umbrales que
 dicen cuándo hay que actuar. Para hacerlo posible, el equipo recibió los
 recursos: la vista «Roadmap» del Project, la hoja del cronograma con fórmulas
@@ -144,7 +144,8 @@ retraso pasa entero a la fecha de fin. En la reunión semanal
 recorridos de la ruta crítica (37 %), se gastaron 2 de los 8 días del colchón
 (25 %). El consumo del colchón va por detrás del avance, así que el proyecto
 sigue en zona verde según las reglas de la sección 6.3 de [[08a-PMP]]. La
-recomendación es no replanificar y tomar una acción local. El desarrollador backend corrige el envío en lotes, el analista vuelve a
+recomendación es no replanificar y tomar una acción local (**SG 2 Gestionar
+Acciones Correctivas**). El desarrollador backend corrige el envío en lotes, el analista vuelve a
 verificar y la acción se registra como issue enlazado a ACT-09, con
 responsable y fecha (**c) 1)**, **SP 2.2 Ejecutar acciones correctivas**). La
 semana siguiente, el líder confirma que la segunda medición dio 1,6 segundos y
@@ -189,9 +190,10 @@ gerencia**). Para la revisión usan los informes técnicos de
 parcial). También comprueban que los procesos del incremento se ejecutaron en
 el orden del ciclo de vida (**b) 11)**, de forma parcial) y que los roles
 siguen cubiertos, en especial si alguien del equipo salió (RSG-13)
-(**b) 4)**, con profundidad acotada). El líder solo recomienda pasar al hito
-siguiente si el acta está firmada, no quedan defectos de severidad alta y el
-colchón restante alcanza para lo que falta (**c) 4)**). Si se aprueba una
+(**b) 4)**, con profundidad acotada). El líder solo recomienda empezar la
+integración del incremento siguiente si el acta está firmada, no quedan defectos
+de severidad alta y el colchón restante alcanza para lo que falta
+(**c) 4)**). Si se aprueba una
 replanificación, la línea base no se borra: la nueva versión del cronograma
 entra al PMP con un commit que explica el motivo (**GP 2.6 Administrar la
 configuración**). Por último, el líder se controla a sí mismo: revisa que el
