@@ -63,12 +63,12 @@ actividad c) no se aplica.
 |---|---|---|
 | **a) «Define the project.»** (tareas 1 a 5) | **No se aplica en este documento** | Se aplicó completa en [[04a-Tailoring-Normativo-Planificacion-Proyecto]] y sus productos (alcance, EDT y ciclo de vida) son la entrada de este paso. Repetirla duplicaría trabajo y abriría la puerta a contradicciones. |
 | **b) «Plan project and technical management.»** | **Se aplica** | Es el núcleo del Paso 6. |
-| b) 1) *«Define and maintain a project schedule based on management and technical objectives and work estimates.»* — NOTA: *«This includes definition of the duration, relationship, dependencies and sequence of activities, achievement milestones, resources employed, reviews, and reserves for risk management necessary for timely completion of the project.»* | **Se aplica completa** | Cada elemento de la nota tiene su producto en [[06c-Cronograma-PERT-Ruta-Critica]]: duración (PERT), relación y secuencia (predecesoras), dependencias (red CPM), hitos (H1 a H5), recursos (equipo de ejecución) y reservas para riesgos (colchón de 8 días hábiles). La nota es la que justifica tratar el colchón como reserva de cronograma y no como holgura sobrante. |
-| b) 2) *«Define achievement criteria for the life cycle stage decision gates, delivery dates, and major dependencies on external inputs or outputs.»* | **Se aplica** | En un ciclo incremental, cada cierre de incremento es una puerta de decisión. Cada Milestone tiene fecha y criterio: acta de aceptación del cliente y mediciones de los RNF del incremento. Las dependencias externas mayores (APIs de las clínicas para ACT-18 y revisión de las tiendas para ACT-24) quedan identificadas en la red y en el registro de riesgos. |
-| b) 3) *«Define the costs and plan a budget.»* | **Se aplica** | Se desarrolla en [[06b-Presupuesto-Curva-S]]: costo de mano de obra por actividad, servicios en la nube y cuentas de desarrollador, más reservas de contingencia y de gestión. |
+| b) 1) *«Define and maintain a project schedule based on management and technical objectives and work estimates.»* — NOTA: *«This includes definition of the duration, relationship, dependencies and sequence of activities, achievement milestones, resources employed, reviews, and reserves for risk management necessary for timely completion of the project.»* | **Se aplica completa** | Cada elemento de la nota tiene su producto en [[06c-Cronograma-PERT-Ruta-Critica]]: duración (PERT), relación y secuencia (predecesoras), dependencias (red CPM), hitos (H1 a H5), recursos (equipo de ejecución) y reservas para riesgos (colchón de 8 días hábiles, del que también sale la espera por la aceptación final). La nota es la que justifica tratar el colchón como reserva de cronograma y no como holgura sobrante. |
+| b) 2) *«Define achievement criteria for the life cycle stage decision gates, delivery dates, and major dependencies on external inputs or outputs.»* | **Se aplica** | En un ciclo incremental, cada cierre de incremento es una puerta de decisión: la integración del siguiente (ACT-15 y ACT-20) no empieza sin el acta del anterior. Cada Milestone tiene fecha y criterio: acta de aceptación del cliente y mediciones de los RNF del incremento. Las dependencias externas mayores (APIs de las clínicas para ACT-18 y revisión de las tiendas para ACT-24) quedan identificadas en la red y en el registro de riesgos. |
+| b) 3) *«Define the costs and plan a budget.»* | **Se aplica** | Se desarrolla en [[06b-Presupuesto-Curva-S]]: costo de mano de obra por actividad, servicios, licencias, equipos y pólizas, más reservas de contingencia y de gestión. |
 | b) 4) *«Define roles, responsibilities, accountabilities, and authorities.»* | **Aplica con profundidad acotada** | Se definen los roles del equipo de ejecución que suponen las duraciones (ver 06c) y quién estima, programa y presupuesta. La matriz completa de responsabilidades del proyecto es parte del PMP (cláusula 4.6 de la ISO 16326). |
-| b) 5) *«Define the infrastructure and services required.»* | **Aplica con profundidad acotada** | Solo se identifican los servicios que generan costo o dependencias de cronograma: plan de pago por uso de Firebase, cuentas de Apple y Google, correo transaccional, monitoreo y dispositivos de prueba. No se diseña la infraestructura (eso es arquitectura, ACT-03). |
-| b) 6) *«Plan the acquisition of materials and enabling systems and services supplied from outside the project.»* | **Parcial** | Solo se planifica la contratación de servicios en la nube y cuentas de las tiendas, con su momento en el cronograma (ACT-04 y ACT-10). No hay subcontratistas ni compra de *hardware*. |
+| b) 5) *«Define the infrastructure and services required.»* | **Aplica con profundidad acotada** | Solo se identifican los servicios que generan costo o dependencias de cronograma: plan de pago por uso de Firebase, correo transaccional, monitor externo, herramientas de diseño y de pruebas de carga, dispositivos de prueba y las cuentas de Apple y Google, que abre y paga el cliente. No se diseña la infraestructura (eso es arquitectura, ACT-03). |
+| b) 6) *«Plan the acquisition of materials and enabling systems and services supplied from outside the project.»* | **Parcial** | Solo se planifica la contratación de servicios y herramientas, con su momento en el cronograma (la mayoría en ACT-04), y la fecha en que el cliente debe tener abiertas las cuentas de las tiendas (antes de ACT-04). El detalle está en el PMP (5.1.3). No hay subcontratistas ni compra de *hardware*. |
 | b) 7) *«Generate and communicate a plan for project and technical management and execution, including reviews.»* | **No se aplica en este documento** | El plan consolidado se genera y comunica en el Paso 8 ([[08a-PMP]]). Aquí solo se producen sus insumos. |
 | **c) «Activate the project.»** (1) *«Obtain authorization for the project.»* 2) *«Submit requests and obtain commitments for necessary resources to perform the project.»* 3) *«Implement project plans.»*) | **No se aplica** | Supone que el contrato ya está adjudicado y el proyecto arranca. En el escenario de la licitación, el equipo todavía es un proponente; la activación ocurriría el 1 de febrero de 2027 (inicio supuesto en 06c), fuera del alcance de esta entrega. |
 
@@ -83,16 +83,18 @@ su propia página del Paso 7 (ver [[07a-Aplicacion-Normativa]]).
 Se persigue el objetivo genérico **«GG 2 Institucionalizar un proceso
 administrado»**, igual que en 02a y 04a, porque estimar, programar y
 presupuestar debe hacerse con un plan, recursos, responsables y control de
-versiones, no de forma improvisada.
+versiones, no de forma improvisada. Las citas de esta sección y de la 2.3 son
+del texto en español entregado en el curso, *Una Introducción a CMMI* (*white
+paper*, 2006), que resume el CMMI v1.1.
 
 | Práctica genérica (cita textual) | Qué exige | Cómo se cumple en el proyecto |
 |---|---|---|
 | **«GP 2.2 Planificar el proceso»** | Definir cómo se ejecutará el proceso | El plan de trabajo del Paso 6 está en el tablero del equipo: tailoring → FPA y Planning Poker → PERT y ruta crítica → presupuesto y curva S, con criterio de salida «Milestones creados, issues `[ACT-XX]` en el Roadmap y presupuesto con reservas». |
 | **«GP 2.3 Proveer recursos»** | Disponer de los recursos para ejecutarlo | Hoja de cálculo con fórmulas (FPA, PERT, CPM), GitHub Milestones y Projects, la EDT de 04b y una sesión de Planning Poker con los tres integrantes. |
-| **«GP 2.4 Asignar responsabilidades»** | Designar responsables | Byron: tailoring, hitos, PERT y ruta crítica. Juan José: FPA e issues `[ACT-XX]`. David: registro del Planning Poker, presupuesto y curva S. Los tres: Planning Poker. |
+| **«GP 2.4 Asignar responsabilidades»** | Designar responsables | Byron: tailoring, hitos, PERT y ruta crítica. Juan José: FPA, issues `[ACT-XX]`, presupuesto y curva S. David: registro del Planning Poker. Los tres: votos del Planning Poker. |
 | **«GP 2.6 Administrar la configuración»** | Controlar versiones y líneas base | Las estimaciones, el cronograma y el presupuesto quedan como línea base en el historial de la wiki y en los Milestones. Todo cambio posterior se hace con un commit que explique el motivo. |
 | **«GP 2.7 Identificar e involucrar a los interesados»** | Determinar quiénes intervienen y cómo | Los tres integrantes estiman juntos en el Planning Poker; el cliente hipotético (docente o monitor) valida los supuestos de inicio y plazo. |
-| **«GP 2.10 Revisar el estado con la alta gerencia»** | Presentar el estado a un nivel superior | El cronograma y el presupuesto se presentan al docente en las asesorías del 6 y el 8 de noviembre; en la licitación, el docente cumple el papel del comité evaluador. |
+| **«GP 2.10 Revisar el estado con la alta gerencia»** | Presentar el estado a un nivel superior | El cronograma y el presupuesto se presentan al docente en las asesorías; en la licitación, el docente cumple el papel del comité evaluador. |
 
 *Prácticas genéricas no seleccionadas:* **GP 2.1** (no hay una organización
 con políticas propias que citar), **GP 2.5** (el equipo ya vio FPA, Planning
@@ -117,7 +119,7 @@ este paso. Aquí se aplican completas.
 | «SP 2.1 Establecer el cronograma y el presupuesto del proyecto» | **Aplica completa:** PERT, ruta crítica, hitos y Gantt (06c); presupuesto, reservas y curva S (06b). |
 | «SP 2.2 Identificar los riesgos del proyecto» | **Se usa como entrada:** los riesgos se identifican en el Paso 5; aquí solo se traducen en reserva de contingencia y en colchón de cronograma. |
 | «SP 2.3 Planificar la administración de datos del proyecto» | No se aplica. |
-| «SP 2.4 Planificar recursos necesarios para el proyecto» | **Aplica:** roles del equipo de ejecución, servicios en la nube y cuentas de desarrollador (tareas b) 4) a b) 6) de la ISO). |
+| «SP 2.4 Planificar recursos necesarios para el proyecto» | **Aplica:** roles del equipo de ejecución, servicios, herramientas y equipos (tareas b) 4) a b) 6) de la ISO). |
 | «SP 2.5 Planificar la adquisición de conocimiento y habilidades» | No se aplica: se supone un equipo con experiencia en React Native y Firebase. |
 | «SP 2.6 Planificar la participación de los interesados en el proyecto» | No se aplica en este paso. |
 | «SP 2.7 Establecer el plan del proyecto» | Se aplica en el Paso 8 ([[08a-PMP]]). |
@@ -140,39 +142,57 @@ final presupuesto, porque cada paso usa el resultado del anterior. Declaró los
 recursos: la hoja de cálculo con fórmulas, los Milestones y el Project de
 GitHub y una sesión de Planning Poker (**GP 2.3**). Repartió las
 responsabilidades: Byron el tailoring, los hitos y la ruta crítica; Juan José
-el FPA y los issues de actividades; David el registro del Poker y el
-presupuesto (**GP 2.4**). Como el tailoring de 04a ya había resuelto la
-actividad *a) Define the project*, el equipo no la repitió y la tomó como
-entrada.
+el FPA, los issues de actividades y el presupuesto; David el registro del Poker
+(**GP 2.4**). Como el tailoring de 04a ya había resuelto la actividad *a) Define
+the project*, el equipo no la repitió y la tomó como entrada.
+
+La tarea **b) 4)** pide además definir *«roles, responsibilities,
+accountabilities, and authorities»* de quienes ejecutan. El equipo definió los
+seis integrantes que suponen las duraciones (líder, dos desarrolladores
+móviles, un *backend*, un diseñador UX/UI y un analista de pruebas) y fijó la
+autoridad sobre las reservas: el líder autoriza el colchón y la reserva de
+contingencia, y solo el responsable de la consultora autoriza la reserva de
+gestión. La matriz completa de responsabilidades quedó para el PMP.
 
 #### 3.2 Medir el tamaño y estimar el esfuerzo con dos técnicas
 
-Para estimar los atributos del producto (**CMMI SP 1.2**), el equipo usó dos
-técnicas sobre los mismos requisitos. Con el **Análisis de Puntos de Función**,
-Juan José clasifica cada RF como entrada, salida o consulta externa y
-reconoce los archivos lógicos internos (usuario, mascota, historial,
-recordatorio, consulta, cuidador) y los externos (datos de las clínicas por
-INT-07). Por ejemplo, RF-28 «Enviar recordatorio de chequeo a un paciente» es
-una entrada externa que actualiza el archivo de recordatorios, y RF-30 «Panel
-de cumplimiento» es una salida externa porque calcula porcentajes. Con el
-**Planning Poker**, los tres integrantes estiman cada historia de usuario
-con cartas 1, 2, 3, 5, 8, 13 y 21 (**GP 2.7**). Cuando las cartas difieren
-mucho, quienes pusieron la más alta y la más baja explican su voto y se vuelve
-a votar. Un caso típico es RF-41 «Confirmar un recordatorio compartido»:
-parece un botón, pero dos cuidadores pueden confirmar al mismo tiempo y no
-puede haber avisos duplicados (RNF-15). Esa diferencia de percepción es justo
-la que el Poker hace visible.
+Las estimaciones se establecen y se mantienen (**SG 1 Establecer
+estimaciones**) sobre un alcance fijo. Ese alcance es la EDT de 04b, que el
+equipo reutilizó sin cambios (**CMMI SP 1.1 Estimar el alcance del proyecto**):
+cada paquete de trabajo es una actividad y cada RF pertenece a un incremento.
 
-Ambos resultados se convierten en horas (**CMMI SP 1.4 Estimar esfuerzo y
-costo del proyecto**): los puntos de función con una productividad en horas
-por punto de función tomada de una referencia de la industria, y los puntos de
-historia con una velocidad supuesta del equipo. La tabla resumen de esta
-página compara las dos cifras y explica la diferencia.
+Para estimar los atributos del producto (**CMMI SP 1.2**), el equipo eligió dos
+técnicas sobre los mismos requisitos. Con el **Análisis de Puntos de Función**,
+Juan José clasifica cada RF como entrada, salida o consulta externa y reconoce
+los archivos lógicos internos (usuario, mascota, historial, recordatorio,
+consulta, cuidador) y los externos (datos de las clínicas por INT-07, que
+VetReminder solo lee). Por ejemplo, RF-28 «Enviar recordatorio de chequeo a un
+paciente» es una entrada externa que actualiza el archivo de recordatorios, y
+RF-30 «Panel de cumplimiento» es una salida externa porque calcula porcentajes.
+Con el **Planning Poker**, los tres integrantes votan a la vez cada historia de
+usuario con cartas 1, 2, 3, 5, 8, 13 y 21 (**GP 2.7**). Cuando las cartas
+difieren mucho, quienes pusieron la más alta y la más baja explican su voto y
+se vuelve a votar. Un caso típico es RF-41 «Confirmar un recordatorio
+compartido»: parece un botón, pero dos cuidadores pueden confirmar al mismo
+tiempo y no puede haber avisos duplicados (RNF-15). Esa diferencia de
+percepción es justo la que el Poker hace visible. La sesión está pendiente
+(T22); mientras se hace, el esfuerzo de referencia es el del FPA.
+
+Ambos resultados se convierten en horas (**CMMI SP 1.4 Estimar esfuerzo y costo
+del proyecto**): los puntos de función con una productividad en horas por punto
+de función que es un supuesto del equipo, intermedio para una app móvil nueva
+con servicios en la nube; y los puntos de historia con las horas por punto que
+los tres acuerdan a partir de una historia de referencia. Ese valor no se
+deriva del FPA: si saliera de sus horas, las dos cifras coincidirían siempre y
+compararlas en la tabla resumen no diría nada. El costo sale de las horas de
+cada rol por su tarifa (sección 3.4).
 
 #### 3.3 Del esfuerzo al cronograma
 
-Con la EDT y las estimaciones, Byron construyó el cronograma (**ISO 6.3.1.3 b) 1)**
-y **CMMI SP 2.1**). Cada paquete de la EDT se volvió una actividad con
+El cronograma y el presupuesto son las dos piezas con las que el equipo
+desarrolla el plan (**SG 2 Desarrollar el plan de proyecto**). Con la EDT y las
+estimaciones, Byron construyó el cronograma (**ISO 6.3.1.3 b) 1)** y **CMMI
+SP 2.1**). Cada paquete de la EDT se volvió una actividad con
 predecesoras y tres estimaciones en días hábiles. Por ejemplo, ACT-08
 «Implementación de MOD-04 Recordatorios, push y correo» quedó con O = 11,
 M = 15 y P = 22: el pesimista es alto porque las notificaciones se comportan
@@ -187,44 +207,55 @@ necessary for timely completion of the project»*. El equipo la aplicó en dos
 pasos. Primero, contó los días hábiles reales entre febrero y julio de 2027
 descontando los 8 festivos de Colombia, incluida la Semana Santa: quedan 122,
 no 130. Segundo, dejó la diferencia de 8 días como colchón de cronograma y
-calculó que la probabilidad de terminar a tiempo es del 97 %
+calculó que la probabilidad de terminar a tiempo es del 97 %. Si el cliente usa
+los 5 días que el contrato le da para firmar la aceptación final, baja al 93 %
 ([[06c-Cronograma-PERT-Ruta-Critica]]).
+
+Los riesgos del registro entraron al plan como dato, no se identificaron otra
+vez (**CMMI SP 2.2 Identificar los riesgos del proyecto**). Los que amenazan el
+plazo, como RSG-11, RSG-12 y RSG-15, justifican el colchón. Los doce que se
+mitigan o se aceptan, con su probabilidad y su impacto, dan la reserva de
+contingencia de la sección 3.4; los que se evitan o se transfieren no suman.
 
 Para la tarea **b) 2)**, cada rama del nivel 2 de la EDT se volvió un
 Milestone (H1 a H5) con fecha y un criterio de logro: el acta de aceptación
-del cliente y las mediciones de los RNF de ese incremento. Allí también se
+del cliente y las mediciones de los RNF de ese incremento. Sin el acta de un
+incremento no empieza la integración del siguiente. Allí también se
 nombraron las dos dependencias externas mayores: las APIs de las clínicas
 (ACT-18) y la revisión de las tiendas (ACT-24), ambas en la ruta crítica y
 registradas como riesgos (RSG-11 y RSG-15).
 
 #### 3.4 Del cronograma al presupuesto
 
-Con las actividades y su duración, David calculó el costo (**ISO 6.3.1.3 b) 3)**
-y **CMMI SP 2.1**): horas de cada rol por actividad multiplicadas por su
+Con las actividades y su duración, Juan José calculó el costo (**ISO 6.3.1.3 b)
+3)** y **CMMI SP 2.1**): horas de cada rol por actividad multiplicadas por su
 tarifa, más los costos que salen de las tareas **b) 5)** y **b) 6)**, como el
-plan de pago por uso de Firebase, la cuenta de desarrollador de Apple, la de
-Google Play y el servicio de correo transaccional (**CMMI SP 2.4**). La
-reserva de contingencia se calculó con los riesgos del registro (probabilidad
-por impacto en dinero) y la reserva de gestión como un porcentaje para lo
-imprevisto. El costo acumulado semana a semana, siguiendo el cronograma, forma
-la curva S de [[06b-Presupuesto-Curva-S]].
+plan de pago por uso de Firebase, el correo transaccional, el monitor externo y
+las pólizas (**CMMI SP 2.4**). Las cuentas de Apple y de Google Play no suman:
+las abre y las paga el cliente a su nombre, pero su fecha sí está en el plan
+porque sin ellas no avanza ACT-04. La reserva de contingencia se calculó con
+los riesgos del registro (probabilidad por impacto en dinero) y la reserva de
+gestión como un porcentaje para lo imprevisto. El costo acumulado semana a
+semana, siguiendo el cronograma, forma la curva S de
+[[06b-Presupuesto-Curva-S]].
 
 #### 3.5 Ajustar el plan a la capacidad real
 
-Antes de fijar la línea base, el equipo comparó lo estimado con lo disponible
-(**CMMI SP 3.2**). La primera versión de la red daba 118 días hábiles en la
-ruta crítica: con solo 122 días reales, la probabilidad de cumplir era de
-apenas el 81 %. En vez de prometer una fecha frágil, el equipo revisó las
-cuatro actividades críticas con estimaciones más altas. Bajó un día el más
-probable del refinamiento de requisitos (ACT-02) y del diseño del incremento 3
-(ACT-17), porque el inventario de los sistemas de las clínicas se hace desde
-ACT-02 y no hay que repetirlo. Acotó el motor de recordatorios (ACT-08)
-usando directamente Firebase Cloud Messaging para Android e iOS en lugar de un
-servicio de colas propio. Y acotó el conector con las clínicas (ACT-18) al
-limitar contractualmente la integración a las APIs documentadas al inicio del
-incremento 3 (RSG-11). La
-red quedó en 114 días y la probabilidad subió al 97 %. Este ajuste quedó
-registrado en el historial de la wiki.
+Un compromiso solo sirve si se puede cumplir (**SG 3 Obtener el compromiso de
+los interesados acerca del plan de proyecto**). Por eso, antes de fijar la
+línea base, el equipo comparó lo estimado con lo disponible (**CMMI SP 3.2**).
+La primera versión de la red daba 118 días hábiles en la ruta crítica: con solo
+122 días reales, la probabilidad de cumplir era de apenas el 81 %. En vez de
+prometer una fecha frágil, el equipo revisó las cuatro actividades críticas con
+estimaciones más altas. Bajó un día el más probable del refinamiento de
+requisitos (ACT-02) y del diseño del incremento 3 (ACT-17), porque el
+inventario de los sistemas de las clínicas se hace desde ACT-02 y no hay que
+repetirlo. Acotó el motor de recordatorios (ACT-08) usando directamente
+Firebase Cloud Messaging para Android e iOS, con envío por lotes (RNF-13), en
+lugar de construir un servicio de mensajería propio. Y acotó el conector con
+las clínicas (ACT-18) al limitar contractualmente la integración a las APIs
+documentadas al inicio del incremento 3 (RSG-11). La red quedó en 114 días y la
+probabilidad subió al 97 %. La tabla de 06c es la que resultó de este ajuste.
 
 #### 3.6 Línea base y revisión
 
@@ -233,7 +264,7 @@ base (**GP 2.6**): la tabla de 06c, los Milestones con sus fechas y la hoja de
 cálculo adjunta. Cualquier cambio posterior se hace con un commit que diga qué
 cambió y por qué. Por último, el cronograma y la estimación se presentan al
 docente en la asesoría (**GP 2.10**) y lo que salga de esa revisión se
-incorpora antes de la entrega. El plan consolidado
+incorpora al plan con su commit. El plan consolidado
 y su comunicación formal (**ISO 6.3.1.3 b) 7)** y **CMMI SP 2.7**) quedan para
 el PMP del Paso 8.
 
@@ -241,10 +272,11 @@ el PMP del Paso 8.
 
 - **No hay datos históricos.** CMMI PP espera que las estimaciones se apoyen
   en datos de proyectos anteriores de la organización. El equipo no los
-  tiene, así que la productividad del FPA viene de una referencia de la
-  industria y la velocidad del Poker es un supuesto. Por eso se usaron dos
-  técnicas y se comparan: la diferencia entre ambas es la medida de
-  incertidumbre que reemplaza a los datos históricos.
+  tiene, así que la productividad del FPA (8 h/PF) y las horas por punto del
+  Poker son supuestos. Por eso se usan dos técnicas y se comparan: la
+  diferencia entre ambas es la medida de incertidumbre que reemplaza a los
+  datos históricos. Hasta que se haga la sesión de Planning Poker, esa medida
+  es la sensibilidad del FPA: con 12 h/PF, unas 3.000 horas.
 - **El equipo que estima no es el que ejecuta.** Los tres integrantes del curso
   estiman el trabajo de un equipo hipotético de seis personas. Las duraciones
   suponen ese equipo; si el cliente pidiera otro, habría que volver a
@@ -261,16 +293,12 @@ el PMP del Paso 8.
 
 ## Estimación de esfuerzos (FPA + Planning Poker)
 
-_Desarrollar en una hoja de cálculo externa (Excel/Sheets) y adjuntarla
-arrastrándola a este editor. Debajo, agregar la tabla-resumen con los
-resultados finales de ambas técnicas._
-
 ### Resumen de resultados
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
 | FPA | **252 PF ajustados** (223 sin ajustar × VAF 1,13) → **2.016 horas** con 8 h/PF | 42 RF medidos en 45 funciones transaccionales (32 EI, 6 EO, 7 EQ) y 7 archivos lógicos (6 ILF y 1 EIF). RF-05 no suma porque es control de acceso dentro de otras funciones. Por incremento: 1 → 814 h, 2 → 859 h, 3 → 344 h. |
-| Planning Poker | _Pendiente: sesión de los tres integrantes (T22)._ | |
+| Planning Poker | _Pendiente: sesión de los tres integrantes (T22)._ | Se votan los 42 RF. Los puntos se pasan a horas con las horas por punto de una historia de referencia, sin derivarlas del FPA. |
 
 **Detalle del FPA:** [fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx)
 
@@ -291,8 +319,10 @@ RET, así que cambiar un conteo actualiza todo el resultado.
   [[06c-Cronograma-PERT-Ruta-Critica]].
 - **Capacidad.** Las 2.016 horas equivalen al 41 % de la capacidad del equipo
   de ejecución (5 FTE × 122 días hábiles × 8 h = 4.880 h). La diferencia
-  cubre lo que el FPA no mide: gestión, diseño UX, pruebas de sistema,
-  publicación, capacitación y la reserva frente a la incertidumbre (CMMI SP 3.2).
+  cubre lo que el FPA no mide: gestión, requisitos, pruebas de sistema,
+  publicación, capacitación y un margen frente a la incertidumbre (CMMI SP 3.2).
+  Al sumar todo eso, el presupuesto asigna 4.015 horas, el 82 % de la capacidad
+  ([[06b-Presupuesto-Curva-S]], sección 2).
 
 ---
 
