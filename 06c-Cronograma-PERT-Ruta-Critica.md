@@ -20,7 +20,8 @@ enfoque normativo (ISO/IEC/IEEE 12207 6.3.1.3 b y CMMI PP SP 2.1) está en
 | Unidad | Días hábiles (lunes a viernes) | Las estimaciones O, M y P se hicieron en días de trabajo del equipo. |
 | Festivos | 8 festivos de Colombia en el periodo: 22, 25 y 26 de marzo; 10 y 31 de mayo; 7 de junio; 5 y 20 de julio | Sin descontarlos, el cronograma prometería 8 días que no existen. Con ellos quedan **122 días hábiles** disponibles. |
 | Equipo de ejecución | Líder de proyecto (medio tiempo), 2 desarrolladores móviles React Native, 1 desarrollador backend Firebase, 1 diseñador UX/UI (medio tiempo) y 1 analista de pruebas | Es el equipo de la consultora para ejecutar el proyecto (no el equipo del curso). Las duraciones suponen este personal; el costo se calcula en [[06b-Presupuesto-Curva-S]]. |
-| Gestión continua | Los paquetes 1.1.2 a 1.1.5 de la EDT no son actividades de la red | Son esfuerzo continuo de gestión: no alargan la ruta crítica y se cuestan aparte. |
+| Gestión del líder | Los paquetes 1.1.2 a 1.1.5 de la EDT no son actividades de la red | Son la dedicación de medio tiempo del líder (1.1.5, al final, en las fechas de ACT-25): no alargan la ruta crítica y se cuestan aparte. |
+| Aceptación del cliente | Hasta 5 días hábiles por acta ([[08b-Contrato]], cláusula tercera). No es una actividad de la red | En H1 a H4 corre en paralelo con el trabajo siguiente y no detiene la ruta crítica; solo la de H5 puede consumir colchón (sección 4). |
 
 ## 2. Hitos (Milestones)
 
@@ -94,6 +95,24 @@ ACT-13 → ACT-15 → ACT-17 → ACT-18 → ACT-20 → ACT-21 → ACT-24 → ACT
 | **Probabilidad de terminar dentro del plazo** | **≈ 97 %** |
 | Duración con 95 % de confianza (TE + 1,645σ) | 120,8 días hábiles |
 | Fecha esperada de fin | Lunes 19 de julio de 2027 (semana 25) |
+
+**La espera por la aceptación del cliente.** El contrato le da al cliente hasta
+5 días hábiles para firmar cada acta. Aunque los use completos, las actas
+intermedias no detienen la red:
+
+| Acta | Puede firmarse hasta (día) | Qué espera esa acta | Empieza en (día) | Margen |
+|---|---|---|---|---|
+| H1 | 22,00 + 5 = 27,00 | El diseño del incremento 1 (ACT-06) arranca con los requisitos ya aprobados por escrito antes de ACT-03 (RSG-01); el acta solo habilita el pago | — | — |
+| H2 | 55,33 + 5 = 60,33 | Integración del incremento 2 (ACT-15) | 67,83 | 7,5 días |
+| H3 | 80,00 + 5 = 85,00 | Integración del incremento 3 (ACT-20) | 92,00 | 7 días |
+| H4 | 105,33 + 5 = 110,33 | Aceptación final (ACT-25); mientras tanto avanzan ACT-23 y ACT-24 | 110,83 | 0,5 días |
+
+La excepción es H5: ACT-25 dura 3,17 días y el cliente puede tomarse 5. En ese
+caso el proyecto termina en el día 115,83, el colchón baja de 8 a 6,2 días y la
+probabilidad de cumplir, del 97 % al 93 %. Por eso el líder acuerda la fecha de
+la firma final con el cliente desde que se entrega H4. Si un acta se devuelve
+con observaciones, la corrección consume primero ese margen y después el
+colchón.
 
 **Lo que dice la ruta crítica sobre el dominio.** Las actividades críticas no
 son cualquier actividad: son las que sostienen la promesa central de
