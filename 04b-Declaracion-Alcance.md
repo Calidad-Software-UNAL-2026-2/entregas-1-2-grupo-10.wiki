@@ -40,7 +40,7 @@ proceso 6.3.1 de la ISO/IEC/IEEE 12207:2017 (tareas 1, 2 y 4) y la práctica
 | Gestión: costo | Presupuesto total de COP 335,53 millones, con las reservas de contingencia y de gestión, y valor del contrato de COP 459,17 millones con utilidad e IVA ([[06b-Presupuesto-Curva-S]]). Cualquier ampliación pasa por el control de cambios del contrato ([[08b-Contrato]]). |
 | Gestión: equipo | Seis personas, equivalentes a 5 de tiempo completo: líder (medio tiempo), 2 desarrolladores móviles, 1 desarrollador *backend*, 1 diseñador UX/UI (medio tiempo) y 1 analista de pruebas ([[06c-Cronograma-PERT-Ruta-Critica]]). |
 | Tecnológica | App móvil para Android e iOS desarrollada con **React Native** desde un único código fuente. |
-| Tecnológica | Datos, autenticación, archivos, notificaciones y alojamiento del portal sobre **Firebase** (INT-01 a INT-04). La disponibilidad del 99,9 % queda limitada por el acuerdo de nivel de servicio de Firebase. |
+| Tecnológica | Datos, autenticación, archivos, notificaciones y alojamiento del portal sobre **Firebase** (INT-01 a INT-04, INT-13 e INT-14). La disponibilidad del 99,9 % queda limitada por el acuerdo de nivel de servicio de Firebase. |
 | Tecnológica | Integración con las clínicas por **API** (INT-07). Solo es posible con clínicas que tengan un sistema con API documentada. |
 | Tecnológica | Android e iOS limitan las tareas en segundo plano y pueden retrasar notificaciones; Apple exige APNs (INT-05). |
 | Externa | Publicación sujeta a las políticas y a la revisión de Google Play y App Store (INT-09). |
