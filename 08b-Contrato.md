@@ -386,7 +386,7 @@ pierde el derecho a la exoneración por los días anteriores al aviso.
    consultas rápidas antes de la publicación de la versión 1.0 (ACT-24), y
    exigir en el acuerdo de vinculación con cada clínica que el contenido
    profesional de las respuestas es responsabilidad del veterinario
-   ([RSG-14](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/52)).
+   ([RSG-14](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/52)).
 
 #### CLÁUSULA DÉCIMA PRIMERA — GARANTÍAS Y PÓLIZAS
 
@@ -448,7 +448,7 @@ eliminar o anonimizar los datos de los pilotos en el cierre del proyecto.
 
 **Tercero. Responsabilidad.** Cada parte responde por los incumplimientos de
 la ley que le sean atribuibles según su rol
-([RSG-07](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10/issues/104)).
+([RSG-07](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/104)).
 
 #### CLÁUSULA DÉCIMA QUINTA — RESPONSABILIDAD E INDEMNIDAD
 

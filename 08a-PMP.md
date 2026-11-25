@@ -258,7 +258,7 @@ control de configuración del plan (proceso 6.3.5 de la ISO 12207).
 | Ley 1581 de 2012 | Congreso de Colombia | Tratamiento de datos personales |
 | Ley 576 de 2000 | Congreso de Colombia | Ejercicio de la medicina veterinaria |
 | WCAG 2.1 | W3C, 2018 | Accesibilidad (RNF-11) |
-| Wiki, Issues y Project «PMP — grupo-10» | github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-10 | Detalle de cada sección, versionado en el historial |
+| Wiki, Issues y Project «PMP — grupo-10» | github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10 | Detalle de cada sección, versionado en el historial |
 
 **Desviaciones de las normas referenciadas.** La ISO 12207 y el CMMI se
 adaptan (*tailoring*) al contexto académico; cada adaptación se justifica en
