@@ -4,8 +4,8 @@ Esta página delimita qué construirá la consultora para VetReminder y qué no.
 Toma como entrada el enunciado, la extensión del Paso 1
 ([[01-Extension-Modelo-Verbal]]), las necesidades del negocio
 ([[02c-Necesidades-Negocio]]), los requisitos registrados como Issues y el
-ciclo de vida incremental definido en [[03a-Mapa-Procesos-Caracterizacion]] y
-[[04c-Modelo-Ciclo-Vida]]. Sigue la actividad *a) Definir el proyecto* del
+ciclo de vida incremental definido en [[04c-Modelo-Ciclo-Vida]] a partir del
+mapa de procesos de [[03a-Mapa-Procesos-Caracterizacion]]. Sigue la actividad *a) Definir el proyecto* del
 proceso 6.3.1 de la ISO/IEC/IEEE 12207:2017 (tareas 1, 2 y 4) y la práctica
 **CMMI PP SP 1.1 Estimar el alcance del proyecto**, como se explica en
 [[04a-Tailoring-Normativo-Planificacion-Proyecto]].
@@ -36,8 +36,9 @@ proceso 6.3.1 de la ISO/IEC/IEEE 12207:2017 (tareas 1, 2 y 4) y la práctica
 | Tipo | Restricción |
 | ---- | ----------- |
 | Gestión: tiempo | 6 meses calendario, de febrero a julio de 2027 (26 semanas). Descontando los 8 festivos de Colombia del periodo, hay 122 días hábiles disponibles. |
-| Gestión: entregas | Tres incrementos, cada uno con aceptación del cliente antes de pasar al siguiente (ver [[03a-Mapa-Procesos-Caracterizacion]]). Cada incremento cierra un hito (Milestone). |
-| Gestión: costo | El presupuesto total, con sus reservas de contingencia y de gestión, es el de [[06b-Presupuesto-Curva-S]]; cualquier ampliación pasa por el control de cambios del contrato ([[08b-Contrato]]). |
+| Gestión: entregas | Tres incrementos, cada uno con su acta de aceptación. El acta de un incremento se firma antes de la **integración** del siguiente (ACT-15 y ACT-20); el diseño y la implementación del siguiente pueden empezar antes ([[04c-Modelo-Ciclo-Vida]]). Cada incremento cierra un hito (Milestone). |
+| Gestión: costo | Presupuesto total de COP 335,53 millones, con las reservas de contingencia y de gestión, y valor del contrato de COP 459,17 millones con utilidad e IVA ([[06b-Presupuesto-Curva-S]]). Cualquier ampliación pasa por el control de cambios del contrato ([[08b-Contrato]]). |
+| Gestión: equipo | Seis personas, equivalentes a 5 de tiempo completo: líder (medio tiempo), 2 desarrolladores móviles, 1 desarrollador *backend*, 1 diseñador UX/UI (medio tiempo) y 1 analista de pruebas ([[06c-Cronograma-PERT-Ruta-Critica]]). |
 | Tecnológica | App móvil para Android e iOS desarrollada con **React Native** desde un único código fuente. |
 | Tecnológica | Datos, autenticación, archivos, notificaciones y alojamiento del portal sobre **Firebase** (INT-01 a INT-04). La disponibilidad del 99,9 % queda limitada por el acuerdo de nivel de servicio de Firebase. |
 | Tecnológica | Integración con las clínicas por **API** (INT-07). Solo es posible con clínicas que tengan un sistema con API documentada. |
@@ -50,21 +51,23 @@ proceso 6.3.1 de la ISO/IEC/IEEE 12207:2017 (tareas 1, 2 y 4) y la práctica
 
 **Producto (por incremento):**
 
-- **Incremento 1 (hito H2):** cuentas, roles y acceso ([MOD-01]); perfiles de
-  mascotas ([MOD-02]); motor de recordatorios automáticos y manuales con
-  notificaciones push y correo ([MOD-04]); requisitos transversales de
-  [MOD-00].
-- **Incremento 2 (hito H3):** historial médico ([MOD-03]); portal web para
+- **Incremento 1 (hito H2):** cuentas, roles y acceso ([MOD-01](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/2)); perfiles de
+  mascotas ([MOD-02](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/3)); motor de recordatorios automáticos y manuales con
+  notificaciones push y correo ([MOD-04](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/55)); requisitos transversales de
+  [MOD-00](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/1).
+- **Incremento 2 (hito H3):** historial médico ([MOD-03](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/54)); portal web para
   veterinarios y clínicas con avisos, recordatorios de chequeo y panel de
-  cumplimiento ([MOD-05]); consultas rápidas con fotos y alerta de síntomas de
-  alarma ([MOD-06]).
+  cumplimiento ([MOD-05](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/20)); consultas rápidas con fotos y alerta de síntomas de
+  alarma ([MOD-06](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/21)).
 - **Incremento 3 (hito H4):** conector con los sistemas de las clínicas que
   tengan API, con importación CSV como alternativa (RF-31, INT-07); cuidadores
-  compartidos ([MOD-07], extensión del equipo).
+  compartidos ([MOD-07](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/22), extensión del equipo).
 - **Plantillas de vacunación automáticas** para perros y gatos, validadas por
   un veterinario de las clínicas piloto. Para las demás especies, el dueño o
   el veterinario programan los recordatorios a mano.
-- Encuesta de seguimiento dentro de la app para medir la meta del 70 % (O-9).
+- Encuesta de seguimiento dentro de la app para medir la meta del 70 % (O-9),
+  disponible desde el incremento 1 para tomar la línea base en el piloto
+  (RSG-05).
 
 **Entregables del proyecto:**
 
@@ -106,15 +109,22 @@ proceso 6.3.1 de la ISO/IEC/IEEE 12207:2017 (tareas 1, 2 y 4) y la práctica
 ## 5. EDT / WBS
 
 La EDT está basada en los entregables y en el ciclo de vida incremental de
-[[03a-Mapa-Procesos-Caracterizacion]] (tarea 4 de 6.3.1.3 a). El nivel 2
+[[04c-Modelo-Ciclo-Vida]] (tarea 4 de 6.3.1.3 a). El nivel 2
 tiene una rama de gestión, una de línea base técnica, una por cada incremento
 y una de entrega final. Cada rama del nivel 2, salvo la de gestión, cierra en
 un **Milestone** de GitHub (H1 a H5). Cada paquete del nivel 3 es una
 actividad **ACT-XX** del cronograma del Paso 6
 ([[06c-Cronograma-PERT-Ruta-Critica]]). Los paquetes 1.1.2 a 1.1.5 son
-esfuerzo continuo de gestión durante todo el proyecto: no se programan como
-actividades, sino que se cuestan como un porcentaje en
-[[06b-Presupuesto-Curva-S]].
+gestión del líder: no se programan como actividades propias, sino que se
+cuestan como su dedicación de medio tiempo durante los 114 días
+([[06b-Presupuesto-Curva-S]], línea GC). De ellos, 1.1.2 a 1.1.4 son continuos y
+1.1.5 se hace al final, dentro de las fechas de ACT-25.
+
+Los procesos 6.4.3 y 6.4.4 se repiten en cada incremento
+([[04c-Modelo-Ciclo-Vida]]). En 1.2.1 y 1.2.2 se establecen la línea base de
+requisitos y la arquitectura base; en 1.3.1, 1.4.1 y 1.5.1 solo se ajustan para
+el incremento, junto con su diseño detallado. Por eso no tienen un paquete
+aparte.
 
 ![EDT de VetReminder](images/edt-vetreminder.png)
 
@@ -127,27 +137,27 @@ _Fuente editable del diagrama: `images/edt-vetreminder.svg`._
 | 1.1.2 | Seguimiento y control semanal | Esfuerzo continuo | — |
 | 1.1.3 | Gestión de riesgos | Esfuerzo continuo | — |
 | 1.1.4 | Configuración y aseguramiento de la calidad | Esfuerzo continuo | — |
-| 1.1.5 | Cierre y lecciones aprendidas | Dentro de ACT-25 | H5 |
+| 1.1.5 | Cierre y lecciones aprendidas | Gestión, en las fechas de ACT-25 | H5 |
 | **1.2** | **Línea base técnica** | | **H1** |
 | 1.2.1 | Requisitos refinados y validados con clínicas piloto | ACT-02 | H1 |
 | 1.2.2 | Arquitectura de la solución | ACT-03 | H1 |
 | 1.2.3 | Entorno de desarrollo, Firebase y CI/CD | ACT-04 | H1 |
 | 1.2.4 | Sistema de diseño accesible y prototipos | ACT-05 | H1 |
 | **1.3** | **Incremento 1: cuentas, mascotas y recordatorios** | | **H2** |
-| 1.3.1 | Diseño detallado | ACT-06 | H2 |
+| 1.3.1 | Ajuste de requisitos y arquitectura, y diseño detallado | ACT-06 | H2 |
 | 1.3.2 | MOD-01 Cuentas y MOD-02 Mascotas | ACT-07 | H2 |
 | 1.3.3 | MOD-04 Recordatorios, push y correo | ACT-08 | H2 |
 | 1.3.4 | Integración y verificación | ACT-09 | H2 |
 | 1.3.5 | Transición y validación (piloto, SUS) | ACT-10 | H2 |
 | **1.4** | **Incremento 2: historial, portal y consultas** | | **H3** |
-| 1.4.1 | Diseño detallado | ACT-11 | H3 |
+| 1.4.1 | Ajuste de requisitos y arquitectura, y diseño detallado | ACT-11 | H3 |
 | 1.4.2 | MOD-03 Historial médico | ACT-12 | H3 |
 | 1.4.3 | MOD-05 Portal veterinario | ACT-13 | H3 |
 | 1.4.4 | MOD-06 Consultas rápidas | ACT-14 | H3 |
 | 1.4.5 | Integración y verificación | ACT-15 | H3 |
 | 1.4.6 | Transición y validación | ACT-16 | H3 |
 | **1.5** | **Incremento 3: clínicas y cuidadores compartidos** | | **H4** |
-| 1.5.1 | Diseño detallado y acuerdos técnicos con clínicas | ACT-17 | H4 |
+| 1.5.1 | Ajuste de requisitos y arquitectura, diseño detallado y acuerdos técnicos con clínicas | ACT-17 | H4 |
 | 1.5.2 | Conector con clínicas (INT-07) | ACT-18 | H4 |
 | 1.5.3 | MOD-07 Cuidadores compartidos | ACT-19 | H4 |
 | 1.5.4 | Integración y pruebas de sistema | ACT-20 | H4 |
@@ -157,6 +167,15 @@ _Fuente editable del diagrama: `images/edt-vetreminder.svg`._
 | 1.6.2 | Capacitación a veterinarios y clínicas | ACT-23 | H5 |
 | 1.6.3 | Publicación v1.0 en las tiendas | ACT-24 | H5 |
 | 1.6.4 | Aceptación final | ACT-25 | H5 |
+
+**Trabajo del alcance sin paquete propio.** Se hace dentro de estos paquetes:
+
+| Trabajo | Paquete donde se hace |
+| ------- | --------------------- |
+| Requisitos transversales de MOD-00 | Se resuelven en la arquitectura (1.2.2), el sistema de diseño (1.2.4) y la implementación de cada módulo, y se verifican en 1.3.4, 1.4.5 y 1.5.4 |
+| Plantillas de vacunación de perros y gatos | Se validan con un veterinario en 1.2.1 y se construyen en 1.3.3 |
+| Encuesta de la meta del 70 % (O-9) | Se acuerda con el cliente en 1.2.1, se construye en 1.3.2 y toma su línea base en 1.3.5 |
+| Medición (proceso 6.3.7) | Las medidas de gestión, en 1.1.2; las de los RNF, en 1.3.4, 1.4.5 y 1.5.4; el SUS, en 1.3.5, 1.4.6 y 1.5.5 |
 
 ## 6. Índice de entregables del proyecto
 
