@@ -5,10 +5,9 @@ para navegar entre secciones.
 
 ## Equipo y liderazgo de los ejercicios de *tailoring*
 
-Cada uno de los cinco integrantes debe liderar y poder defender **un**
-ejercicio completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los
-ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
-Registren aquí el reparto antes de empezar.
+Cada integrante debe liderar y poder defender, como mínimo, **un** ejercicio
+completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los ejercicios son cinco:
+Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
@@ -18,11 +17,11 @@ Registren aquí el reparto antes de empezar.
 | @DavidCastro88 (David) | Paso 7 — proceso 2: [6.3.8 Aseguramiento de la calidad](07d-Proceso-Aseguramiento-Calidad) |
 | @ByronArenilla (Byron) | Paso 7 — proceso 3: [6.3.2 Evaluación y control del proyecto](07e-Proceso-Evaluacion-Control) |
 
-> **Nota sobre el reparto.** El equipo tiene tres integrantes para cinco
-> ejercicios de *tailoring*. Por eso David y Byron lideran dos ejercicios cada
+> **Nota sobre el reparto.** La rúbrica supone equipos de cinco integrantes y
+> este equipo tiene tres. Por eso David y Byron lideran dos ejercicios cada
 > uno, y Juan José lidera uno y además coordina la integración del PMP
-> (Paso 8). El nombre de cada proceso del Paso 7 se completa cuando se cierre
-> la selección en [[07a-Aplicacion-Normativa]].
+> (Paso 8). La selección de los tres procesos del Paso 7 está justificada en
+> [[07a-Aplicacion-Normativa]].
 
 ## Estado de la entrega
 
@@ -38,10 +37,10 @@ Registren aquí el reparto antes de empezar.
 | 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ✅ |
 | 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ✅ |
 | 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ⬜ Falta la sesión de Planning Poker (T22) |
-| 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ✅ |
+| 6 | Cronograma (hitos, PERT, ruta crítica) | [[06c-Cronograma-PERT-Ruta-Critica]] + Milestones + Issues + vista "Roadmap" del Project | ✅ |
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ |
 | 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ |
-| 7 | Caracterización de cada proceso | Páginas `07c-Proceso-<Nombre>`, ... (ver menú lateral) | ✅ |
+| 7 | Caracterización de cada proceso | [[07c-Proceso-Verificacion]], [[07d-Proceso-Aseguramiento-Calidad]], [[07e-Proceso-Evaluacion-Control]] | ✅ |
 | 8 | PMP | [[08a-PMP]] | ✅ |
 | 8 | Contrato | [[08b-Contrato]] | ✅ |
 

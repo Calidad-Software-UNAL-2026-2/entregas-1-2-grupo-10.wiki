@@ -8,9 +8,10 @@ prácticas específicas y genéricas del CMMI asociados a dichos procesos.
 
 > Este ejercicio debe ser liderado por un (1) integrante del equipo,
 > distinto de quien lideró el Paso 5, de modo que — junto con los tres
-> (3) procesos mínimos del Paso 7 — cada uno de los cinco integrantes
-> del equipo realice un ejercicio completo e independiente de
-> *tailoring* de ISO/IEC/IEEE 12207 y CMMI.
+> (3) procesos mínimos del Paso 7 — cada integrante del equipo realice
+> al menos un ejercicio completo e independiente de *tailoring* de
+> ISO/IEC/IEEE 12207 y CMMI. El equipo tiene tres integrantes, por lo que
+> los cinco ejercicios se reparten como indica [[Home]].
 
 ## Desarrollo del tailoring
 
