@@ -41,6 +41,7 @@
 | 0.1 | 8 nov 2026 | Todas | Estructura completa según la ISO/IEC/IEEE 16326 y redacción de las cláusulas 1 a 4, 6.1, 6.2 y 6.7. |
 | 0.2 | 8 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Planificación del proyecto (estimación, personal, recursos, capacitación, actividades, cronograma, recursos, presupuesto y adquisiciones), control del cronograma y del presupuesto con valor ganado, y pagos por hito. |
 | 0.3 | 21 nov 2026 | 1.1.4, 5.2.4, 6.5, 7, 8, 9, 10 | Cifras del presupuesto y reservas, plan de aseguramiento de la calidad, entrega del producto y planes de los procesos de soporte (8.1 a 8.9) y plan de garantía (9.1). |
+| 0.4 | 25 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Recursos por actividad iguales a los de 06b, cuentas de las tiendas a cargo del cliente, espera por la aceptación, reglas del valor ganado, cálculo del EAC y sobrecostos en el precio fijo. |
 
 Las versiones anteriores y el detalle de cada cambio quedan en el historial de
 la wiki (pestaña *History* de esta página).
@@ -187,7 +188,9 @@ mediciones de los RNF que alimentan el proceso de medición.
 **Cronograma.** El proyecto tiene 25 actividades (ACT-01 a ACT-25) agrupadas en
 cinco hitos. La duración esperada de la ruta crítica es de 114 días hábiles,
 con 8 días de colchón frente a los 122 disponibles y una probabilidad de
-terminar a tiempo cercana al 97 % ([[06c-Cronograma-PERT-Ruta-Critica]]).
+terminar a tiempo cercana al 97 %, que baja al 93 % si el cliente usa los 5 días
+hábiles que tiene para firmar la aceptación final
+([[06c-Cronograma-PERT-Ruta-Critica]]).
 
 | Hito (Milestone) | Rama de la EDT | Fecha de cierre |
 |---|---|---|
@@ -198,9 +201,9 @@ terminar a tiempo cercana al 97 % ([[06c-Cronograma-PERT-Ruta-Critica]]).
 | H5 — Entrega final y cierre | 1.6, 1.1.5 | 19 jul 2027 |
 
 **Esfuerzo y presupuesto.** El análisis de puntos de función da 252 PF
-ajustados, unas 2.016 horas de construcción (814, 859 y 344 horas por
-incremento) ([[06a-Intro-Estimacion]]). El presupuesto se armó actividad por
-actividad, con 4.015 horas de personal ([[06b-Presupuesto-Curva-S]]):
+ajustados, unas 2.016 horas de construcción ([[06a-Intro-Estimacion]]). El
+presupuesto se armó actividad por actividad, con 4.015 horas de personal
+([[06b-Presupuesto-Curva-S]]):
 
 | Concepto | Valor (COP) |
 |---|---|
@@ -217,9 +220,9 @@ La curva S de 06b es el valor planificado contra el que se mide el avance
 **Pagos.** El valor del contrato se paga por hitos, cada pago atado al acta
 de aceptación del hito: 10 % de anticipo al firmar el acta de inicio, 10 % en
 H1, 25 % en H2, 25 % en H3, 20 % en H4 y 10 % en la aceptación final (H5). Los
-retrasos en los hitos de la ruta crítica tienen penalizaciones, con
+retrasos en la entrega de los hitos tienen penalizaciones, con
 exoneraciones cuando la causa es del cliente o de un tercero. El detalle está
-en la cláusula de plazos, pagos y penalizaciones de [[08b-Contrato]].
+en las cláusulas quinta a octava de [[08b-Contrato]].
 
 ### 1.2 Evolución del plan
 
@@ -447,22 +450,23 @@ evaluación y control están en la cláusula 6 y el de cierre en la 6.7.
 | Magnitud | Técnica | Resultado | Detalle |
 |---|---|---|---|
 | Tamaño del producto | Análisis de Puntos de Función (IFPUG) sobre los 42 RF | 252 PF ajustados (223 sin ajustar × VAF 1,13) | [[06a-Intro-Estimacion]] y [fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx) |
-| Esfuerzo de construcción | PF × productividad de 8 h/PF | 2.016 horas: 814 (incremento 1), 859 (incremento 2) y 344 (incremento 3) | [[06a-Intro-Estimacion]] |
-| Esfuerzo por historia | Planning Poker con cartas 1, 2, 3, 5, 8, 13 y 21 | Se compara con el FPA en la tabla resumen de 06a | [[06a-Intro-Estimacion]] |
+| Esfuerzo de construcción | PF × productividad de 8 h/PF | 2.016 horas; el reparto por incremento está en 06a | [[06a-Intro-Estimacion]] |
+| Esfuerzo por historia | Planning Poker con cartas 1, 2, 3, 5, 8, 13 y 21 | Pendiente (T22): su resultado se registra en la tabla resumen de 06a y se compara con el FPA | [[06a-Intro-Estimacion]] |
 | Duración | PERT de tres puntos (O, M, P) por actividad y ruta crítica (CPM) | 114 días hábiles en la ruta crítica | [[06c-Cronograma-PERT-Ruta-Critica]] |
 | Costo | Horas por rol × tarifa, más servicios y reservas | Presupuesto total y curva S | [[06b-Presupuesto-Curva-S]] |
 
 **Base de la estimación.** La EDT de [[04b-Declaracion-Alcance]], la línea
 base de requisitos (Issues de MOD-00 a MOD-07) y el equipo de ejecución de la
-sección 5.1.2. La productividad de 8 h/PF viene de una referencia de la
-industria, porque la consultora no tiene datos históricos propios.
+sección 5.1.2. La productividad de 8 h/PF es un supuesto, porque la
+consultora no tiene datos históricos propios.
 
 **Nivel de confianza.** Con σ = 4,15 días, la probabilidad de terminar la ruta
 crítica dentro de los 122 días hábiles disponibles es del 97 %. La duración con
-95 % de confianza es de 120,8 días. En esfuerzo, el dato más sensible es la
-productividad: con 12 h/PF, el esfuerzo sube a unas 3.000 horas. La diferencia
-entre el FPA y el Planning Poker se usa como medida de la incertidumbre que
-dejan los datos históricos que no hay.
+95 % de confianza es de 120,8 días. Si el cliente usa los 5 días de la
+aceptación final, la probabilidad baja al 93 %. En esfuerzo, el dato más sensible es la
+productividad: con 12 h/PF, el esfuerzo sube a unas 3.000 horas. Cuando
+esté el Planning Poker, su diferencia con el FPA será otra medida de la
+incertidumbre que deja no tener datos históricos.
 
 **Reestimación.**
 - **Al cierre de cada hito (H1 a H5):** se recalcula la red PERT con las
@@ -484,14 +488,17 @@ formar parte del equipo.
 | Rol | Cantidad y dedicación | Cuándo se necesita | Qué hace en cada fase |
 |---|---|---|---|
 | Líder del proyecto | 1 persona, medio tiempo | S1 a S25 | Planificación, seguimiento semanal, riesgos, relación con el cliente, aseguramiento de la calidad |
-| Desarrollador móvil React Native | 2 personas, tiempo completo | S1 a S25 | Apoyo en requisitos y arquitectura (H1); implementación de la app (H2 a H4); publicación (H5) |
-| Desarrollador *backend* Firebase | 1 persona, tiempo completo | S1 a S25 | Arquitectura y entorno (H1); reglas de seguridad, funciones en la nube y conector con clínicas (H2 a H4); entrega de la infraestructura (H5) |
-| Diseñador UX/UI | 1 persona, medio tiempo | S1 a S25 | Prototipos y sistema de diseño accesible (H1); diseño detallado de cada incremento; apoyo en las pruebas SUS |
-| Analista de pruebas | 1 persona, tiempo completo | S1 a S25 | Criterios de verificación (H1); verificación de cada incremento; pruebas de sistema (H4) |
+| Desarrollador móvil React Native | 2 personas, tiempo completo | S2 a S25 | Apoyo en requisitos y arquitectura (H1); implementación de la app (H2 a H4); publicación (H5) |
+| Desarrollador *backend* Firebase | 1 persona, tiempo completo | S2 a S25 | Arquitectura y entorno (H1); reglas de seguridad, funciones en la nube y conector con clínicas (H2 a H4); entrega de la infraestructura (H5) |
+| Diseñador UX/UI | 1 persona, medio tiempo | S2 a S24 | Prototipos y sistema de diseño accesible (H1); diseño detallado de cada incremento; apoyo en las pruebas SUS |
+| Analista de pruebas | 1 persona, tiempo completo | S2 a S25 | Criterios de verificación (H1); verificación de cada incremento; pruebas de sistema (H4) |
 
 Total: 5 personas equivalentes de tiempo completo. Es la capacidad que se
 comparó con el esfuerzo estimado en [[06a-Intro-Estimacion]] (4.880 horas
-disponibles frente a 2.016 de construcción). Si alguien sale del proyecto
+disponibles frente a 2.016 de construcción). Con la gestión, los requisitos, la
+transición y la publicación, el presupuesto asigna 4.015 horas, el 82 % de la
+capacidad ([[06b-Presupuesto-Curva-S]]). En S1 solo trabaja el líder (ACT-01).
+Si alguien sale del proyecto
 (RSG-13), su reemplazo sale del personal de planta y recibe la inducción de
 la sección 5.1.4.
 
@@ -502,7 +509,9 @@ la sección 5.1.4.
 | Organización y repositorio en GitHub | Antes de ACT-01 | Se transfiere al cliente en ACT-25 | Líder |
 | Cuentas de Apple Developer Program y Google Play Console **a nombre del cliente** | Solicitud en S1, lista antes de ACT-04 | Quedan del cliente | Cliente, con apoyo del líder |
 | Tres proyectos de Firebase (desarrollo, pruebas y producción) | ACT-04 (S4–S5) | Desarrollo y pruebas se cierran en ACT-25; producción se transfiere al cliente | *Backend* |
-| Servicio de correo transaccional y dominio | ACT-04 | Se transfieren al cliente en ACT-25 | *Backend* |
+| Dominio del proyecto | ACT-04 | Se transfiere al cliente en ACT-25 | *Backend* |
+| Servicio de correo transaccional (INT-06) | Antes de ACT-08 (S6) | Se transfiere al cliente en ACT-25 | *Backend* |
+| Servicio de actualizaciones por aire (INT-11), plan gratuito supuesto | Antes de ACT-10 (S11) | Se transfiere al cliente en ACT-25 | *Backend* |
 | Dispositivos de prueba (2 Android y 2 iPhone) | ACT-04 | Vuelven al inventario de la consultora en ACT-25 | Analista de pruebas |
 | Herramienta de diseño (Figma u otra) | ACT-05 (S3) | Al cerrar ACT-17 | UX/UI |
 | Herramienta de pruebas de carga y monitor externo de disponibilidad | Antes de ACT-09 (S10) | Al cerrar ACT-20 | Analista de pruebas |
@@ -527,10 +536,10 @@ accesibilidad.
 
 | Capacitación | Quiénes | Cuándo | Método | Criterio de entrada → salida |
 |---|---|---|---|---|
-| Inducción al dominio: vacunas, chequeos, tratamientos y vocabulario de las clínicas | Todo el equipo (6) | S1–S2, dentro de ACT-02 (4 h) | Charla de un veterinario de una clínica piloto | Estar asignado al proyecto → participar en el refinamiento de requisitos |
-| Tratamiento de datos personales (Ley 1581 de 2012) | Todo el equipo (6) | S1 (2 h) | Sesión con el líder y lectura guiada | Ninguno → firma del compromiso de confidencialidad |
+| Inducción al dominio: vacunas, chequeos, tratamientos y vocabulario de las clínicas | Todo el equipo (6) | S2, dentro de ACT-02 (4 h) | Charla de un veterinario de una clínica piloto | Estar asignado al proyecto → participar en el refinamiento de requisitos |
+| Tratamiento de datos personales (Ley 1581 de 2012) | Todo el equipo (6) | S2, al iniciar ACT-02 (2 h) | Sesión con el líder y lectura guiada | Ninguno → firma del compromiso de confidencialidad |
 | Accesibilidad (WCAG 2.1) en apps móviles | UX/UI y desarrolladores móviles (3) | S3, antes de ACT-05 (4 h) | Taller práctico | Ninguno → aplicar la lista de chequeo de accesibilidad a un prototipo |
-| Herramientas y flujo del proyecto (Issues, Project, revisión de *pull requests*) | Todo el equipo (6) | S1 (2 h) | Mentoría del líder | Ninguno → primer *pull request* revisado y aprobado |
+| Herramientas y flujo del proyecto (Issues, Project, revisión de *pull requests*) | Todo el equipo (6) | S2, al iniciar ACT-02 (2 h) | Mentoría del líder | Ninguno → primer *pull request* revisado y aprobado |
 | Inducción de un reemplazo por rotación (RSG-13) | Quien entre | Cuando ocurra (2 días) | Mentoría de un par del mismo rol | Asignación → cerrar una tarea de su actividad con revisión |
 
 La capacitación a los veterinarios y a las clínicas (ACT-23) no es de este
@@ -540,13 +549,14 @@ plan: es un entregable del producto (cláusula 7).
 
 #### 5.2.1 Actividades de trabajo
 
-Las actividades salen de la EDT de [[04b-Declaracion-Alcance]]. Cada paquete
-de trabajo de las ramas 1.2 a 1.6 es una actividad `[ACT-XX]` (25 en total),
-registrada como issue con el formulario «Actividad de cronograma». Cada issue
-dice sus predecesoras, sus estimaciones O, M y P, sus productos, su hito y si
-es crítica. Los paquetes 1.1.2 a 1.1.5 (seguimiento, riesgos, configuración y
-cierre administrativo) son esfuerzo continuo de gestión: no entran a la red y
-se costean aparte.
+Las actividades salen de la EDT de [[04b-Declaracion-Alcance]]. El paquete
+1.1.1 y cada paquete de las ramas 1.2 a 1.6 son una actividad `[ACT-XX]` (25 en
+total), registrada como issue con el formulario «Actividad de cronograma». Cada
+issue dice sus predecesoras, sus estimaciones O, M y P, su paquete de la EDT, su
+hito y si es crítica. Los paquetes 1.1.2 a 1.1.4 (seguimiento, riesgos,
+configuración y calidad) son esfuerzo continuo de gestión y el 1.1.5 (cierre y
+lecciones aprendidas) se hace al final, en las fechas de ACT-25. Ninguno de los
+cuatro entra a la red: se costean aparte, en la línea GC.
 
 La descomposición es más fina donde hay más riesgo. Las cuatro actividades de
 más de 10 días (ACT-07, ACT-08, ACT-13 y ACT-18) se siguen por los RF que
@@ -562,10 +572,13 @@ se gestiona es la vista «Roadmap» del Project, agrupada por Milestone.
 - **Ruta crítica:** ACT-01 → 02 → 03 → 04 → 06 → 08 → 09 → 11 → 13 → 15 → 17
   → 18 → 20 → 21 → 24 → 25. Son 114 días hábiles, con fin esperado el 19 de
   julio de 2027 y 8 días de colchón hasta el 30 de julio.
-- **Trabajo en paralelo:** el sistema de diseño (ACT-05) corre junto con el
-  entorno (ACT-04). Dentro de cada incremento, los módulos se programan en
-  paralelo. El diseño del incremento siguiente empieza cuando termina la
-  verificación del anterior, en paralelo con su transición.
+- **Trabajo en paralelo:** el sistema de diseño (ACT-05) corre junto con la
+  arquitectura (ACT-03) y el comienzo del entorno (ACT-04). Dentro de cada
+  incremento, los módulos se programan en paralelo. El diseño del incremento
+  siguiente empieza cuando termina la verificación del anterior, en paralelo
+  con su transición. Su **integración** (ACT-15 y ACT-20) no empieza sin el
+  acta del anterior; con los 5 días del cliente, ese acta llega con 7,5 y 7
+  días de margen (06c, sección 4).
 - **Restricciones externas:** los 8 festivos de Colombia del periodo, las
   credenciales de las APIs de las clínicas (ACT-18), la revisión de Google Play
   y App Store (ACT-24) y la disponibilidad de las clínicas piloto para las
@@ -576,21 +589,41 @@ se gestiona es la vista «Roadmap» del Project, agrupada por Milestone.
 
 #### 5.2.3 Asignación de recursos
 
-Número de personas de cada rol que trabaja en cada grupo de actividades
-(Líder y UX/UI a medio tiempo).
+Dedicación de cada rol en cada actividad, en personas equivalentes a tiempo
+completo (FTE). Son los mismos valores con los que se calcula el costo en
+[[06b-Presupuesto-Curva-S]] (tabla 2). Cuando dos actividades corren en
+paralelo, el rol se reparte entre ellas: en ningún momento se asignan más de 2
+desarrolladores móviles, 1 *backend*, 0,5 de UX/UI y 1 analista de pruebas. El
+líder trabaja medio tiempo en todo el proyecto (línea GC) y es el único en
+ACT-01.
 
-| Actividades | Líder | Móvil | *Backend* | UX/UI | Pruebas | Otros recursos |
-|---|---|---|---|---|---|---|
-| ACT-01 Arranque y plan detallado | 1 | — | — | — | — | GitHub |
-| ACT-02 Refinamiento de requisitos con clínicas piloto | 1 | 2 | 1 | 1 | 1 | Clínicas piloto |
-| ACT-03 Arquitectura | 1 | 2 | 1 | — | 1 | — |
-| ACT-04 Entorno, Firebase e integración continua | — | 1 | 1 | — | 1 | Firebase, cuentas de las tiendas, dispositivos |
-| ACT-05 Sistema de diseño accesible | — | 1 | — | 1 | — | Figma |
-| ACT-06, 11 y 17 Diseño detallado de cada incremento | 1 | 2 | 1 | 1 | 1 | Figma |
-| ACT-07, 08, 12, 13, 14, 18 y 19 Implementación de módulos | — | 2 | 1 | 1 | 1 | Firebase de desarrollo, APIs de clínicas (ACT-18) |
-| ACT-09, 15 y 20 Integración y verificación | 1 | 2 | 1 | — | 1 | Firebase de pruebas, dispositivos, herramienta de carga, monitor de disponibilidad |
-| ACT-10, 16 y 21 Transición y validación con usuarios | 1 | 1 | 1 | 1 | 1 | Clínicas piloto, encuesta SUS |
-| ACT-22 a 25 Documentación, capacitación, publicación y cierre | 1 | 2 | 1 | 1 | 1 | Cuentas de las tiendas |
+| Actividad | Móvil | *Backend* | UX/UI | Pruebas | Otros recursos |
+|---|---|---|---|---|---|
+| ACT-01 Arranque del proyecto y plan detallado | — | — | — | — | GitHub |
+| ACT-02 Refinamiento y validación de requisitos con clínicas piloto | 2 | 1 | 0,5 | 1 | Clínicas piloto |
+| ACT-03 Definición de la arquitectura | 1 | 1 | — | 1 | — |
+| ACT-04 Entorno de desarrollo, Firebase y CI/CD | 1 | 1 | — | 1 | Firebase, dominio, cuentas de las tiendas, dispositivos |
+| ACT-05 Sistema de diseño accesible y prototipos base | 1 | — | 0,5 | — | Herramienta de diseño |
+| ACT-06 Diseño detallado del incremento 1 | 2 | 1 | 0,5 | 1 | Herramienta de diseño |
+| ACT-07 Implementación de MOD-01 Cuentas y MOD-02 Mascotas | 1 | — | 0,25 | 0,5 | Firebase de desarrollo |
+| ACT-08 Implementación de MOD-04 Recordatorios, push y correo | 1 | 1 | 0,25 | 0,5 | Firebase de desarrollo, correo, dispositivos |
+| ACT-09 Integración y verificación del incremento 1 | 2 | 1 | — | 1 | Firebase de pruebas, dispositivos, herramienta de carga, monitor de disponibilidad |
+| ACT-10 Transición y validación del incremento 1 (piloto y SUS) | 1 | — | 0,25 | 1 | Clínicas piloto, encuesta SUS |
+| ACT-11 Diseño detallado del incremento 2 | 1 | 1 | 0,25 | — | Herramienta de diseño |
+| ACT-12 Implementación de MOD-03 Historial médico | 0,5 | 0,25 | — | 0,25 | Firebase de desarrollo |
+| ACT-13 Implementación de MOD-05 Portal veterinario | 1 | 0,5 | 0,25 | 0,5 | Firebase de desarrollo |
+| ACT-14 Implementación de MOD-06 Consultas rápidas | 0,5 | 0,25 | 0,25 | 0,25 | Firebase de desarrollo |
+| ACT-15 Integración y verificación del incremento 2 | 2 | 1 | — | 1 | Firebase de pruebas, dispositivos, herramienta de carga, monitor de disponibilidad |
+| ACT-16 Transición y validación del incremento 2 | 1 | — | 0,25 | 1 | Clínicas piloto, encuesta SUS |
+| ACT-17 Diseño detallado del incremento 3 y acuerdos técnicos con clínicas | 1 | 1 | 0,25 | — | Herramienta de diseño |
+| ACT-18 Conector con los sistemas de las clínicas (INT-07) | 1 | 1 | — | 0,5 | APIs de las clínicas |
+| ACT-19 Implementación de MOD-07 Cuidadores compartidos | 1 | — | 0,5 | 0,5 | Firebase de desarrollo |
+| ACT-20 Integración y pruebas de sistema | 2 | 1 | — | 1 | Firebase de pruebas, dispositivos, herramienta de carga, monitor de disponibilidad |
+| ACT-21 Transición y validación del incremento 3 | 1 | 0,5 | 0,25 | 1 | Clínicas piloto, encuesta SUS |
+| ACT-22 Documentación y manuales | 1 | 0,5 | 0,25 | — | — |
+| ACT-23 Capacitación a veterinarios y clínicas | — | — | 0,25 | 0,5 | — |
+| ACT-24 Publicación de la versión 1.0 en Google Play y App Store | 2 | 1 | — | 0,5 | Cuentas de las tiendas |
+| ACT-25 Aceptación final y cierre del proyecto | 1 | 1 | — | 0,5 | Repositorio y Firebase de producción |
 
 #### 5.2.4 Asignación del presupuesto
 
@@ -598,18 +631,21 @@ El presupuesto se arma actividad por actividad, con una línea por tipo de
 recurso, en la hoja de [[06b-Presupuesto-Curva-S]]:
 
 - **Personal:** horas de cada rol en la actividad × tarifa del rol.
-- **Servicios en la nube:** Firebase (pago por uso), correo transaccional,
-  dominio, herramienta de carga y monitor de disponibilidad, asignados a las
-  actividades donde se usan.
-- **Cuentas y licencias:** Apple Developer Program (USD 99 al año), Google
-  Play Console (USD 25, pago único) y herramienta de diseño.
+- **Servicios y licencias:** Firebase (pago por uso), correo transaccional,
+  dominio, herramientas de diseño y de carga y monitor de disponibilidad,
+  asignados a las actividades donde se usan.
+- **Pólizas y pilotos:** pólizas del contrato, inducción al dominio e incentivos
+  de las validaciones con usuarios.
 - **Equipos:** dispositivos de prueba, costeados por uso en el periodo.
-- **Gestión continua (1.1.2 a 1.1.5):** horas del líder repartidas por
+- **Gestión del líder (1.1.2 a 1.1.5, línea GC):** medio tiempo repartido por
   semana.
 - **Reservas:** la reserva de contingencia sale de los riesgos del registro
   (probabilidad × impacto en dinero) y la de gestión es un porcentaje para
   imprevistos. Línea base = costo + contingencia; presupuesto total = línea
   base + reserva de gestión.
+
+Las cuentas de Apple Developer Program y Google Play Console no entran al
+presupuesto: las abre y las paga el cliente (sección 5.1.3).
 
 Las cifras por actividad, las reservas y la curva S están en
 [[06b-Presupuesto-Curva-S]] y en su hoja de cálculo; el total se resume en la
@@ -629,10 +665,12 @@ de las tiendas, directamente por el cliente.
 | Apple Developer Program (organización) | Suscripción anual | Cliente | Antes de ACT-04 (25 feb 2027) | Varias semanas, por la verificación de la empresa: se solicita en S1 |
 | Google Play Console (organización) | Pago único | Cliente | Antes de ACT-04 (25 feb 2027) | Varios días, por la verificación de identidad: se solicita en S1 |
 | Firebase, plan de pago por uso | Pago por uso con alerta de presupuesto | Consultora (*backend*) | Antes de ACT-04 | 1 día |
-| Correo transaccional y dominio | Suscripción mensual y anual | Consultora (*backend*) | Antes de ACT-08 (10 mar 2027) | 1 semana, por la verificación del dominio |
-| Dispositivos de prueba | Préstamo del inventario o compra | Consultora (analista de pruebas) | Antes de ACT-08 | 1 semana |
+| Dominio del proyecto | Suscripción anual | Consultora (*backend*) | En ACT-04 (25 feb 2027) | 1 día |
+| Correo transaccional | Suscripción mensual | Consultora (*backend*) | Antes de ACT-08 (10 mar 2027) | 1 semana, por la verificación del dominio |
+| Actualizaciones por aire | Plan gratuito supuesto durante los pilotos | Consultora (*backend*) | Antes de ACT-10 (15 abr 2027) | 1 día |
+| Dispositivos de prueba | Préstamo del inventario | Consultora (analista de pruebas) | En ACT-04 (25 feb 2027) | 1 semana |
 | Herramienta de diseño | Suscripción mensual por usuario | Consultora (UX/UI) | Antes de ACT-05 (17 feb 2027) | 1 día |
-| Herramienta de carga y monitor de disponibilidad | Suscripción mensual o software libre | Consultora (analista de pruebas) | Antes de ACT-09 (5 abr 2027) | 1 día |
+| Herramienta de carga y monitor de disponibilidad | Suscripción mensual | Consultora (analista de pruebas) | Antes de ACT-09 (5 abr 2027) | 1 día |
 
 ---
 
@@ -706,6 +744,10 @@ criterios objetivos.
 - **Actividades largas** (más de 10 días: ACT-07, ACT-08, ACT-13 y ACT-18): el
   avance es la fracción de sus RF con código integrado y pruebas unitarias
   aprobadas. Así no se depende de porcentajes estimados a ojo.
+- **Las demás actividades:** el avance es la fracción de los productos de su
+  paquete de la EDT que ya se aprobaron, según la lista de chequeo del issue.
+  La gestión del líder (GC) es esfuerzo continuo y su EV es igual a su PV. Los
+  otros costos se ganan con la actividad en la que se usan.
 - **Hitos:** se cumplen con el acta de aceptación firmada, los RNF del
   incremento verificados y ningún defecto abierto de severidad alta.
 
@@ -719,6 +761,9 @@ criterios objetivos.
 - Las holguras de las actividades no críticas con poco margen (ACT-05,
   ACT-07, ACT-12, ACT-14, ACT-19, ACT-22 y ACT-23). Si una se retrasa más
   que su holgura menos un día, se trata como crítica.
+- Los días que el cliente lleva con cada acta. Las de H2 y H3 se comparan con el
+  inicio de ACT-15 y ACT-20; la de H5 puede consumir hasta 1,8 días de colchón
+  (06c, sección 4), así que su fecha se acuerda desde que se entrega H4.
 
 **Cuándo se actúa.**
 
@@ -750,14 +795,16 @@ cliente (CMMI PMC SP 1.7) y se recalcula la probabilidad de cumplir
 - **Valor ganado:** PV sale de la curva S de [[06b-Presupuesto-Curva-S]]; EV es
   el presupuesto de lo terminado, medido con las mismas reglas objetivas de la
   sección 6.3; AC es el costo real. Con ellos se calculan CV = EV − AC,
-  CPI = EV / AC y la proyección del costo final EAC = presupuesto total ÷ CPI.
+  CPI = EV / AC y la proyección del costo final EAC = BAC ÷ CPI, donde el BAC es
+  el costo estimado de la curva S (COP 296.973.400), sin reservas.
 
 **Intervalos de reporte.**
 - **Semanal:** horas y CPI dentro del informe semanal de seguimiento.
 - **Mensual:** informe de costos al cliente el último día hábil de cada mes,
   con PV, EV, AC, CPI y EAC, y la curva S real sobre la planificada.
-- **En cada hito:** cierre de costos del incremento, que sirve de soporte para
-  el pago del hito ([[08b-Contrato]]).
+- **En cada hito:** cierre de costos del incremento, para comparar lo gastado con
+  lo planificado. El pago del hito no depende de ese cierre sino del acta: el
+  contrato es de precio fijo ([[08b-Contrato]]).
 
 **Cuándo se actúa.**
 
@@ -765,7 +812,7 @@ cliente (CMMI PMC SP 1.7) y se recalcula la probabilidad de cumplir
 |---|---|---|
 | Verde | CPI ≥ 0,95 | Ninguna. |
 | Amarilla | CPI entre 0,90 y 0,95 | Se analiza la causa por actividad y rol, se ajusta la asignación y se revisa la productividad usada en la estimación (sección 5.1.1). |
-| Roja | CPI < 0,90, o EAC mayor que la línea base más la contingencia que queda | Se presenta al responsable de la consultora y al cliente (CMMI GP 2.10): se usa la reserva de gestión o se negocia alcance según el control de cambios. |
+| Roja | CPI < 0,90, o EAC mayor que la línea base de costo (COP 319.553.400, que ya incluye la contingencia) | Se presenta al responsable de la consultora y al cliente (CMMI GP 2.10): se usa la reserva de gestión, se asume con la utilidad o se negocia alcance según el control de cambios. |
 
 **Uso de las reservas.**
 - **Contingencia:** solo cuando se materializa un riesgo del registro. La
@@ -774,8 +821,9 @@ cliente (CMMI PMC SP 1.7) y se recalcula la probabilidad de cumplir
 - **Gestión:** para imprevistos que no estaban en el registro y para los
   cambios menores que el contrato permite absorber (hasta 3 días hábiles de
   trabajo). La autoriza el responsable de la consultora.
-- Lo que no alcance a cubrir ninguna reserva se tramita como cambio de valor
-  del contrato.
+- **Sobrecosto que no cubre ninguna reserva:** lo asume la consultora con su
+  utilidad, porque el precio es fijo. Solo se cobra al cliente, por otrosí, si
+  viene de un cambio aprobado o de una causa suya.
 
 **Herramientas.** La hoja del presupuesto de 06b, con columnas de PV, EV y AC
 por semana. Además, una alerta de presupuesto en la facturación de Firebase al
