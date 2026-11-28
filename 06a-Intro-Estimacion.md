@@ -326,7 +326,7 @@ su grado y justificación) y *Parámetros* (pesos de IFPUG y supuestos). La
 complejidad y los puntos se calculan con fórmulas a partir de los FTR, DET y
 RET, así que cambiar un conteo actualiza todo el resultado.
  
-**Detalle del Planning Poker:** [planning-poker-vetreminder.xlsx](archivos/planning-poker-vetreminder.xlsx)
+**Detalle del Planning Poker:** [planning-poker-vetreminder.xlsx](https://github.com/user-attachments/files/35552817/planning-poker-vetreminder.xlsx)
  
 La hoja tiene cuatro pestañas: *Resumen*, *Parámetros* (participantes, escala,
 historias de referencia y derivación de las horas por punto), *Votos* (los 42 RF
@@ -334,7 +334,8 @@ con los votos de cada ronda, el valor acordado y los supuestos registrados) y
 *Comparación* (FPA frente a Planning Poker por incremento y por módulo). El
 valor acordado de cada historia es una celda editable y las horas y los totales
 son fórmulas, así que cambiar un voto actualiza todo el resultado.
- 
+
+
 **Lectura del resultado.**
  
 - **Productividad.** Las 8 h/PF son un supuesto, porque el equipo no tiene
