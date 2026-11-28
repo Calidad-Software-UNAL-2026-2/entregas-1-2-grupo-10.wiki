@@ -299,7 +299,7 @@ el PMP del Paso 8.
 | Técnica | Resultado | Observaciones |
 |---|---|---|
 | FPA | **252 PF ajustados** (223 sin ajustar × VAF 1,13) → **2.016 horas** con 8 h/PF | 42 RF medidos en 45 funciones transaccionales (32 EI, 6 EO, 7 EQ) y 7 archivos lógicos (6 ILF y 1 EIF). RF-05 no suma porque es control de acceso dentro de otras funciones. Por incremento: 1 → 814 h, 2 → 859 h, 3 → 344 h. |
-| Planning Poker | _Pendiente: sesión de los tres integrantes (T22)._ | Se votan los 42 RF. Los puntos se pasan a horas con las horas por punto de una historia de referencia, sin derivarlas del FPA. |
+| Planning Poker | **237 puntos de historia** → **1.659 horas** con 7 h/punto | 42 RF votados por los tres integrantes con cartas 1, 2, 3, 5, 8, 13 y 21. Nueve historias necesitaron segunda ronda. Por incremento: 1 → 630 h, 2 → 847 h, 3 → 182 h. Las horas por punto salen de la historia de referencia RF-24, no del FPA. |
 
 **Detalle del FPA:** [fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx)
 
@@ -309,6 +309,15 @@ función elemental, tipo, FTR, DET, complejidad y justificación), *Archivos*
 su grado y justificación) y *Parámetros* (pesos de IFPUG y supuestos). La
 complejidad y los puntos se calculan con fórmulas a partir de los FTR, DET y
 RET, así que cambiar un conteo actualiza todo el resultado.
+
+**Detalle del Planning Poker:** [planning-poker-vetreminder.xlsx](archivos/planning-poker-vetreminder.xlsx)
+
+La hoja tiene cuatro pestañas: *Resumen*, *Parámetros* (participantes, escala,
+historias de referencia y derivación de las horas por punto), *Votos* (los 42 RF
+con los votos de cada ronda, el valor acordado y los supuestos registrados) y
+*Comparación* (FPA frente a Planning Poker por incremento y por módulo). El
+valor acordado de cada historia es una celda editable y las horas y los totales
+son fórmulas, así que cambiar un voto actualiza todo el resultado.
 
 **Lectura del resultado.**
 
