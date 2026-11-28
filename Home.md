@@ -36,7 +36,7 @@ Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
 | 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ✅ |
 | 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ✅ |
 | 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ✅ |
-| 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ⬜ Falta la sesión de Planning Poker (T22) |
+| 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ✅ |
 | 6 | Cronograma (hitos, PERT, ruta crítica) | [[06c-Cronograma-PERT-Ruta-Critica]] + Milestones + Issues + vista "Roadmap" del Project | ✅ |
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ |
 | 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ |
