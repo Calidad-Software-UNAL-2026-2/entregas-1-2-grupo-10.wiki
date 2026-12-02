@@ -73,6 +73,15 @@ gestión, requisitos, transición, documentación y publicación. Las dos cifras
 se parecen lo suficiente para dar confianza en la estimación, y la diferencia
 coincide con la sensibilidad que ya se había señalado en 06a.
 
+**ACT-19 sin *backend*.** RNF-16 exige que los permisos de los cuidadores se
+validen en el servidor, con las reglas de seguridad de Firestore. Esas reglas
+no necesitan un servicio propio: el desarrollador *backend* define el modelo
+de roles y permisos en ACT-17 (1 FTE), los desarrolladores móviles escriben las
+reglas en ACT-19 junto con las pantallas, y el *backend* las revisa en el pull
+request y las prueba en el emulador en ACT-20 (1 FTE). Por eso ACT-19 no
+tiene horas de *backend*: en esas mismas semanas el *backend* está dedicado a
+ACT-18, que es crítica.
+
 ## 3. Servicios, licencias, equipos y pólizas
 
 | Concepto | Valor (COP) | Justificación |
@@ -105,13 +114,13 @@ con las tarifas de la sección 1.
 | RSG-02 Baja adopción del portal por los veterinarios | Mitigar | Media (30 %) | 3.200.000 | 4 días de rediseño del portal (móvil y UX/UI) | 960.000 |
 | RSG-03 Cambios de alcance | Evitar | Alta (50 %) | 0 | Se evita con el control de cambios: cada cambio lo paga el cliente por otrosí | 0 |
 | RSG-04 SUS menor a 80 | Mitigar | Media (30 %) | 5.700.000 | 3 días de ajustes y una ronda adicional de validación | 1.710.000 |
-| RSG-05 Meta del 70 % no medible | Mitigar | Alta (50 %) | 2.320.000 | 2 días para instrumentar la encuesta y el indicador | 1.160.000 |
+| RSG-05 Meta del 70 % no medible | Mitigar | Alta (50 %) | 2.320.000 | 2 días de retrabajo si la encuesta construida en ACT-07 no permite calcular el indicador (preguntas o momento de medición) | 1.160.000 |
 | RSG-06 Límites de las notificaciones push | Mitigar | Alta (50 %) | 6.400.000 | 4 días para reforzar el respaldo por correo y probar en más dispositivos | 3.200.000 |
 | RSG-07 Incumplimiento de la Ley 1581 | Mitigar | Media (30 %) | 5.200.000 | Asesoría jurídica y 2 días de ajustes en el backend | 1.560.000 |
 | RSG-08 Disponibilidad de Firebase < 99,9 % | Transferir | Media (30 %) | 0 | Se transfiere al proveedor (SLA) y se exonera en el contrato | 0 |
 | RSG-09 Costos de Firebase al escalar | Aceptar | Media (30 %) | 1.500.000 | Sobrecosto de la nube durante pilotos y pruebas de carga | 450.000 |
 | RSG-10 Tiempo de respuesta > 2 s | Mitigar | Media (30 %) | 3.480.000 | 3 días de optimización de consultas y adjuntos | 1.044.000 |
-| RSG-11 Clínicas sin API | Mitigar | Alta (50 %) | 8.000.000 | 5 días para la importación CSV y su verificación | 4.000.000 |
+| RSG-11 Clínicas sin API | Mitigar | Alta (50 %) | 8.000.000 | 5 días de retrabajo si los archivos de las clínicas no siguen el formato CSV acordado en ACT-17 | 4.000.000 |
 | RSG-12 Retraso en la ruta crítica | Mitigar | Media (30 %) | 14.200.000 | 5 días de trabajo adicional de todo el equipo para recuperar el plazo | 4.260.000 |
 | RSG-13 Rotación de un integrante clave | Mitigar | Media (30 %) | 3.920.000 | 2 días de inducción y 5 de menor productividad de un desarrollador | 1.176.000 |
 | RSG-14 Consultas interpretadas como diagnóstico | Transferir | Media (30 %) | 0 | Se transfiere con los términos de uso aceptados por el dueño y la cláusula del contrato | 0 |
@@ -125,6 +134,14 @@ la responsabilidad por las consultas se traslada con los términos de uso y la
 cláusula del contrato. RSG-09 es el único riesgo **aceptado**: su valor
 esperado queda en la reserva y se vigila con la alerta de facturación de
 Firebase.
+
+**Lo que la contingencia no paga.** La encuesta de la meta del 70 % (O-9) y
+la importación CSV (RF-31) son entregables del contrato, no planes de
+contingencia. Su construcción ya está en el costo del personal: la encuesta en
+ACT-07, junto con el registro de RF-01 ([[04b-Declaracion-Alcance]], 1.3.2), y
+el CSV en ACT-18, junto con el conector. Las líneas de RSG-05 y RSG-11 solo
+cubren el retrabajo si el riesgo se materializa. Por eso el BAC y el precio
+del contrato no cambian.
 
 ### 4.2 Resumen de reservas
 
