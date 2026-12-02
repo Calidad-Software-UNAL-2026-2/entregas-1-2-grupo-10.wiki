@@ -19,7 +19,7 @@
 |---|---|
 | Proyecto | VetReminder — Aplicación de recordatorios veterinarios |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | VR-PMP, versión 0.1 (borrador para la línea base) |
+| Identificador | VR-PMP, versión 0.5 (borrador para la línea base; pasa a 1.0 con la firma del contrato) |
 | Fecha de emisión | 8 de noviembre de 2026 |
 | Organización emisora | Consultora del Grupo 10 — Calidad de Software 2026-2 |
 
@@ -42,6 +42,7 @@
 | 0.2 | 8 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Planificación del proyecto (estimación, personal, recursos, capacitación, actividades, cronograma, recursos, presupuesto y adquisiciones), control del cronograma y del presupuesto con valor ganado, y pagos por hito. |
 | 0.3 | 21 nov 2026 | 1.1.4, 5.2.4, 6.5, 7, 8, 9, 10 | Cifras del presupuesto y reservas, plan de aseguramiento de la calidad, entrega del producto y planes de los procesos de soporte (8.1 a 8.9) y plan de garantía (9.1). |
 | 0.4 | 25 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Recursos por actividad iguales a los de 06b, cuentas de las tiendas a cargo del cliente, espera por la aceptación, reglas del valor ganado, cálculo del EAC y sobrecostos en el precio fijo. |
+| 0.5 | 2 dic 2026 | Portada, 2, 4.6.1, 4.6.3, 6.2 | Cambios de más de 3 días pagados por el cliente con otrosí (6.2); fuente real de las citas de CMMI y área RSKM en las referencias; 05a entre las desviaciones; servicio OTA (INT-11) y monitor de disponibilidad (INT-12) en las interfaces externas; aprobación del aseguramiento de la calidad en la matriz RACI. |
 
 Las versiones anteriores y el detalle de cada cambio quedan en el historial de
 la wiki (pestaña *History* de esta página).
@@ -252,7 +253,7 @@ control de configuración del plan (proceso 6.3.5 de la ISO 12207).
 | Enunciado «Aplicación de Recordatorios Veterinarios VetReminder» | Calidad de Software 2025-2, prof. Albeiro Espinosa Bedoya | Requisitos oficiales del producto |
 | ISO/IEC/IEEE 12207:2017 *Software life cycle processes* | Primera edición, 2017 | Procesos del ciclo de vida y su *tailoring* |
 | ISO/IEC/IEEE 16326:2009 *Project management* | Primera edición, 2009 | Estructura y contenido de este PMP |
-| CMMI para Desarrollo, versión 1.3 | Software Engineering Institute, 2010 | Áreas de proceso RD, PP, VER, PPQA y PMC |
+| *Una Introducción a CMMI* (*white paper*, 2006), texto del curso | Resumen en español del CMMI v1.1 (Software Engineering Institute) | Áreas de proceso RD, PP, RSKM, VER, PPQA y PMC |
 | BABOK v3 | IIBA, 2015 | Elicitación y clasificación de necesidades |
 | Manual de prácticas de conteo de IFPUG | IFPUG | Análisis de puntos de función |
 | Ley 1581 de 2012 | Congreso de Colombia | Tratamiento de datos personales |
@@ -263,7 +264,7 @@ control de configuración del plan (proceso 6.3.5 de la ISO 12207).
 **Desviaciones de las normas referenciadas.** La ISO 12207 y el CMMI se
 adaptan (*tailoring*) al contexto académico; cada adaptación se justifica en
 [[02a-Tailoring-Normativo-Requisitos]], [[04a-Tailoring-Normativo-Planificacion-Proyecto]],
-[[06a-Intro-Estimacion]] y las páginas 07c a 07e. Frente a la ISO 16326, este
+[[05a-Intro-Gestion-Riesgos]], [[06a-Intro-Estimacion]] y las páginas 07c a 07e. Frente a la ISO 16326, este
 PMP no tiene índice alfabético (ver sección 10) y la página de firmas queda
 pendiente hasta la firma del contrato.
 
@@ -398,6 +399,8 @@ acepta, en cambio, que el instrumento para medirla quede instalado (O-9).
 | Sistemas de gestión de las clínicas | Fuente de datos por API (INT-07). |
 | Google (Firebase, FCM y Google Play) y Apple (APNs y App Store) | Proveedores de la plataforma, las notificaciones y la publicación. |
 | Proveedor de correo transaccional | Envío de recordatorios y avisos por correo (INT-06). |
+| Servicio de actualizaciones por aire | Publica las correcciones del código JavaScript sin esperar la revisión de las tiendas (INT-11, RNF-12). |
+| Monitor externo de disponibilidad | Consulta el servicio cada minuto y da la medición de RNF-10 (INT-12). |
 
 No hay organizaciones subcontratadas.
 
@@ -415,21 +418,27 @@ los Issues.
 
 #### 4.6.3 Autoridades y responsabilidades
 
-R = responsable de ejecutar · A = aprueba · C = consultado.
+R = responsable de ejecutar · A = aprueba · C = consultado. «Consultora» es el responsable de la consultora, por encima del líder.
 
-| Actividad o proceso | Líder | Móvil | Backend | UX/UI | Pruebas | Cliente |
-|---|---|---|---|---|---|---|
-| Planificación, evaluación y control | R, A | C | C | C | C | C |
-| Requisitos y cambios de alcance | R | C | C | C | C | A |
-| Arquitectura | A | C | R | C | C | |
-| Diseño detallado | A | R | R | R | C | |
-| Implementación | A | R | R | | | |
-| Integración y verificación | A | C | C | | R | |
-| Transición y validación | R | C | C | C | R | A |
-| Gestión de riesgos | R, A | C | C | C | C | C |
-| Gestión de la configuración | A | C | R | | | |
-| Aseguramiento de la calidad | R | | | | C | |
-| Cierre del proyecto | R | C | C | C | C | A |
+| Actividad o proceso | Líder | Móvil | Backend | UX/UI | Pruebas | Cliente | Consultora |
+|---|---|---|---|---|---|---|---|
+| Planificación, evaluación y control | R, A | C | C | C | C | C | |
+| Requisitos y cambios de alcance | R | C | C | C | C | A | |
+| Arquitectura | A | C | R | C | C | | |
+| Diseño detallado | A | R | R | R | C | | |
+| Implementación | A | R | R | | | | |
+| Integración y verificación | A | C | C | | R | | |
+| Transición y validación | R | C | C | C | R | A | |
+| Gestión de riesgos | R, A | C | C | C | C | C | |
+| Gestión de la configuración | A | C | R | | | | |
+| Aseguramiento de la calidad | R | | | | R | | A |
+| Cierre del proyecto | R | C | C | C | C | A | |
+
+En el aseguramiento de la calidad nadie audita su propio trabajo
+([[07d-Proceso-Aseguramiento-Calidad]]): el líder audita al equipo y el
+analista de pruebas audita los planes e informes del líder. Por eso aprueba el
+responsable de la consultora, que recibe el resumen de no conformidades en
+cada hito (GP 2.10) y es a quien se escalan las que no se resuelven.
 
 ---
 
