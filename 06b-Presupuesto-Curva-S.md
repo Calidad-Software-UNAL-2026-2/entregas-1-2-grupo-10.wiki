@@ -200,11 +200,20 @@ de cada semana._
 - **Los hitos.** El valor planificado acumulado en cada hito es la referencia
   para el valor ganado: 17,4 % del costo en H1, 48,6 % en H2, 70,7 % en H3,
   93,2 % en H4 y 100 % en H5.
-- **El flujo de caja.** Los pagos del contrato acumulan 20 % en H1 (anticipo
-  más H1), 45 % en H2, 70 % en H3, 90 % en H4 y 100 % en H5. Siguen de cerca
-  la curva de costo, así que la consultora no financia el proyecto por mucho
-  tiempo. El mayor desfase es en H2 (45 % pagado frente a 48,6 % gastado) y lo
-  cubre el anticipo.
+- **El flujo de caja.** Los pagos del contrato se causan cerca de la curva de
+  costo: 20 % del valor en H1 (anticipo más H1), 45 % en H2, 70 % en H3, 90 % en
+  H4 y 100 % en H5. Pero el dinero llega después, porque el cliente tiene 5 días
+  hábiles para firmar cada acta y 30 días calendario para pagar
+  ([[08b-Contrato]], cláusulas tercera y sexta). Con esos plazos al máximo, el
+  pago de H1 entra el 8 de abril, el de H2 el 29 de mayo, el de H3 el 4 de julio
+  y los de H4 y H5 en agosto, después del cierre. El desfase más grande es a
+  finales de mayo: al 28 de mayo se habrán gastado unos COP 212 millones y solo
+  habrán entrado el anticipo y el pago de H1, unos COP 77 millones antes de IVA.
+  La consultora necesita entonces **unos COP 135 millones de capital de
+  trabajo**, y hay un segundo pico de unos COP 100 millones a comienzos de
+  julio, antes del pago de H3. Los cubre con capital propio o con un crédito de
+  tesorería; el costo financiero no está en este presupuesto y, si lo hay, se
+  paga con la utilidad.
 - **El control.** Cada viernes, el valor ganado (EV) se compara con esta
   curva (SPI = EV / PV) y con el costo real (CPI = EV / AC), con las zonas
   verde, amarilla y roja de [[08a-PMP]] 6.3 y 6.4.
