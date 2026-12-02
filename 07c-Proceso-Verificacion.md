@@ -30,7 +30,7 @@ validación (6.4.11).
 | a) 1) iii) *«Identify verification priorities.»* | **Se aplica** | No se puede probar todo con la misma profundidad. Primero van los RNF que sostienen la promesa del producto y están en actividades críticas: envío y entrega de recordatorios (RNF-07, RNF-08), disponibilidad (RNF-10) y seguridad de los datos (RNF-01, RNF-06, RNF-17). |
 | a) 2) *«Identify constraints from the verification strategy to be incorporated in the system/software requirements, architecture, or design.»* | **Aplica con profundidad acotada** | Solo se pide a la arquitectura (ACT-03) lo indispensable para poder medir: registro de la hora de despacho de cada recordatorio, monitoreo de fallos (INT-08) y un entorno de pruebas separado de producción. |
 | a) 3) *«Define the purpose, conditions and conformance criteria for each verification action.»* | **Se aplica completa** | El criterio de conformidad de cada acción es el umbral del RNF o el criterio de aceptación del RF; las condiciones son las que fija la métrica (por ejemplo, 4G y 10 mascotas en RNF-03, o 1.000 recordatorios a la misma hora en RNF-07). |
-| a) 4) *«Select appropriate verification methods or techniques and associated criteria for verification actions, such as inspection, analysis, demonstration, or testing.»* | **Se aplica** | Inspección: revisión entre pares de cada pull request y de los documentos. Pruebas: unitarias, de integración, de carga y de seguridad. Demostración: notificaciones push en dispositivos reales. Análisis: disponibilidad frente al acuerdo de servicio de Firebase. |
+| a) 4) *«Select appropriate verification methods or techniques and associated criteria for verification actions, such as inspection, analysis, demonstration, or testing.»* | **Se aplica** | Inspección: revisión entre pares de cada pull request y de los documentos. Pruebas: unitarias, de integración, de carga y de seguridad. Demostración: notificaciones push en dispositivos reales. Análisis: disponibilidad calculada con los registros del monitor externo, no con el acuerdo de servicio de Firebase (ver [[08b-Contrato]], cláusula tercera). |
 | a) 5) *«Identify and plan for the necessary enabling systems or services needed to support verification.»* | **Se aplica** | Emuladores y entorno de pruebas de Firebase, dispositivos Android e iOS, herramienta de pruebas de carga, monitor externo de disponibilidad y Crashlytics. |
 | a) 6) *«Obtain or acquire access to the enabling systems or services to be used to support verification.»* | **Aplica con profundidad acotada** | No se compran laboratorios: se usan servicios en la nube y dispositivos del equipo. Su costo entra en [[06b-Presupuesto-Curva-S]] y el acceso se configura en ACT-04. |
 | **b) «Perform verification.»** | **Se aplica** | Es el núcleo del proceso. |
@@ -121,8 +121,8 @@ criterio de conformidad, tomados de la métrica del RNF (**a) 3)**,
 **SP 1.3 Establecer los procedimientos y los criterios de verificación**).
 Eligió el método según lo que se verifica: revisión entre pares para el
 código, pruebas automáticas y de carga para el rendimiento, demostración en
-dispositivos para las notificaciones y análisis del acuerdo de servicio de
-Firebase para la disponibilidad (**a) 4)**). Luego identificó y consiguió lo
+dispositivos para las notificaciones y análisis de los registros del monitor
+externo para la disponibilidad (**a) 4)**). Luego identificó y consiguió lo
 necesario: el entorno de pruebas de Firebase, dos teléfonos Android y dos
 iPhone, una herramienta de carga y el monitor externo de disponibilidad, cuyo
 costo quedó en el presupuesto (**a) 5)**, **a) 6)**, **SP 1.2 Establecer el
