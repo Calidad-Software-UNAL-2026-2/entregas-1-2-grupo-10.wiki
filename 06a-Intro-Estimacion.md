@@ -314,8 +314,8 @@ el PMP del Paso 8.
  
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-| FPA | **252 PF ajustados** (223 sin ajustar × VAF 1,13) → **2.016 horas** con 8 h/PF | 42 RF medidos en 45 funciones transaccionales (32 EI, 6 EO, 7 EQ) y 7 archivos lógicos (6 ILF y 1 EIF). RF-05 no suma porque es control de acceso dentro de otras funciones. Por incremento: 1 → 814 h, 2 → 859 h, 3 → 344 h. |
-| Planning Poker | **237 puntos de historia** → **1.659 horas** con 7 h/punto | 42 RF votados por los tres integrantes con cartas 1, 2, 3, 5, 8, 13 y 21. Nueve historias necesitaron segunda ronda. Por incremento: 1 → 630 h, 2 → 847 h, 3 → 182 h. Las horas por punto salen de la historia de referencia RF-24, no del FPA. |
+| FPA | **252 PF ajustados** (223 sin ajustar × VAF 1,13) → **2.016 horas** con 8 h/PF | 42 RF medidos en 45 funciones transaccionales (32 EI, 6 EO, 7 EQ) y 7 archivos lógicos (6 ILF y 1 EIF). RF-05 no suma porque es control de acceso dentro de otras funciones. Por incremento: 1 → 814 h, 2 → 805 h, 3 → 398 h. |
+| Planning Poker | **237 puntos de historia** → **1.659 horas** con 7 h/punto | 42 RF votados por los tres integrantes con cartas 1, 2, 3, 5, 8, 13 y 21. Nueve historias necesitaron segunda ronda. Por incremento: 1 → 630 h, 2 → 700 h, 3 → 329 h. Las horas por punto salen de la historia de referencia RF-24, no del FPA. |
  
 **Detalle del FPA:** [fpa-vetreminder.xlsx](archivos/fpa-vetreminder.xlsx)
  
@@ -325,8 +325,23 @@ función elemental, tipo, FTR, DET, complejidad y justificación), *Archivos*
 su grado y justificación) y *Parámetros* (pesos de IFPUG y supuestos). La
 complejidad y los puntos se calculan con fórmulas a partir de los FTR, DET y
 RET, así que cambiar un conteo actualiza todo el resultado.
+
+**Dos decisiones de conteo.** Ninguna cambia el total:
+
+- **La importación CSV no es una función aparte.** Es el criterio 4 de RF-31 y
+  mueve los mismos datos de la clínica a los mismos archivos (Historial médico y
+  Mascota) con el mismo fin que la sincronización por API. IFPUG cuenta una sola
+  vez la misma entrada lógica aunque llegue por medios físicos distintos. RF-31
+  queda como una entrada de complejidad alta (6 PF) en el incremento 3, el mismo
+  de su issue y de ACT-18.
+- **La encuesta de la meta del 70 % cuenta dentro de RF-01.** Su línea base se
+  toma al registrarse (criterio 4 de RF-01, objetivo O-9 de
+  [[04b-Declaracion-Alcance]]) y sus respuestas se guardan con la cuenta: son DET
+  del registro, que pasa de 7 a 10 DET y sigue en complejidad baja. Las mediciones
+  a los 6 y 12 meses ocurren después de la aceptación final y no hacen parte de
+  los 42 RF que mide el FPA.
  
-**Detalle del Planning Poker:** [planning-poker-vetreminder.xlsx](https://github.com/user-attachments/files/35552817/planning-poker-vetreminder.xlsx)
+**Detalle del Planning Poker:** [planning-poker-vetreminder.xlsx](archivos/planning-poker-vetreminder.xlsx)
  
 La hoja tiene cuatro pestañas: *Resumen*, *Parámetros* (participantes, escala,
 historias de referencia y derivación de las horas por punto), *Votos* (los 42 RF
@@ -341,9 +356,11 @@ son fórmulas, así que cambiar un voto actualiza todo el resultado.
 - **Productividad.** Las 8 h/PF son un supuesto, porque el equipo no tiene
   datos históricos (sección 4). Es el dato que más mueve el resultado: con
   12 h/PF el esfuerzo sube a unas 3.000 horas.
-- **Tamaño por incremento.** El incremento 2 es el más grande (portal
-  veterinario, historial y consultas), lo que coincide con la ruta crítica de
-  [[06c-Cronograma-PERT-Ruta-Critica]].
+- **Tamaño por incremento.** Los incrementos 1 y 2 son casi del mismo tamaño
+  (814 y 805 horas). El 1 carga los tres archivos base (Usuario, Mascota y
+  Recordatorio); el 2 tiene más funciones transaccionales (portal veterinario,
+  historial y consultas) y es el más grande en el Planning Poker, lo que coincide
+  con la ruta crítica de [[06c-Cronograma-PERT-Ruta-Critica]].
 - **Capacidad.** Las 2.016 horas equivalen al 41 % de la capacidad del equipo
   de ejecución (5 FTE × 122 días hábiles × 8 h = 4.880 h). La diferencia
   cubre lo que el FPA no mide: gestión, requisitos, pruebas de sistema,
@@ -425,8 +442,8 @@ sobre los mismos 42 requisitos, y por eso la diferencia es informativa:
 | Incremento | Puntos | Horas Poker | Horas FPA | Diferencia |
 |---|---|---|---|---|
 | 1 — Cuentas, mascotas y recordatorios | 90 | 630 | 814 | −184 |
-| 2 — Historial, portal veterinario y consultas | 121 | 847 | 859 | −12 |
-| 3 — Integración con clínicas y cuidadores | 26 | 182 | 344 | −162 |
+| 2 — Historial, portal veterinario y consultas | 100 | 700 | 805 | −105 |
+| 3 — Integración con clínicas y cuidadores | 47 | 329 | 398 | −69 |
 | **Total** | **237** | **1.659** | **2.016** | **−357 (−17,7 %)** |
  
 Leída así, la diferencia parece un déficit parejo del Poker. No lo es, y al
@@ -437,8 +454,8 @@ historias votadas) y 55 son archivos lógicos:
 | Incremento | FPA transacciones | FPA archivos | FPA total | Poker | Poker vs. transacciones |
 |---|---|---|---|---|---|
 | 1 | 597 h (66 PF) | 217 h (24 PF) | 814 h | 630 h | +33 h (+5,5 %) |
-| 2 | 705 h (78 PF) | 154 h (17 PF) | 859 h | 847 h | +142 h (+20,1 %) |
-| 3 | 217 h (24 PF) | 127 h (14 PF) | 344 h | 182 h | −35 h (−16,1 %) |
+| 2 | 651 h (72 PF) | 154 h (17 PF) | 805 h | 700 h | +49 h (+7,5 %) |
+| 3 | 271 h (30 PF) | 127 h (14 PF) | 398 h | 329 h | +58 h (+21,4 %) |
 | **Total** | **1.519 h (168 PF)** | **498 h (55 PF)** | **2.016 h** | **1.659 h** | **+140 h (+9,2 %)** |
  
 Contra las funciones transaccionales, el Planning Poker no queda por debajo del
@@ -449,21 +466,25 @@ que las historias no lo cotizan por separado — construir el archivo Usuario es
 dentro de RF-01, RF-04 y RF-07, no es una historia aparte. Ninguna de las dos
 técnicas se equivoca; miden cosas distintas.
  
-Visto por incremento, el patrón también es coherente. El **incremento 2** es
-donde más se separan a favor del Poker (+20 %): es el que concentra las reglas de
-negocio propias — el cuadro de vacunación de RF-13, el estado derivado de RF-27,
-la integración de RF-31 — y la complejidad de una regla no se refleja bien en el
-conteo de datos elementales que usa el FPA. Es, además, el más grande en ambas
-técnicas, lo que confirma la lectura de la sección 3.3 y la ruta crítica de
-[[06c-Cronograma-PERT-Ruta-Critica]].
- 
-El **incremento 3** es el único donde el Poker queda por debajo (−16 %), y ahí sí
-opera la reutilización: MOD-07 se apoya en el motor de recordatorios, el envío de
-avisos y las pantallas de perfil ya construidos, de modo que RF-42 quedó en 3
-puntos pese a cruzar dos archivos. El FPA pesa cada función como si se
-construyera desde cero. Para contratar este incremento conviene usar la cifra del
-FPA, porque la del Poker supone que la reutilización sale limpia.
- 
+Visto por incremento, el Poker queda por encima de las transacciones en los
+tres, y la distancia crece con la incertidumbre de cada uno. En el **incremento
+1** casi empatan (+5,5 %): son funciones conocidas, de una pantalla y un archivo.
+En el **incremento 2** el Poker sube un poco (+7,5 %): concentra reglas de
+negocio propias — el cuadro de vacunación de RF-13, el estado derivado de RF-27 —
+y la complejidad de una regla no se refleja bien en el conteo de datos
+elementales que usa el FPA. Es, además, el más grande en el Poker, lo que
+confirma la ruta crítica de [[06c-Cronograma-PERT-Ruta-Critica]].
+
+El **incremento 3** es donde más se separan (+21,4 %), y por una sola historia:
+el FPA cuenta RF-31 como una entrada de complejidad alta (6 PF, unas 54 horas) y
+el Poker le da 21 puntos (147 horas), porque depende de APIs de terceros que no
+se conocen al estimar. La reutilización compensa solo una parte: MOD-07 se apoya
+en el motor de recordatorios, el envío de avisos y las pantallas de perfil ya
+construidos, de modo que RF-42 quedó en 3 puntos pese a cruzar dos archivos.
+Para contratar este incremento conviene usar la cifra del FPA, que pesa cada
+función como si se construyera desde cero, más la contingencia de RSG-11 para
+RF-31.
+
 ---
  
 > El cronograma (hitos, actividades, PERT, ruta crítica) se gestiona en
