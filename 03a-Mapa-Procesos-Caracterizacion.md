@@ -56,7 +56,7 @@ la ISO/IEC/IEEE 12207:2017. Los procesos clave siguen un ciclo de vida
 | 6.3.6 Gestión de la información | — | Se omite como proceso aparte: la wiki y el repositorio la cubren dentro de 6.3.5. |
 | 6.4.1 Análisis de la misión del negocio | — | Se omite: el enunciado ya define el problema, los objetivos y la oportunidad de negocio. |
 | 6.4.6 Análisis del sistema | — | Se omite: no hay alternativas técnicas complejas que modelar; el enunciado fija React Native y Firebase. |
-| 6.4.12 Operación, 6.4.13 Mantenimiento y 6.4.14 Disposición | — | Se omiten: quedan fuera de los seis meses de desarrollo. La meta de mantenibilidad de 48 horas se cubre desde el diseño y la configuración. |
+| 6.4.12 Operación, 6.4.13 Mantenimiento y 6.4.14 Disposición | — | Se omiten: la operación y la evolución del producto después de la aceptación final quedan a cargo del cliente. La garantía de 60 días ([[08a-PMP]], 9.1) no se trata como un proceso de mantenimiento aparte: solo corrige defectos de requisitos ya aceptados, y cada corrección pasa por el mismo ciclo de implementación, verificación y transición (6.4.7 a 6.4.10) con la gestión de la configuración. La meta de mantenibilidad de 48 horas se cubre desde el diseño y la configuración. |
 
 ## 3. Molde de caracterización (copiar y pegar por cada proceso)
 
@@ -116,7 +116,7 @@ Use este bloque una vez por cada proceso seleccionado, sin importar su tipo:
 ### Proceso: 6.3.5 Gestión de la configuración
 
 - **Tipo:** De apoyo
-- **Justificación de la selección:** Tres personas trabajan en paralelo sobre el código, la wiki y los Issues. Hace falta controlar las versiones y las líneas base para no perder cambios y para cumplir la meta de desplegar cambios en máximo 48 horas.
+- **Justificación de la selección:** Seis personas (el líder, dos desarrolladores móviles, uno *backend*, el diseño UX/UI de medio tiempo y el analista de pruebas) trabajan en paralelo sobre el código, la wiki y los Issues. Hace falta controlar las versiones y las líneas base para no perder cambios y para cumplir la meta de desplegar cambios en máximo 48 horas.
 - **Entradas:** Código fuente, páginas de la wiki, Issues de requisitos y riesgos.
 - **Actividades:** Definir los elementos de configuración, versionarlos en Git, establecer una línea base al cierre de cada incremento y controlar los cambios mediante pull requests revisados.
 - **Salidas:** Repositorio versionado, líneas base etiquetadas por incremento, historial de cambios trazable.
@@ -213,17 +213,17 @@ el workflow de **flujo único**. El orden de los jobs es el de esta sección.
 ### Proceso: 6.4.10 Transición
 
 - **Tipo:** Clave
-- **Justificación de la selección:** Cada incremento se publica para usuarios reales. La meta de desplegar cambios en ≤ 48 h exige un paso a producción ordenado.
+- **Justificación de la selección:** Cada incremento se entrega a usuarios reales del piloto, y la versión 1.0 a todo el público. La meta de desplegar cambios en ≤ 48 h exige un paso a producción ordenado.
 - **Entradas:** Versión verificada, notas de la versión.
-- **Actividades:** Preparar los binarios, publicarlos en Google Play y App Store, desplegar el portal veterinario y capacitar a los veterinarios de las clínicas piloto.
-- **Salidas:** Versión publicada en las tiendas, portal en producción.
+- **Actividades:** En los incrementos 1 a 3: preparar los binarios, publicarlos como versión de prueba (prueba interna de Google Play y TestFlight) y desplegar el portal veterinario en el entorno de pruebas para el piloto. Al final del proyecto: publicar la versión 1.0 en Google Play y App Store y el portal en producción (ACT-24), y capacitar a las clínicas (ACT-23), como en la EDT y en [[08a-PMP]], sección 7.
+- **Salidas:** Versión de prueba para el piloto en cada incremento; al final, versión 1.0 en las tiendas y portal en producción.
 - **Recursos:** Cuentas de desarrollador de Google y Apple (INT-09), Firebase Hosting.
 
 ### Proceso: 6.4.11 Validación
 
 - **Tipo:** Clave
 - **Justificación de la selección:** Confirma que el incremento resuelve las necesidades reales de dueños y veterinarios, no solo que cumple los requisitos escritos.
-- **Entradas:** Versión publicada, necesidades del negocio y de los interesados.
+- **Entradas:** Versión de prueba entregada al piloto, necesidades del negocio y de los interesados.
 - **Actividades:** Hacer pruebas de aceptación con dueños y veterinarios, aplicar el cuestionario SUS y recoger retroalimentación para el siguiente incremento.
 - **Salidas:** Acta de aceptación del incremento, puntaje SUS, ajustes para el siguiente incremento.
 - **Recursos:** Grupo piloto de usuarios, cuestionario SUS, formulario de retroalimentación.
