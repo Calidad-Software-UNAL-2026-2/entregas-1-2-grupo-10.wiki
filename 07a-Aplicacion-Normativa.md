@@ -80,6 +80,43 @@ Ruta crítica: ACT-01, 02, 03, 04, 06, 08, 09, 11, 13, 15, 17, 18, 20, 21, 24 y 
 
 A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
 
+### 2.1 Pareto consolidado
+
+Suma de la columna N.º de las tres tablas, ordenada de mayor a menor. ACT-02
+se cuenta en 6.4.2 y en 6.4.3 porque la tabla 1.3 los agrupa en una fila. En
+negrita, los tres procesos seleccionados.
+
+| # | Proceso | Calidad | Riesgos | Ruta crítica | Total | % | % acumulado |
+|---|---|---|---|---|---|---|---|
+| 1 | **6.4.9 Verificación** | 17 | 4 | 3 | 24 | 12,1 % | 12,1 % |
+| 2 | **6.3.2 Evaluación y control del proyecto** | 0 | 5 | 16 | 21 | 10,6 % | 22,7 % |
+| 3 | 6.4.3 Requisitos del sistema/software | 17 | 3 | 1 | 21 | 10,6 % | 33,3 % |
+| 4 | 6.3.4 Gestión de riesgos | 2 | 15 | 3 | 20 | 10,1 % | 43,4 % |
+| 5 | **6.3.8 Aseguramiento de la calidad** | 6 | 7 | 4 | 17 | 8,6 % | 52,0 % |
+| 6 | 6.3.7 Medición | 7 | 6 | 3 | 16 | 8,1 % | 60,1 % |
+| 7 | 6.4.4 Definición de la arquitectura | 9 | 3 | 1 | 13 | 6,6 % | 66,7 % |
+| 8 | 6.4.5 Definición del diseño | 4 | 4 | 3 | 11 | 5,6 % | 72,2 % |
+| 9 | 6.4.7 Implementación | 5 | 3 | 3 | 11 | 5,6 % | 77,8 % |
+| 10 | 6.1.2 Suministro | 2 | 6 | 2 | 10 | 5,1 % | 82,8 % |
+| 11 | 6.4.11 Validación | 3 | 3 | 2 | 8 | 4,0 % | 86,9 % |
+| 12 | 6.4.8 Integración | 3 | 1 | 3 | 7 | 3,5 % | 90,4 % |
+| 13 | 6.3.5 Gestión de la configuración | 2 | 2 | 2 | 6 | 3,0 % | 93,4 % |
+| 14 | 6.3.1 Planificación del proyecto | 1 | 3 | 1 | 5 | 2,5 % | 96,0 % |
+| 15 | 6.4.10 Transición | 1 | 2 | 2 | 5 | 2,5 % | 98,5 % |
+| 16 | 6.4.2 Necesidades y requisitos de los interesados | 0 | 2 | 1 | 3 | 1,5 % | 100,0 % |
+| | **Total** | 79 | 69 | 50 | **198** | 100 % | |
+
+**Lectura.** La curva es plana: con 16 procesos, el 80 % de los elementos se
+alcanza recién en el décimo. No hay un grupo pequeño de procesos que concentre
+casi todo, porque cada perspectiva tiene su propio proceso dominante: la
+verificación en calidad, la gestión de riesgos en riesgos y la evaluación y
+control en la ruta crítica. Por eso el principio de Pareto se aplica dentro de
+cada tabla, y la lista consolidada sirve para comprobar que los elegidos están
+arriba: 6.4.9 es el primero, 6.3.2 el segundo y 6.3.8 el quinto. Juntos suman
+62 de los 198 elementos (31 %).
+
+### 2.2 Selección por perspectiva
+
 En cada tabla se elige el proceso con mayor N.º, es decir, el que concentra
 más requisitos, riesgos o actividades y cuya falla afectaría a más elementos
 a la vez. Hay dos ajustes:
@@ -94,10 +131,15 @@ a la vez. Hay dos ajustes:
   calidad** (7), que además está en la tabla de calidad (6) y en la de ruta
   crítica (4).
 
+**Por qué 6.3.8 (17) entra antes que 6.4.3 (21) y 6.3.4 (20).** Los dos
+procesos que lo superan en el total tienen ya su propio ejercicio de
+*tailoring* (Paso 2 y Paso 5), y su peso sale casi todo de una sola tabla: 17
+de los 21 elementos de 6.4.3 son de calidad, y 15 de los 20 de 6.3.4 son de
+riesgos. En cambio, 6.3.8 aparece en las tres tablas (6, 7 y 4), así que su
+falla afecta a la vez a la calidad, a los riesgos y a la ruta crítica.
+
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
 | [6.4.9 Verificación](07c-Proceso-Verificacion) | Calidad (también riesgos y ruta crítica) | Es el único punto donde se comprueba que los 17 RNF alcanzan su umbral antes de liberar cada incremento. Si falla, los defectos de rendimiento, seguridad o usabilidad llegan a los usuarios y a la aceptación del cliente. Está en 24 elementos de las tres tablas. |
 | [6.3.8 Aseguramiento de la calidad](07d-Proceso-Aseguramiento-Calidad) | Riesgos (también calidad y ruta crítica) | Es la revisión independiente que detecta a tiempo supuestos falsos, prototipos poco usables, incumplimientos legales y de las tiendas. Si falla, varios riesgos se materializan sin aviso. Está en 17 elementos de las tres tablas. |
 | [6.3.2 Evaluación y control del proyecto](07e-Proceso-Evaluacion-Control) | Ruta crítica (también riesgos) | Controla las 16 actividades críticas y el colchón de 8 días. Si falla, un retraso en cualquiera de ellas se convierte en incumplimiento del plazo contractual sin que nadie lo detecte. Está en 21 elementos de las tres tablas. |
-
-> Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
