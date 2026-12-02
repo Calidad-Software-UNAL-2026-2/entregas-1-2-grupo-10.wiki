@@ -47,8 +47,9 @@ validación (6.4.11).
 
 > **Es obligatorio citar textualmente cada cláusula seleccionada.**
 
-Las citas siguen la traducción al español de CMMI para Desarrollo v1.3, como
-en [[02a-Tailoring-Normativo-Requisitos]] y [[06a-Intro-Estimacion]].
+Las citas son del texto en español entregado en el curso, *Una Introducción a
+CMMI* (*white paper*, 2006), que resume el CMMI v1.1. Es la misma fuente de
+[[06a-Intro-Estimacion]] y [[07e-Proceso-Evaluacion-Control]].
 
 ### 3.1 Objetivo y prácticas genéricas
 
@@ -59,36 +60,35 @@ igual en los tres incrementos y no depender de quién pruebe.
 | Área de proceso / objetivo / práctica | Decisión | Justificación |
 |---|---|---|
 | «GP 2.2 Planificar el proceso» | **Aplica** | La estrategia de verificación (tarea a) 1) de la ISO) es el plan del proceso: qué se verifica, cómo, con qué prioridad y cuándo (ACT-09, ACT-15, ACT-20). |
-| «GP 2.3 Proveer recursos» | **Aplica** | Dispositivos, entorno de pruebas de Firebase, herramientas de carga y monitoreo, y el analista de pruebas del equipo de ejecución. |
+| «GP 2.3 Proveer Recursos» | **Aplica** | Dispositivos, entorno de pruebas de Firebase, herramientas de carga y monitoreo, y el analista de pruebas del equipo de ejecución. |
 | «GP 2.4 Asignar responsabilidades» | **Aplica** | El analista de pruebas diseña y ejecuta los procedimientos; cada desarrollador corrige los defectos de su módulo; el líder del proyecto aprueba el informe. |
 | «GP 2.6 Administrar la configuración» | **Aplica** | Procedimientos, scripts e informes versionados en el repositorio y en la línea base de cada incremento. |
 | «GP 2.7 Identificar e involucrar a los interesados» | **Aplica** | Los veterinarios de las clínicas piloto participan en la demostración del portal; el cliente recibe el informe de verificación antes de la validación. |
-| «GP 2.8 Monitorear y controlar el proceso» | **Aplica** | Se sigue cuántos procedimientos se ejecutaron, cuántos pasaron y cuántos defectos siguen abiertos al cierre de cada incremento. |
-| «GP 2.9 Evaluar objetivamente la adherencia» | **Aplica** | La realiza el proceso 6.3.8 Aseguramiento de la calidad ([[07d-Proceso-Aseguramiento-Calidad]]), que revisa que la verificación se haga según la estrategia. |
+| «GP 2.8 Monitorear y controlar los procesos» | **Aplica** | Se sigue cuántos procedimientos se ejecutaron, cuántos pasaron y cuántos defectos siguen abiertos al cierre de cada incremento. |
+| «GP 2.9 Evaluar adhesión objetivamente» | **Aplica** | La realiza el proceso 6.3.8 Aseguramiento de la calidad ([[07d-Proceso-Aseguramiento-Calidad]]), que revisa que la verificación se haga según la estrategia. |
 
 *Prácticas genéricas no seleccionadas:* **GP 2.1** (no hay una organización
 con políticas propias que citar), **GP 2.5** (se supone un analista de pruebas
 con experiencia en aplicaciones móviles) y **GP 2.10** (el estado se reporta en
 la evaluación y control del proyecto, [[07e-Proceso-Evaluacion-Control]]).
 
-### 3.2 Área de proceso Verificación (VER)
+### 3.2 Área de proceso Verificación (VER; «VE» en el texto del curso)
 
-Propósito: «asegurar que los productos de trabajo seleccionados cumplen sus
-requerimientos especificados».
+Propósito: «garantizar que los artefactos seleccionados cumplan con los requerimientos asignados».
 
 | Área de proceso / objetivo / práctica | Decisión | Justificación |
 |---|---|---|
-| **SG 1 Preparar la verificación:** «Se realiza la preparación para la verificación» | **Aplica** | Corresponde a la actividad a) de la ISO. |
-| «SP 1.1 Seleccionar los productos de trabajo para verificación» | **Aplica completa** | Se seleccionan el código de cada módulo, la arquitectura y los 59 requisitos, con la prioridad de la tarea a) 1) iii). |
-| «SP 1.2 Establecer el entorno de verificación» | **Aplica** | Entorno de pruebas de Firebase separado de producción, dispositivos y herramientas (tareas a) 5) y a) 6) de la ISO). |
-| «SP 1.3 Establecer los procedimientos y los criterios de verificación» | **Aplica completa** | Los criterios son las métricas y umbrales de los RNF y los criterios de aceptación de los RF (tareas a) 3) y b) 1)). |
-| **SG 2 Realizar revisiones entre pares:** «Se realizan revisiones entre pares sobre los productos de trabajo seleccionados» | **Aplica** | Es el método de inspección elegido en la tarea a) 4). |
-| «SP 2.1 Preparar las revisiones entre pares» | **Aplica** | Cada pull request tiene al menos un revisor distinto del autor y una lista de chequeo (seguridad, accesibilidad, pruebas incluidas). |
-| «SP 2.2 Realizar las revisiones entre pares» | **Aplica** | Ningún cambio entra a la rama principal sin revisión aprobada. |
-| «SP 2.3 Analizar los datos de las revisiones entre pares» | **Parcial** | Solo se cuenta cuántos defectos se encuentran en revisión por módulo, para decidir dónde probar más. No se hace análisis estadístico. |
-| **SG 3 Verificar los productos de trabajo seleccionados:** «Los productos de trabajo seleccionados se verifican frente a sus requerimientos especificados» | **Aplica** | Corresponde a las actividades b) y c) de la ISO. |
-| «SP 3.1 Realizar la verificación» | **Aplica completa** | Ejecución de los procedimientos en ACT-09, ACT-15 y ACT-20 (tarea b) 2)). |
-| «SP 3.2 Analizar los resultados de la verificación» | **Aplica completa** | Comparación con los umbrales, registro de anomalías como issues y acciones de seguimiento (tareas c) 1) y c) 2)). |
+| **SG 1 Preparar la Verificación:** «Se prepara la verificación de los artefactos.» | **Aplica** | Corresponde a la actividad a) de la ISO. |
+| «SP 1.1 Seleccionar Artefactos para su Verificación» | **Aplica completa** | Se seleccionan el código de cada módulo, la arquitectura y los 59 requisitos, con la prioridad de la tarea a) 1) iii). |
+| «SP 1.2 Establecer el Ambiente de Verificación» | **Aplica** | Entorno de pruebas de Firebase separado de producción, dispositivos y herramientas (tareas a) 5) y a) 6) de la ISO). |
+| «SP 1.3 Establecer Procedimientos y Criterios de Verificación» | **Aplica completa** | Los criterios son las métricas y umbrales de los RNF y los criterios de aceptación de los RF (tareas a) 3) y b) 1)). |
+| **SG 2 Realizar Revisiones de Pares:** «Se realizan revisiones de pares sobre artefactos seleccionados.» | **Aplica** | Es el método de inspección elegido en la tarea a) 4). |
+| «SP 2.1 Preparar la Revisión de Pares» | **Aplica** | Cada pull request tiene al menos un revisor distinto del autor y una lista de chequeo (seguridad, accesibilidad, pruebas incluidas). |
+| «SP 2.2 Conducir la Revisión de Pares» | **Aplica** | Ningún cambio entra a la rama principal sin revisión aprobada. |
+| «SP 2.3 Analizar Datos de la Revisión de Pares» | **Parcial** | Solo se cuenta cuántos defectos se encuentran en revisión por módulo, para decidir dónde probar más. No se hace análisis estadístico. |
+| **SG 3 Verificar Artefactos Seleccionados:** «Artefactos seleccionados son verificados versus los requerimientos especificados.» | **Aplica** | Corresponde a las actividades b) y c) de la ISO. |
+| «SP 3.1 Realizar la Verificación» | **Aplica completa** | Ejecución de los procedimientos en ACT-09, ACT-15 y ACT-20 (tarea b) 2)). |
+| «SP 3.2 Analizar los resultados de la Verificación e Identificar Acciones Correctivas» | **Aplica completa** | Comparación con los umbrales, registro de anomalías como issues y acciones de seguimiento (tareas c) 1) y c) 2)). |
 
 ## 4. Narrativa de implementación consolidada
 
@@ -101,8 +101,7 @@ administrado (**GG 2**). El analista de pruebas escribió la estrategia de
 verificación, que funciona como el plan del proceso (**GP 2.2**, **ISO a) 1)**).
 En ella definió el alcance: los 42 RF con sus criterios Dado/Cuando/Entonces y
 los 17 RNF con su métrica y umbral, cada uno con su resultado esperado ya
-escrito en el issue (**a) 1) i)**, **SP 1.1 Seleccionar los productos de trabajo
-para verificación**). Anotó las restricciones: las notificaciones push solo se
+escrito en el issue (**a) 1) i)**, **SP 1.1 Seleccionar Artefactos para su Verificación**). Anotó las restricciones: las notificaciones push solo se
 pueden probar de verdad en teléfonos reales, algunas clínicas no tienen
 entorno de pruebas para su API (RSG-11) y las tres verificaciones caen en la
 ruta crítica, así que no hay tiempo de sobra (**a) 1) ii)**). Con eso fijó las
@@ -112,26 +111,26 @@ prioridades: primero los recordatorios (RNF-07 y RNF-08), la disponibilidad
 ejecuta las pruebas, cada desarrollador corrige los defectos de su módulo y el
 líder aprueba el informe (**GP 2.4**).
 
-**Preparar el terreno.** Para poder medir el tiempo de envío de los
+**Preparar el terreno.** Todo lo que sigue, hasta tener el entorno listo, es
+la preparación de la verificación (**SG 1 Preparar la Verificación**). Para poder medir el tiempo de envío de los
 recordatorios, el analista le pidió a la arquitectura (ACT-03) que cada
 recordatorio guardara la hora en que se despacha a FCM, APNs o al correo, y
 que existiera un entorno de pruebas separado de producción (**a) 2)**). Para
 cada acción de verificación escribió su propósito, sus condiciones y su
 criterio de conformidad, tomados de la métrica del RNF (**a) 3)**,
-**SP 1.3 Establecer los procedimientos y los criterios de verificación**).
+**SP 1.3 Establecer Procedimientos y Criterios de Verificación**).
 Eligió el método según lo que se verifica: revisión entre pares para el
 código, pruebas automáticas y de carga para el rendimiento, demostración en
 dispositivos para las notificaciones y análisis de los registros del monitor
 externo para la disponibilidad (**a) 4)**). Luego identificó y consiguió lo
 necesario: el entorno de pruebas de Firebase, dos teléfonos Android y dos
 iPhone, una herramienta de carga y el monitor externo de disponibilidad, cuyo
-costo quedó en el presupuesto (**a) 5)**, **a) 6)**, **SP 1.2 Establecer el
-entorno de verificación**, **GP 2.3 Proveer recursos**).
+costo quedó en el presupuesto (**a) 5)**, **a) 6)**, **SP 1.2 Establecer el Ambiente de Verificación**, **GP 2.3 Proveer Recursos**).
 
 **Revisiones entre pares todos los días.** Desde el incremento 1, ningún
 cambio entra a la rama principal sin que otro desarrollador lo revise con una
 lista de chequeo que incluye seguridad, accesibilidad y pruebas
-(**SG 2 Realizar revisiones entre pares**, **SP 2.1**, **SP 2.2**). Al cierre de
+(**SG 2 Realizar Revisiones de Pares**, **SP 2.1**, **SP 2.2**). Al cierre de
 cada incremento, el analista cuenta cuántos defectos se encontraron en
 revisión por módulo; si un módulo acumula más que los otros, recibe más pruebas
 en la verificación (**SP 2.3**, de forma parcial).
@@ -141,11 +140,11 @@ analista ejecuta el procedimiento de RNF-07, que está versionado en el
 repositorio como un script (**b) 1)**, **GP 2.6 Administrar la configuración**).
 El script programa 1.000 recordatorios a las 8:00 a. m. en el entorno de
 pruebas y mide el tiempo entre la hora programada y el despacho a cada canal
-(**b) 2)**, **SG 3**, **SP 3.1 Realizar la verificación**). El resultado: el 95 %
+(**b) 2)**, **SG 3**, **SP 3.1 Realizar la Verificación**). El resultado: el 95 %
 de los recordatorios sale en 3,4 segundos, por encima del umbral de 2 segundos.
 El analista compara el resultado con el criterio, concluye que RNF-07 no se
 cumple y propone la acción: procesar los envíos en lotes paralelos y volver a
-verificar (**c) 1)**, **SP 3.2 Analizar los resultados de la verificación**).
+verificar (**c) 1)**, **SP 3.2 Analizar los resultados de la Verificación e Identificar Acciones Correctivas**).
 Registra la anomalía como un issue enlazado a RNF-07 y a ACT-09, con las
 condiciones exactas para reproducirla, y el desarrollador backend la corrige
 en dos días, que salen del colchón de cronograma (**c) 2)**). La segunda
@@ -162,8 +161,8 @@ notificaciones en los teléfonos (**GP 2.7**). La estrategia, los procedimientos
 y el informe entran en la línea base del incremento 1 a través de la gestión de
 la configuración (**c) 5)**). Durante todo el incremento, el líder siguió en el
 tablero cuántos procedimientos se ejecutaron, cuántos pasaron y cuántos
-defectos seguían abiertos (**GP 2.8 Monitorear y controlar el proceso**), y el
+defectos seguían abiertos (**GP 2.8 Monitorear y controlar los procesos**), y el
 aseguramiento de la calidad revisó que la verificación se hubiera hecho según
-la estrategia (**GP 2.9 Evaluar objetivamente la adherencia**, ver
+la estrategia (**GP 2.9 Evaluar adhesión objetivamente**, ver
 [[07d-Proceso-Aseguramiento-Calidad]]). El mismo ciclo se repite en ACT-15 y en
 ACT-20.
