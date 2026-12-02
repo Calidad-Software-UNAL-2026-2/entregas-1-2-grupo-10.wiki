@@ -90,6 +90,9 @@ CONTRATANTE mida la meta del 70 % de usuarios con mejor seguimiento.
    y gatos.
 7. La operación y el mantenimiento después de la aceptación final, salvo la
    garantía que se pacte en este contrato.
+8. Idiomas distintos del español.
+9. Una versión de la app para dueños en navegador web: los dueños usan la app
+   móvil y el portal web es solo para veterinarios y clínicas.
 
 **Cuarto. Supuestos del alcance.** El alcance supone que EL CONTRATANTE
 dispone de al menos dos clínicas piloto que participan en el refinamiento de
@@ -111,10 +114,10 @@ aceptan cuando se cumplen, al mismo tiempo, estas condiciones objetivas:
    | Requisito de calidad | Umbral de aceptación |
    |---|---|
    | Tiempo de respuesta al cargar datos o enviar recordatorios | ≤ 2 segundos en el 95 % de las peticiones (RNF-03, RNF-05, RNF-07) |
-   | Disponibilidad del servicio | ≥ 99,9 % mensual, medida en las pruebas de sistema (RNF-10) |
+   | Disponibilidad del servicio | ≥ 99,9 % mensual, medida con el monitor externo (INT-12) sobre el entorno de los pilotos, de forma continua desde ACT-09 hasta ACT-20. En el incremento 1, que aún no completa 30 días, se informa el valor parcial y se acepta con las pruebas de recuperación (RNF-10) |
    | Usabilidad | Puntaje SUS > 80 con usuarios del piloto (RNF-09) |
    | Confiabilidad | Índice de fallos < 1 % de los recordatorios programados (RNF-08) |
-   | Mantenibilidad | El 95 % de los cambios aprobados queda en producción en ≤ 48 horas (RNF-12) |
+   | Mantenibilidad | El 95 % de los cambios aprobados queda disponible para los usuarios en ≤ 48 horas: antes de la versión 1.0, los del piloto; desde la 1.0, los de producción (RNF-12) |
    | Accesibilidad | 0 hallazgos críticos en la auditoría de accesibilidad del incremento (RNF-11) |
 
 3. No quedan defectos abiertos de severidad alta. Un defecto es de severidad
@@ -132,7 +135,8 @@ entiende aceptado.
 
 **Tercero. Métodos de comprobación.** La aceptación se comprueba con pruebas
 (funcionales, de carga y de seguridad), demostración en dispositivos Android
-e iOS, análisis (disponibilidad frente al acuerdo de servicio de Firebase) e
+e iOS, análisis (disponibilidad medida con el monitor externo, sin contar las
+caídas registradas del proveedor) e
 inspección del código y la documentación. EL CONTRATANTE puede presenciar
 cualquiera de estas pruebas.
 
