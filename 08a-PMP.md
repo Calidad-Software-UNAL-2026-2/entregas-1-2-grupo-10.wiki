@@ -722,7 +722,7 @@ pilotos (RSG-03).
 |---|---|---|
 | 1. Registrar | Se abre un issue de solicitud de cambio con la descripción y quién la pide. Ningún trabajo empieza antes de la aprobación. | Quien detecta la solicitud |
 | 2. Evaluar | Se hace el análisis de impacto de la sección 6.1 sobre alcance, esfuerzo, cronograma, presupuesto y riesgos. | Líder del proyecto |
-| 3. Decidir | El cliente aprueba o rechaza por escrito. Si el cambio supera 3 días hábiles, se negocia mover otra funcionalidad de igual tamaño o ampliar plazo y costo con la reserva de gestión. | Cliente |
+| 3. Decidir | El cliente aprueba o rechaza por escrito. Si el cambio supera 3 días hábiles, el cliente elige retirar una funcionalidad de igual tamaño o ampliar plazo y valor por otrosí, que paga él ([[08b-Contrato]]). Solo los cambios menores se absorben con la reserva de gestión, mientras alcance. | Cliente |
 | 4. Actualizar | Si se aprueba, se actualizan los requisitos, la EDT, el cronograma, el presupuesto y este PMP (nueva versión, sección 1.2). | Líder del proyecto |
 | 5. Comunicar | Se informa al equipo en el Project y al cliente con la nueva versión del plan. | Líder del proyecto |
 
