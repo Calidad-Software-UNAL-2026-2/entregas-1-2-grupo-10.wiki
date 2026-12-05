@@ -19,7 +19,7 @@
 |---|---|
 | Proyecto | VetReminder — Aplicación de recordatorios veterinarios |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | VR-PMP, versión 0.5 (borrador para la línea base; pasa a 1.0 con la firma del contrato) |
+| Identificador | VR-PMP, versión 2.0 (plan de calidad de la Entrega 2) |
 | Fecha de emisión | 8 de noviembre de 2026 |
 | Organización emisora | Consultora del Grupo 10 — Calidad de Software 2026-2 |
 
@@ -42,7 +42,8 @@
 | 0.2 | 8 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Planificación del proyecto (estimación, personal, recursos, capacitación, actividades, cronograma, recursos, presupuesto y adquisiciones), control del cronograma y del presupuesto con valor ganado, y pagos por hito. |
 | 0.3 | 21 nov 2026 | 1.1.4, 5.2.4, 6.5, 7, 8, 9, 10 | Cifras del presupuesto y reservas, plan de aseguramiento de la calidad, entrega del producto y planes de los procesos de soporte (8.1 a 8.9) y plan de garantía (9.1). |
 | 0.4 | 25 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Recursos por actividad iguales a los de 06b, cuentas de las tiendas a cargo del cliente, espera por la aceptación, reglas del valor ganado, cálculo del EAC y sobrecostos en el precio fijo. |
-| 0.5 | 2 dic 2026 | Portada, 2, 4.6.1, 4.6.3, 6.2 | Cambios de más de 3 días pagados por el cliente con otrosí (6.2); fuente real de las citas de CMMI y área RSKM en las referencias; 05a entre las desviaciones; servicio OTA (INT-11) y monitor de disponibilidad (INT-12) en las interfaces externas; aprobación del aseguramiento de la calidad en la matriz RACI. |
+| 1.0 | 2 dic 2026 | Portada, 2, 4.6.1, 4.6.3, 6.2 | Cambios de más de 3 días pagados por el cliente con otrosí (6.2); fuente real de las citas de CMMI y área RSKM en las referencias; 05a entre las desviaciones; servicio OTA (INT-11) y monitor de disponibilidad (INT-12) en las interfaces externas; aprobación del aseguramiento de la calidad en la matriz RACI. Cierra la Entrega 1 con las correcciones de la revisión cruzada (#108). |
+| 2.0 | 9 dic 2026 | Portada, 2, 4.2, 6.5, 8.7, 8.9, resumen de brechas | Plan de calidad de la Entrega 2: referencias a las ISO/IEC 25010, 25023 y 25022 y al GQM (2); ciclo PDCA y prácticas de mejora continua (4.2); KPI de los procesos críticos y medidas de producto en el aseguramiento de la calidad (6.5); plan de medición de producto, de calidad en uso y de procesos (8.7); medidas de producto en cada verificación y disponibilidad con el monitor externo (8.9). |
 
 Las versiones anteriores y el detalle de cada cambio quedan en el historial de
 la wiki (pestaña *History* de esta página).
@@ -259,6 +260,10 @@ control de configuración del plan (proceso 6.3.5 de la ISO 12207).
 | Ley 1581 de 2012 | Congreso de Colombia | Tratamiento de datos personales |
 | Ley 576 de 2000 | Congreso de Colombia | Ejercicio de la medicina veterinaria |
 | WCAG 2.1 | W3C, 2018 | Accesibilidad (RNF-11) |
+| ISO/IEC 25010:2011 *System and software quality models* | Primera edición, 2011 | Características y subcaracterísticas de calidad del producto y de calidad en uso ([[E2-01a-Seleccion-Caracteristicas]], [[E2-02a-Calidad-En-Uso]]) |
+| ISO/IEC 25023:2016 *Measurement of system and software product quality* | Primera edición, 2016 | Medidas de calidad de producto de los issues `[MED-XX]` |
+| ISO/IEC 25022:2016 *Measurement of quality in use* | Primera edición, 2016 | Medidas de calidad en uso ([[E2-02a-Calidad-En-Uso]]) |
+| *The Goal Question Metric Approach* | V. Basili, G. Caldiera y H. D. Rombach, 1994 | Objetivo, preguntas y medidas de cada `[CAR-XX]` y de cada página de KPI |
 | Wiki, Issues y Project «PMP — grupo-10» | github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10 | Detalle de cada sección, versionado en el historial |
 
 **Desviaciones de las normas referenciadas.** La ISO 12207 y el CMMI se
@@ -329,6 +334,19 @@ desviaciones de la ruta crítica y las no conformidades del aseguramiento de la
 calidad, y se busca la causa raíz de los problemas que se repiten. Cada mejora
 acordada se registra como issue y se aplica en el incremento siguiente si no
 interrumpe el trabajo en curso.
+
+**Mejora formal: ciclo PDCA.** Cuando un KPI de un proceso crítico cruza su
+umbral de alerta ([[E2-03b-KPI-Verificacion]], [[E2-03c-KPI-Aseguramiento-Calidad]] y [[E2-03d-KPI-Evaluacion-Control]]),
+el líder abre un ciclo PDCA: el valor observado es la línea base, el equipo
+busca la causa raíz con un Ishikawa y los cinco porqués, prueba la acción como
+piloto, mide de nuevo y estandariza lo que funcione en la caracterización del
+proceso (07c a 07e) y en este PMP. Es la práctica de CMMI «Análisis y
+resolución de causas de defectos/problemas (CAR)». El ciclo simulado está en
+[[E2-04a-Ciclo-PDCA]].
+
+**Mejora diaria: prácticas.** Entre ciclos, el equipo aplica las prácticas de
+mejora continua de [[E2-05a-Practicas-Mejora-Continua]]; cada una está ligada
+al KPI que busca mover.
 
 **Brecha:** no hay una organización con un proceso de gestión del modelo de
 ciclo de vida (6.2.1 de la 12207) ni un programa de mejora institucional; las
@@ -857,6 +875,17 @@ sus productos.
 | Auditoría de proceso | Revisión entre pares, control de cambios, gestión de riesgos y verificación | Cierre de cada incremento | Líder | Issue `calidad` |
 | Revisión conjunta | Avance, riesgos y no conformidades | Cada hito | Líder y cliente | Acta de aceptación del hito |
 
+**Calidad del producto y de los procesos.** Además de los mecanismos
+anteriores, el aseguramiento de la calidad sigue dos planes de medición de la
+Entrega 2 (detalle en 8.7):
+
+- *Producto:* los issues `[CAR-XX]` y sus medidas `[MED-XX]` (ISO/IEC 25010 y
+  25023), en la vista «Plan de Medición» del Project. Cada medida dice qué se
+  cuenta, de dónde sale el dato, en qué actividad se mide y su umbral.
+- *Procesos críticos:* los KPI de 6.4.9 Verificación, 6.3.8 Aseguramiento de
+  la calidad y 6.3.2 Evaluación y control ([[E2-03b-KPI-Verificacion]],
+  [[E2-03c-KPI-Aseguramiento-Calidad]] y [[E2-03d-KPI-Evaluacion-Control]]). Un KPI en su umbral de alerta abre un ciclo PDCA (4.2).
+
 **Criterios.** Los mismos de la aceptación (sección 4.5): criterios
 Dado/Cuando/Entonces de los RF, umbrales de los RNF y ningún defecto abierto
 de severidad alta. Las no conformidades se clasifican en altas (bloquean el
@@ -1138,6 +1167,14 @@ relaciona con los demás procesos:
 | ¿El producto cumple? | Medidas de los RNF | Tiempo de respuesta, disponibilidad, índice de fallos, SUS, tiempo de despliegue, etc., según cada issue RNF | Cada verificación | Umbral de cada RNF |
 | ¿La calidad mejora? | Defectos por severidad y no conformidades por tipo | Issues de verificación y `calidad` | Cada incremento | Cero altos al cierre |
 | ¿Se cumplirá la meta del negocio? | % de usuarios que reportan mejor seguimiento | Encuesta en la app (O-9, RSG-05) | Se instala en la 1.0; se mide al año | Meta del 70 % (después del contrato) |
+| ¿El producto tiene la calidad que necesita? | Medidas de producto `[MED-XX]` de las características seleccionadas (ISO/IEC 25023) | Función de medición, fuente y momento de cada issue; vista «Plan de Medición» del Project | Cada verificación (ACT-09, ACT-15, ACT-20) | Umbral de cada `[MED-XX]` |
+| ¿Los usuarios logran sus objetivos con el producto? | Medidas de calidad en uso (ISO/IEC 25022) | Escenarios de [[E2-02a-Calidad-En-Uso]] | Cada validación (ACT-10, ACT-16, ACT-21) | Umbral de cada medida |
+| ¿Los procesos críticos están bajo control? | KPI de 6.4.9, 6.3.8 y 6.3.2 | [[E2-03b-KPI-Verificacion]], [[E2-03c-KPI-Aseguramiento-Calidad]] y [[E2-03d-KPI-Evaluacion-Control]] | Según cada KPI (cierre de verificación, auditoría o semana) | Meta y umbral de alerta de cada KPI; el umbral abre un PDCA (4.2) |
+
+Las medidas de gestión, de producto y de procesos se derivan con GQM: cada
+`[CAR-XX]` y cada página de KPI parte de un objetivo, lo traduce en preguntas
+y responde cada pregunta con una medida. Así ninguna medida se recoge sin una
+decisión que la necesite.
 
 Las medidas se guardan en la hoja del presupuesto (valor ganado), en los
 informes de verificación y en Crashlytics y el monitor de disponibilidad. El
@@ -1166,15 +1203,17 @@ Ley 576 de 2000 limita lo que una consulta remota puede afirmar (RSG-14).
 17 RNF especificados; la validación, que resuelve la necesidad real de los
 dueños, los veterinarios y las clínicas. La primera se hace en ACT-09, ACT-15 y
 ACT-20; la segunda, en ACT-10, ACT-16 y ACT-21 con las clínicas piloto y la
-encuesta SUS ([[07c-Proceso-Verificacion]]).
+encuesta SUS ([[07c-Proceso-Verificacion]]). En cada verificación se toman
+las medidas de producto `[MED-XX]` asignadas a esa actividad, y en cada
+validación las de calidad en uso ([[E2-02a-Calidad-En-Uso]]).
 
 **Técnicas.**
 - *Verificación:* trazabilidad entre requisitos, pruebas y resultados;
   revisión entre pares; prototipos navegables (ACT-05); revisiones de avance y
   de hito.
 - *Validación:* pruebas con usuarios reales, demostración del portal a los
-  veterinarios, análisis de la disponibilidad frente al acuerdo de servicio de
-  Firebase e inspección de la ficha de las tiendas.
+  veterinarios, análisis de la disponibilidad con los registros del monitor
+  externo (INT-12) e inspección de la ficha de las tiendas.
 
 **Herramientas.** Pruebas unitarias y de integración en la integración
 continua de GitHub Actions, emuladores y entorno de pruebas de Firebase,
@@ -1237,7 +1276,7 @@ pruebas independientes o soporte después de la garantía).
 | Sección | Situación |
 |---|---|
 | Página de firmas | Pendiente hasta la firma del contrato. |
-| 4.2 Plan de mejora de procesos | Parcial: solo mejoras dentro del proyecto; no hay programa organizacional. |
+| 4.2 Plan de mejora de procesos | Parcial: hay ciclo PDCA y prácticas de mejora dentro del proyecto, pero no un programa organizacional. |
 | 6.5 Plan de aseguramiento de la calidad | Sin evaluación formal del proceso con un modelo externo; la evaluación de proveedores se limita a vigilar el acuerdo de servicio. |
 | 6.6 Gestión de subcontratistas | No aplica: no hay subcontratistas. |
 | 9 Planes adicionales | Solo el plan de garantía; el contrato no exige otros. |
