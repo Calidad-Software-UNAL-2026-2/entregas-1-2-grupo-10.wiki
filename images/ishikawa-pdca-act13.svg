@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1500" height="720" fill="#ffffff"/>
+<text x="40" y="34" font-size="20" font-weight="bold" fill="#1b2420">Ishikawa · ¿Por qué el colchón se consume más rápido que el avance en ACT-13?</text>
+<line x1="40" y1="360" x2="1185" y2="360" stroke="#1b2420" stroke-width="4"/>
+<polygon points="1185,350 1200,360 1185,370" fill="#1b2420"/>
+<rect x="1200" y="290" width="285" height="140" rx="8" fill="#f9e6e9" stroke="#b3263e" stroke-width="2"/>
+<text x="1215" y="318" font-size="14" font-weight="normal" fill="#1b2420">Efecto (semana 14):</text>
+<text x="1215" y="342" font-size="16" font-weight="bold" fill="#1b2420">KPI-2 consumo del colchón</text>
+<text x="1215" y="366" font-size="16" font-weight="bold" fill="#1b2420">= 1,20 (alerta &gt; 1,0)</text>
+<text x="1215" y="390" font-size="14" font-weight="normal" fill="#1b2420">ACT-13 Portal veterinario</text>
+<text x="1215" y="414" font-size="14" font-weight="normal" fill="#1b2420">con 3 días de retraso</text>
+<line x1="250" y1="95" x2="420" y2="360" stroke="#56635c" stroke-width="2.5"/>
+<rect x="180" y="61" width="140" height="28" rx="5" fill="#1b2420"/>
+<text x="250" y="81" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Personas</text>
+<line x1="278.5" y1="161" x2="292.5" y2="161" stroke="#1b2420" stroke-width="1.5"/>
+<text x="274.5" y="165" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Un solo dev domina las reglas de Firestore</text>
+<line x1="321.0" y1="228" x2="335.0" y2="228" stroke="#1b2420" stroke-width="1.5"/>
+<text x="317.0" y="232" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Dev de ACT-12 no sabía quién usaba su modelo</text>
+<line x1="363.5" y1="294" x2="377.5" y2="294" stroke="#1b2420" stroke-width="1.5"/>
+<text x="359.5" y="298" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">UX a medio tiempo valida tarde con los vets</text>
+<line x1="610" y1="95" x2="780" y2="360" stroke="#56635c" stroke-width="2.5"/>
+<rect x="540" y="61" width="140" height="28" rx="5" fill="#1b2420"/>
+<text x="610" y="81" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Proceso</text>
+<line x1="638.5" y1="161" x2="652.5" y2="161" stroke="#b3263e" stroke-width="1.5"/>
+<text x="634.5" y="165" font-size="12.5" fill="#b3263e" font-weight="bold" text-anchor="end">ACT-11 sin contrato de datos entre módulos ●</text>
+<line x1="681.0" y1="228" x2="695.0" y2="228" stroke="#b3263e" stroke-width="1.5"/>
+<text x="677.0" y="232" font-size="12.5" fill="#b3263e" font-weight="bold" text-anchor="end">Cambios al modelo sin control de cambios ●</text>
+<line x1="723.5" y1="294" x2="737.5" y2="294" stroke="#1b2420" stroke-width="1.5"/>
+<text x="719.5" y="298" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Revisión por pares solo dentro del módulo</text>
+<line x1="970" y1="95" x2="1140" y2="360" stroke="#56635c" stroke-width="2.5"/>
+<rect x="900" y="61" width="140" height="28" rx="5" fill="#1b2420"/>
+<text x="970" y="81" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Herramientas</text>
+<line x1="998.5" y1="161" x2="1012.5" y2="161" stroke="#1b2420" stroke-width="1.5"/>
+<text x="994.5" y="165" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Roadmap no muestra dependencias de datos</text>
+<line x1="1041.0" y1="228" x2="1055.0" y2="228" stroke="#1b2420" stroke-width="1.5"/>
+<text x="1037.0" y="232" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Emulador sin datos semilla del historial</text>
+<line x1="1083.5" y1="294" x2="1097.5" y2="294" stroke="#1b2420" stroke-width="1.5"/>
+<text x="1079.5" y="298" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Pruebas del portal no corren en PR de ACT-12</text>
+<line x1="250" y1="625" x2="420" y2="360" stroke="#56635c" stroke-width="2.5"/>
+<rect x="180" y="633" width="140" height="28" rx="5" fill="#1b2420"/>
+<text x="250" y="653" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Medición</text>
+<line x1="292.6666666666667" y1="537" x2="306.6666666666667" y2="537" stroke="#b3263e" stroke-width="1.5"/>
+<text x="288.6666666666667" y="541" font-size="12.5" fill="#b3263e" font-weight="bold" text-anchor="end">Avance medido solo los viernes ●</text>
+<line x1="349.3333333333333" y1="448" x2="363.3333333333333" y2="448" stroke="#1b2420" stroke-width="1.5"/>
+<text x="345.3333333333333" y="452" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">RF «integrado» es binario: reabrir resta todo</text>
+<line x1="610" y1="625" x2="780" y2="360" stroke="#56635c" stroke-width="2.5"/>
+<rect x="540" y="633" width="140" height="28" rx="5" fill="#1b2420"/>
+<text x="610" y="653" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Entorno</text>
+<line x1="652.6666666666666" y1="537" x2="666.6666666666666" y2="537" stroke="#1b2420" stroke-width="1.5"/>
+<text x="648.6666666666666" y="541" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Festivo del 10 de mayo: semana de 4 días</text>
+<line x1="709.3333333333334" y1="448" x2="723.3333333333334" y2="448" stroke="#1b2420" stroke-width="1.5"/>
+<text x="705.3333333333334" y="452" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Clínica piloto pide su ID de paciente</text>
+<line x1="970" y1="625" x2="1140" y2="360" stroke="#56635c" stroke-width="2.5"/>
+<rect x="900" y="633" width="140" height="28" rx="5" fill="#1b2420"/>
+<text x="970" y="653" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Requisitos</text>
+<line x1="1012.6666666666667" y1="537" x2="1026.6666666666667" y2="537" stroke="#1b2420" stroke-width="1.5"/>
+<text x="1008.6666666666667" y="541" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">Permisos del vet sobre el historial, tardíos</text>
+<line x1="1069.3333333333333" y1="448" x2="1083.3333333333333" y2="448" stroke="#1b2420" stroke-width="1.5"/>
+<text x="1065.3333333333333" y="452" font-size="12.5" fill="#1b2420" font-weight="normal" text-anchor="end">RF-27 depende de MOD-03 en el mismo incremento</text>
+<text x="40" y="704" font-size="13" fill="#b3263e" font-weight="bold">● Causas seleccionadas para los cinco porqués (sección 1.2)</text>
+</svg>
