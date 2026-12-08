@@ -37,7 +37,7 @@
   - [[E2-03a-Molde-KPI-Proceso]]
   - [[E2-03b-KPI-Verificacion]]
   - [[E2-03c-KPI-Aseguramiento-Calidad]]
-  - _(falta: E2-03d-KPI-Evaluacion-Control)_
+  - [[E2-03d-KPI-Evaluacion-Control]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
 - Paso 6: [[08a-PMP]] (actualizar sobre la misma página)
