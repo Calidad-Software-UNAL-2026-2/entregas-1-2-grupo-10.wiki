@@ -212,3 +212,12 @@ correctivas abiertas sin fecha (**GP 2.8 Monitorear y controlar el proceso**).
   semanal vigila también las actividades con poca holgura (ACT-05, ACT-07,
   ACT-12, ACT-14 y ACT-19), que podrían volverse críticas con un retraso
   moderado.
+
+### Nota de la Entrega 2
+
+Esta caracterización es la línea base de la Entrega 1 y no se reescribe. El
+ciclo PDCA de [[E2-04a-Ciclo-PDCA]] cambió dos cosas de la tarea **b) 6)**:
+las actividades críticas de más de 10 días tienen un corte de avance los
+miércoles, además de la reunión del viernes, y el informe semanal lleva el
+KPI-2 de consumo del colchón junto con el SPI. Ambas quedan en la sección 6.3
+de [[08a-PMP]] (versión 2.1).

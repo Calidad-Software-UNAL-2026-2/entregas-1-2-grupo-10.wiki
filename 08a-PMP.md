@@ -19,7 +19,7 @@
 |---|---|
 | Proyecto | VetReminder — Aplicación de recordatorios veterinarios |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Identificador | VR-PMP, versión 2.0 (plan de calidad de la Entrega 2) |
+| Identificador | VR-PMP, versión 2.1 (plan de calidad de la Entrega 2) |
 | Fecha de emisión | 8 de noviembre de 2026 |
 | Organización emisora | Consultora del Grupo 10 — Calidad de Software 2026-2 |
 
@@ -44,6 +44,7 @@
 | 0.4 | 25 nov 2026 | 1.1.4, 5, 6.3, 6.4 | Recursos por actividad iguales a los de 06b, cuentas de las tiendas a cargo del cliente, espera por la aceptación, reglas del valor ganado, cálculo del EAC y sobrecostos en el precio fijo. |
 | 1.0 | 2 dic 2026 | Portada, 2, 4.6.1, 4.6.3, 6.2 | Cambios de más de 3 días pagados por el cliente con otrosí (6.2); fuente real de las citas de CMMI y área RSKM en las referencias; 05a entre las desviaciones; servicio OTA (INT-11) y monitor de disponibilidad (INT-12) en las interfaces externas; aprobación del aseguramiento de la calidad en la matriz RACI. Cierra la Entrega 1 con las correcciones de la revisión cruzada (#108). |
 | 2.0 | 9 dic 2026 | Portada, 2, 4.2, 6.5, 8.7, 8.9, resumen de brechas | Plan de calidad de la Entrega 2: referencias a las ISO/IEC 25010, 25023 y 25022 y al GQM (2); ciclo PDCA y prácticas de mejora continua (4.2); KPI de los procesos críticos y medidas de producto en el aseguramiento de la calidad (6.5); plan de medición de producto, de calidad en uso y de procesos (8.7); medidas de producto en cada verificación y disponibilidad con el monitor externo (8.9). |
+| 2.1 | 12 dic 2026 | 6.3 | Lo que estandarizó el ciclo PDCA de [[E2-04a-Ciclo-PDCA]]: corte de avance de los miércoles para las actividades críticas largas y KPI-2 de consumo del colchón en el informe semanal, junto con el SPI. Faltaba en la versión 2.0. |
 
 Las versiones anteriores y el detalle de cada cambio quedan en el historial de
 la wiki (pestaña *History* de esta página).
@@ -791,6 +792,20 @@ criterios objetivos.
 - Los días que el cliente lleva con cada acta. Las de H2 y H3 se comparan con el
   inicio de ACT-15 y ACT-20; la de H5 puede consumir hasta 1,8 días de colchón
   (06c, sección 4), así que su fecha se acuerda desde que se entrega H4.
+
+**Corte de mitad de semana.** En las actividades críticas de más de 10 días
+(ACT-07, ACT-08, ACT-13 y ACT-18), el líder hace además un corte de 15
+minutos los miércoles: RF integrados, RF reabiertos y retraso proyectado. Así
+un bloqueo o un retrabajo que aparece a comienzos de semana no espera hasta el
+viernes para verse.
+
+**Indicadores del informe semanal.** El informe lleva los KPI de
+[[E2-03d-KPI-Evaluacion-Control]]: el SPI (KPI-1) y, **junto a él**, el índice
+de consumo del colchón (KPI-2 = colchón consumido ÷ avance de la ruta
+crítica, meta ≤ 0,8, alerta > 1,0). El SPI solo no basta: el valor ganado de
+las actividades no críticas puede tapar el retraso de una crítica. Las dos
+reglas salen del ciclo PDCA de [[E2-04a-Ciclo-PDCA]], donde el SPI estaba en
+verde (0,96) mientras el KPI-2 llegaba a 1,20 en ACT-13.
 
 **Cuándo se actúa.**
 
