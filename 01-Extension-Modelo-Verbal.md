@@ -35,7 +35,7 @@ Decidimos incluir esta extensión porque creemos que fortalece el valor real de 
 Revisado por @JemPak el 5 de noviembre de 2026.
 
 - Se agregó al inicio la declaración explícita de que la extensión es una
-  decisión del equipo, como pide la rúbrica.
+  decisión del equipo.
 - La sincronización sin conexión no tenía un umbral medible. Se fijó en
   máximo 5 segundos después de recuperar la conexión, igual que en RNF-15
   (resuelto el 21 de noviembre de 2026).
