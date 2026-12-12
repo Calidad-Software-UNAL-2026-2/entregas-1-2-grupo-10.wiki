@@ -1,6 +1,8 @@
 # Entrega 2 · Paso 5a — Prácticas de mejora continua
 
 > **Tipo de documento:** página de trabajo del equipo. Todo el Paso 5 se documenta en esta página.
+>
+> Responsable: @DavidCastro88. Revisa: @ByronArenilla.
 
 ---
 
@@ -8,8 +10,38 @@ Seleccione **como mínimo tres (3) prácticas** que el equipo aplicará en el pr
 
 | Práctica | Naturaleza (técnica o de gestión) | Descripción de cómo se aplicará en el proyecto | Proceso que refuerza (mapa de procesos) | KPI que impacta (y enlace a su página `E2-03b-KPI-<Proceso>` o la que corresponda) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
+| **P-01 · Revisión por pares con lista de chequeo viva** | Técnica | Ningún cambio entra a la rama principal sin un *pull request* aprobado por alguien distinto del autor, con una lista de chequeo versionada en la wiki. La lista **crece**: cada hallazgo que se repite agrega un ítem. Un *pull request* que cambia un contrato de datos lo aprueba el responsable de cada módulo que lo usa. | 6.4.7 Implementación y 6.4.8 Integración | [[E2-03b-KPI-Verificacion]] · KPI-1 Eficacia de detección (meta ≥ 90 %) <br> [[E2-03c-KPI-Aseguramiento-Calidad]] · KPI-3 Reincidencia de hallazgos (meta ≤ 15 %) |
+| **P-02 · Integración continua con pruebas automatizadas en cada *pull request*** | Técnica | El *pipeline* corre en cada *pull request* las pruebas unitarias, las de las reglas de seguridad de Firestore y Cloud Storage con el emulador, y las de rendimiento del historial. Un *pull request* con el *pipeline* en rojo no se puede integrar. Los procedimientos de verificación de los RNF prioritarios se escriben como pruebas automatizadas, no como listas de pasos manuales. | 6.4.9 Verificación | [[E2-03b-KPI-Verificacion]] · KPI-2 Cobertura de la verificación (meta 100 %) y KPI-3 Tiempo de cierre de los defectos graves (meta ≤ 2 días) |
+| **P-03 · Retrospectiva al cierre de cada incremento con acciones rastreables** | De gestión | Reunión de una hora al cerrar cada incremento, ya prevista en [[08a-PMP]] 4.2. Se revisan los defectos de la verificación, las desviaciones de la ruta crítica y las no conformidades del aseguramiento, y se busca la causa de lo que se repite. Cada mejora acordada queda como **issue con responsable y fecha**, y la retrospectiva siguiente empieza revisando las de la anterior. | 6.3.2 Evaluación y control del proyecto y 6.3.8 Aseguramiento de la calidad | [[E2-03d-KPI-Evaluacion-Control]] · KPI-3 Eficacia de las acciones correctivas (meta ≥ 90 %) <br> [[E2-03c-KPI-Aseguramiento-Calidad]] · KPI-3 Reincidencia de hallazgos (meta ≤ 15 %) |
 
-> **Recuerde:** el PDCA (Paso 4) es la mejora formal y se activa cuando un indicador se desvía. Estas prácticas son hábitos que mejoran el proceso en pasos pequeños y constantes, y hacen más efectivos los ciclos formales.
+## Detalle de cada práctica
+
+### P-01 · Revisión por pares con lista de chequeo viva · **técnica**
+
+**Cómo se aplica.** La rama principal está protegida en GitHub, así que la herramienta impone la regla y no depende de la disciplina de cada quien: no se puede integrar sin una aprobación de un revisor distinto del autor. Cada *pull request* se revisa contra una lista de chequeo versionada en la wiki, que hoy cubre seguridad, accesibilidad y que las pruebas vengan incluidas.
+
+Lo que convierte esto en una práctica de mejora continua y no en un simple control es que **la lista crece con lo que el proyecto aprende**. Cada vez que el aseguramiento de la calidad clasifica un hallazgo como problema y no como incidente —es decir, cuando ya había pasado antes—, la mejora que se estandariza es un ítem nuevo en la lista. El caso que narra [[07d-Proceso-Aseguramiento-Calidad]] es exactamente eso: los enlaces de las fotos vencían en 30 minutos cuando RNF-17 pide 15 o menos, era el mismo problema de configuración de tiempos que ya había aparecido con la duración de las sesiones, y la lista sumó el punto «¿los tiempos de vencimiento coinciden con el RNF?».
+
+**Regla incorporada desde el ciclo PDCA.** El «Actuar» de [[E2-04a-Ciclo-PDCA]] estandarizó una regla adicional sobre esta práctica, y aquí queda recogida: un *pull request* que cambia un **contrato de datos** entre módulos lo aprueba el responsable de cada módulo que lo usa, y la integración continua corre las pruebas de todos esos módulos. Nació del ciclo sobre 6.3.2, donde el retrabajo de datos compartidos entre dos actividades paralelas consumió colchón sin que el SPI lo detectara.
+
+**Por qué impacta el KPI-1 de la verificación.** Ese KPI es `X = A / (A + B)`, donde A son los defectos hallados en la verificación del incremento y B los que se escapan y aparecen después, en la validación con usuarios, en la aceptación del cliente o en la revisión de las tiendas. Un defecto atrapado en un *pull request* no entra en A ni en B: desaparece del denominador antes de existir como defecto registrado. Y los que esta práctica atrapa mejor son precisamente los de tipo B, los estructurales —un contrato de datos mal acordado, una regla de seguridad que no cubre un rol, una pantalla sin etiqueta accesible—, que la verificación automatizada difícilmente ve y que se manifiestan en el piloto. Por eso la práctica sube la eficacia de detección en lugar de diluirla.
+
+**Por qué impacta el KPI-3 del aseguramiento.** La reincidencia de hallazgos mide qué proporción de los hallazgos de un periodo ya había aparecido antes. La lista de chequeo es el mecanismo concreto por el que una mejora deja de ser una buena intención: si el ítem está en la lista, el revisor lo mira en cada *pull request* del incremento siguiente. Sin lista, el aprendizaje vive en la memoria de quien estuvo en esa retrospectiva, y con un equipo de seis personas a tiempo parcial eso no sobrevive a un incremento.
+
+**Riesgo que mitiga de paso.** [RSG-13 #51](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/51), la concentración de conocimiento: el plan de respuesta de ese riesgo ya pedía que todo cambio entrara por *pull request* revisado para que al menos dos personas conocieran cada módulo. Esta práctica es ese plan convertido en hábito medible.
+
+**Respaldo normativo.** [[07c-Proceso-Verificacion]] ya la caracterizó: «SG 2 Realizar Revisiones de Pares», con «SP 2.1 Preparar la Revisión de Pares» (un revisor distinto del autor y una lista de chequeo) y «SP 2.2 Conducir la Revisión de Pares» (ningún cambio entra sin revisión aprobada). «SP 2.3 Analizar Datos de la Revisión de Pares» quedó parcial en la Entrega 1: solo se contaban los defectos por módulo. Esta práctica cierra parte de esa brecha, porque el conteo de reincidencia del KPI-3 es ese análisis.
+
+### P-02 · Integración continua con pruebas automatizadas en cada *pull request* · **técnica**
+
+**Cómo se aplica.** El entorno de integración continua se monta en [ACT-04 #81](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/81), antes de escribir la primera línea de los módulos, y desde ahí corre en cada *pull request*: pruebas unitarias del módulo tocado, pruebas de las reglas de seguridad de Firestore y Cloud Storage contra el emulador de Firebase, y las pruebas de rendimiento del historial y del perfil. Un *pull request* con el *pipeline* en rojo no se integra.
+
+La parte que la hace mejora continua es una decisión de forma: **los procedimientos de verificación de los RNF prioritarios se escriben como pruebas automatizadas y no como listas de pasos manuales**. Cada procedimiento que se automatiza deja de competir por el tiempo del analista de pruebas en la semana de cierre del incremento.
+
+**Por qué impacta el KPI-2 de la verificación.** Ese KPI mide cuántos requisitos del incremento llegaron al cierre con procedimiento ejecutado y resultado registrado, y su meta es el 100 % sin tolerancia en los seis RNF prioritarios. La forma en que ese KPI se incumple no es por descuido sino por aritmética: las verificaciones ocurren en [ACT-09 #86](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/86), [ACT-15 #92](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/92) y [ACT-20 #97](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/97), las tres en la ruta crítica, y cuando el tiempo aprieta lo primero que se recorta son las pruebas más caras de ejecutar a mano. [RSG-06 #103](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/103) y [RSG-10 #107](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/107) nombran justamente esas dos: las notificaciones en dispositivos reales y el rendimiento con datos y adjuntos. Un procedimiento automatizado no se recorta porque no cuesta tiempo de nadie el día del cierre.
+
+**Por qué impacta el KPI-3 de la verificación.** Ese KPI cuenta los días hábiles desde que se abre el issue de un defecto grave hasta que **la nueva ejecución del procedimiento pasa** y el issue se cierra, con meta de 2 días y alerta en 3. El cuello de botella no suele ser corregir sino volver a verificar: si el procedimiento es manual, reverificar exige coordinar al analista, preparar datos y repetir pasos, y eso fácilmente agrega un día. Con el procedimiento automatizado, la reverificación ocurre en el mismo *pull request* de la corrección.
+
+**Lo que esta práctica no hace.** No reemplaza la verificación ni la revisión por pares. Las pruebas automatizadas no detectan que un requisito esté mal entendido ([RSG-01 #73](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-10/issues/73)) ni que una pantalla sea inaccesible para un lector de pantalla: eso lo ven P-01 y las auditorías de 07d. Por eso las tres prácticas conviven.
+
+**Respaldo normativo.** Está en la tarea a) 4) de [[07c-Proceso-Verificacion]], donde se eligieron las técnicas de verificación, y en «SP 1.2 Establecer el Ambiente
