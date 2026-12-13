@@ -47,7 +47,7 @@ validación (6.4.11).
 
 > **Es obligatorio citar textualmente cada cláusula seleccionada.**
 
-Las citas son del texto en español entregado en el curso, *Una Introducción a
+Las citas son del texto, *Una Introducción a
 CMMI* (*white paper*, 2006), que resume el CMMI v1.1. Es la misma fuente de
 [[06a-Intro-Estimacion]] y [[07e-Proceso-Evaluacion-Control]].
 
