@@ -135,47 +135,40 @@ se trata como issue y que los que se repiten van a la retrospectiva
 | Antes de publicar | Ficha de la app, permisos y política de privacidad frente a las políticas vigentes de Google Play y App Store (RSG-15) | ACT-24 |
 | Cierre | Que todos los issues `calidad` estén cerrados y que el instrumento de la meta del 70 % esté instalado (RSG-05) | ACT-25 (ruta crítica) |
 
-**Revisar el producto y el proceso.** Durante el incremento 1, el líder revisó
-una muestra de *pull requests* y encontró dos integrados sin aprobación de un
-revisor (**c) 1)**, **SP 1.1 Evaluar objetivamente los procesos**). También
-revisó que la rama principal estuviera protegida en GitHub y que la
-integración continua corriera las pruebas antes de cada integración: la regla
-de protección no estaba activada (**c) 2)**). Los dos hallazgos quedaron
-como issues `calidad` (**d) 1)**). La causa era la misma: la protección de la
-rama se había dejado para después de ACT-04. Se activó y desde entonces
-GitHub no deja integrar sin aprobación (**e) 4)**, **e) 7)**).
+**Revisar el producto y el proceso.** En el incremento 1 el líder revisó una
+muestra de *pull requests* y encontró dos integrados sin aprobación de un
+revisor (**c) 1)**, **SP 1.1 Evaluar objetivamente los procesos**), y comprobó
+que la regla de protección de la rama principal no estaba activada (**c) 2)**).
+Los dos hallazgos quedaron como issues `calidad` (**d) 1)**) y tenían la misma
+causa: la protección se había dejado para después de ACT-04. Se activó, y desde
+entonces GitHub no deja integrar sin aprobación (**e) 4)**, **e) 7)**).
 
-**El ejemplo: las consultas rápidas en el incremento 2.** Antes de cerrar
-ACT-15, el líder audita las consultas rápidas con la lista de chequeo de
-RSG-14 y RSG-07 (**b) 1)**, **SP 1.2 Evaluar objetivamente los productos de
-trabajo**). Comprueba que el dueño acepta, antes de enviar cada consulta, que
-la respuesta es orientación y no reemplaza la consulta presencial (RF-33). Ahí
-encuentra una **no conformidad alta**: la pantalla de respuesta del
-veterinario no muestra la opción «requiere consulta presencial» de RF-34
-cuando la consulta tiene fotos. También encuentra una **no conformidad
-media**: los enlaces de las fotos vencen en 30 minutos y RNF-17 pide 15 o
-menos. Revisa además que cada RNF del incremento tenga su procedimiento
-ejecutado y su resultado en el informe de verificación (**b) 2)**).
+**Un ejemplo: las consultas rápidas del incremento 2.** Antes de cerrar ACT-15,
+el líder las audita con la lista de chequeo de RSG-14 y RSG-07 (**b) 1)**,
+**SP 1.2 Evaluar objetivamente los productos de trabajo**) y verifica que cada
+RNF del incremento tenga su procedimiento ejecutado y su resultado en el informe
+de verificación (**b) 2)**). Encuentra una **no conformidad alta** —la pantalla
+de respuesta del veterinario no ofrece la opción «requiere consulta presencial»
+de RF-34 cuando la consulta trae fotos— y una **media**: los enlaces de las
+fotos vencen en 30 minutos y RNF-17 pide 15 o menos. Las registra como issues
+`calidad` con su evidencia y su clasificación (**d) 3)**, **e) 1)**, **e) 3)**).
+Al buscar antecedentes, la de RNF-17 se parece a un hallazgo del incremento 1
+sobre la duración de las sesiones, así que deja de ser un incidente aislado y se
+trata como problema de configuración de tiempos de vencimiento (**e) 2)**). Se
+comunica a los desarrolladores responsables (**SG 2**, **SP 2.1 Comunicar y
+resolver las no conformidades**); la alta se corrige antes de cerrar el
+incremento y la media en la primera semana del incremento 3 (**e) 5)**). El
+líder cierra los issues solo después de revisar la evidencia —una captura de la
+pantalla y la prueba de las reglas de seguridad— (**e) 9)**), y la lista de
+chequeo de los *pull requests* suma un punto: «¿los tiempos de vencimiento
+coinciden con el RNF?» (**e) 7)**).
 
-Registra los dos hallazgos como issues `calidad`, con la evidencia y su
-clasificación (**d) 3)**, **e) 1)**, **e) 3)**). Busca si ya habían pasado
-antes: el de RNF-17 se parece a uno del incremento 1 sobre la duración de las
-sesiones, así que deja de ser un incidente aislado y se trata como problema de
-configuración de tiempos de vencimiento (**e) 2)**). Se lo comunica al
-desarrollador *backend* y al móvil responsable (**SG 2**, **SP 2.1 Comunicar y
-resolver las no conformidades**). La alta se corrige antes de cerrar el
-incremento y la media, en la primera semana del incremento 3 (**e) 5)**). El
-líder vuelve a revisar con evidencia, una captura de la pantalla y la prueba
-de las reglas de seguridad, y solo entonces cierra los issues (**e) 9)**). Como
-mejora, la lista de chequeo de los *pull requests* suma un punto: «¿los
-tiempos de vencimiento coinciden con el RNF?» (**e) 7)**).
-
-**Informar y aprender.** Al cierre de cada incremento, el líder cuenta los
-hallazgos por tipo: en el incremento 2 la mayoría fueron de configuración de
-seguridad, así que el incremento 3 empieza con una revisión de las reglas de
-Firebase (**e) 6)** de forma parcial). El estado de las no conformidades va en
-el informe semanal y en el de hito (**e) 8)**, **d) 2)**, **SP 2.2 Establecer
-registros**). En la revisión de H3, el resumen se presenta al responsable de la
+**Informar y aprender.** Al cierre de cada incremento el líder cuenta los
+hallazgos por tipo (**e) 6)** de forma parcial): en el incremento 2 la mayoría
+fueron de configuración de seguridad, así que el incremento 3 empieza con una
+revisión de las reglas de Firebase. El estado de las no conformidades va en el
+informe semanal y en el de hito (**e) 8)**, **d) 2)**, **SP 2.2 Establecer
+registros**), y en la revisión de H3 el resumen se presenta al responsable de la
 consultora y al cliente junto con el acta de aceptación (**GP 2.10**). El mismo
 ciclo se repite en ACT-20 y en la aceptación final (ACT-25), donde la última
 auditoría confirma que no queda ningún issue `calidad` abierto.
