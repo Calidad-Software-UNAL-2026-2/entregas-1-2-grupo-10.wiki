@@ -13,11 +13,11 @@
 Entre los suscritos:
 
 - **EL CONTRATANTE:** [razón social de la empresa dueña de VetReminder],
-  sociedad identificada con NIT [número], con domicilio en Bogotá D. C.,
+  sociedad identificada con NIT [número], con domicilio en Medellín, Antioquia,
   representada legalmente por [nombre], identificado con cédula de ciudadanía
   [número], quien en adelante se denomina **EL CONTRATANTE**.
 - **EL CONTRATISTA:** Consultora del Grupo 10 S. A. S., sociedad identificada
-  con NIT [número], con domicilio en Bogotá D. C., representada legalmente por
+  con NIT [número], con domicilio en Medellín, Antioquia., representada legalmente por
   [nombre], identificado con cédula de ciudadanía [número], quien en adelante
   se denomina **EL CONTRATISTA**.
 
